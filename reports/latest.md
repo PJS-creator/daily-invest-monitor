@@ -1,4 +1,4 @@
-## Daily Report (2026-11-28 18:00:56 KST)
+## Daily Report (2026-11-29 00:00:57 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -175,7 +175,7 @@
 
 #### Key Metrics
 - **Close (2026-11-27)**: `8.97` (-1.43%)
-- **Volume**: `262,100` (≈ `0.31x` avg)
+- **Volume**: `262,100` (≈ `0.32x` avg)
 - **Market Cap**: $876.6M
 - **EV**: $705.7M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
@@ -251,7 +251,7 @@
 
 #### Key Metrics
 - **Close (2026-11-27)**: `9.92` (+5.31%)
-- **Volume**: `209,000` (≈ `0.30x` avg)
+- **Volume**: `209,000` (≈ `0.31x` avg)
 - **Market Cap**: $296.8M
 - **EV**: $256.6M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -266,7 +266,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+184 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+185 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -327,7 +327,7 @@
 
 #### Key Metrics
 - **Close (2026-11-27)**: `12.68` (+0.56%)
-- **Volume**: `1,735,800` (≈ `1.20x` avg)
+- **Volume**: `1,735,800` (≈ `1.18x` avg)
 - **Market Cap**: $655.8M
 - **EV**: $350.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -365,7 +365,7 @@
 
 #### Key Metrics
 - **Close (2026-11-27)**: `10.24` (+1.69%)
-- **Volume**: `228,100` (≈ `0.22x` avg)
+- **Volume**: `228,100` (≈ `0.23x` avg)
 - **Market Cap**: $664.8M
 - **EV**: $225.8M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
@@ -402,7 +402,7 @@
 
 #### Key Metrics
 - **Close (2026-11-27)**: `9.57` (+7.29%)
-- **Volume**: `3,818,200` (≈ `1.19x` avg)
+- **Volume**: `3,818,200` (≈ `1.18x` avg)
 - **Market Cap**: $1.36B
 - **EV**: $1.10B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.31` (low `10.00` / high `65.00`; n=16)
