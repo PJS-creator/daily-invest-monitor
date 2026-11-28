@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-11-29 04:01:27 KST",
-    "generated_at_utc": "2026-11-28T19:01:55.105748+00:00",
+    "generated_at_local": "2026-11-29 06:00:55 KST",
+    "generated_at_utc": "2026-11-28T21:01:11.213633+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -150,10 +150,10 @@
     },
     {
       "ticker": "CGEM",
-      "close": 10.239999771118164,
-      "pct": 1.6881835297504644,
+      "close": null,
+      "pct": null,
       "pt": 34.7,
-      "pt_upside": 238.86719507427205,
+      "pt_upside": null,
       "mktcap": "$664.8M",
       "ev": "$225.8M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
@@ -544,8 +544,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
@@ -657,11 +656,11 @@
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": 10.239999771118164,
-      "pct": 1.6881835297504644,
-      "volume": 228100.0,
-      "volume_x": 0.22613488782480246,
-      "last_price_date": "2026-11-27",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 664790272,
       "enterprise_value": 225790272.0,
       "net_cash_m": 439.0,
@@ -683,7 +682,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": 238.86719507427205
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -699,7 +698,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
