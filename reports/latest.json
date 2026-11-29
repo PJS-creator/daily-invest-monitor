@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-11-30 04:27:21 KST",
-    "generated_at_utc": "2026-11-29T19:27:48.418496+00:00",
+    "generated_at_local": "2026-11-30 06:00:56 KST",
+    "generated_at_utc": "2026-11-29T21:01:12.319626+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -60,10 +60,10 @@
     },
     {
       "ticker": "IMMX",
-      "close": null,
-      "pct": null,
+      "close": 7.849999904632568,
+      "pct": 1.552391788654428,
       "pt": 23.58889,
-      "pt_upside": null,
+      "pt_upside": 200.4954176633728,
       "mktcap": "$657.9M",
       "ev": "$549.4M",
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
@@ -348,11 +348,11 @@
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 7.849999904632568,
+      "pct": 1.552391788654428,
+      "volume": 503200.0,
+      "volume_x": 0.3626849642864865,
+      "last_price_date": "2026-11-27",
       "market_cap": 657927744,
       "enterprise_value": 549427744.0,
       "net_cash_m": 108.5,
@@ -372,7 +372,7 @@
         "analyst_count": 9,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": null
+        "upside_pct": 200.4954176633728
       },
       "anchors": {
         "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
@@ -388,7 +388,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -544,7 +544,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
