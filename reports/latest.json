@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-11-29 06:00:55 KST",
-    "generated_at_utc": "2026-11-28T21:01:11.213633+00:00",
+    "generated_at_local": "2026-11-29 12:00:50 KST",
+    "generated_at_utc": "2026-11-29T03:01:06.852056+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -60,10 +60,10 @@
     },
     {
       "ticker": "IMMX",
-      "close": 7.849999904632568,
-      "pct": 1.552391788654428,
+      "close": null,
+      "pct": null,
       "pt": 23.58889,
-      "pt_upside": 200.4954176633728,
+      "pt_upside": null,
       "mktcap": "$657.9M",
       "ev": "$549.4M",
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
@@ -150,10 +150,10 @@
     },
     {
       "ticker": "CGEM",
-      "close": null,
-      "pct": null,
+      "close": 10.239999771118164,
+      "pct": 1.6881835297504644,
       "pt": 34.7,
-      "pt_upside": null,
+      "pt_upside": 238.86719507427205,
       "mktcap": "$664.8M",
       "ev": "$225.8M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
@@ -348,11 +348,11 @@
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "close": 7.849999904632568,
-      "pct": 1.552391788654428,
-      "volume": 503200.0,
-      "volume_x": 0.3626849642864865,
-      "last_price_date": "2026-11-27",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 657927744,
       "enterprise_value": 549427744.0,
       "net_cash_m": 108.5,
@@ -372,7 +372,7 @@
         "analyst_count": 9,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": 200.4954176633728
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
@@ -388,7 +388,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -656,11 +656,11 @@
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 10.239999771118164,
+      "pct": 1.6881835297504644,
+      "volume": 228100.0,
+      "volume_x": 0.22613488782480246,
+      "last_price_date": "2026-11-27",
       "market_cap": 664790272,
       "enterprise_value": 225790272.0,
       "net_cash_m": 439.0,
@@ -682,7 +682,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": null
+        "upside_pct": 238.86719507427205
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -698,7 +698,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
