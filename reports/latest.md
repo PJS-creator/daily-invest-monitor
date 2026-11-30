@@ -1,38 +1,41 @@
-## Daily Report (2026-12-01 00:00:54 KST)
+## Daily Report (2026-12-01 06:00:55 KST)
 
-**Summary:** 1 new PR / 1 new SEC | **Alerts:** -
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** IKT
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
-| EQ | - | - | 8.88 | - | $104.6M | $71.5M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 17.96 | -1.26% | 104.86 | +483.84% | $1.29B | -$224.2M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
-| IKT | 1.70 | +2.73% | 5.55 | +227.43% | $237.8M | $77.7M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
-| IMMX | 7.75 | -1.27% | 23.59 | +204.37% | $649.5M | $541.0M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
-| MGTX | 8.88 | -1.06% | 27.75 | +212.68% | $874.2M | $703.3M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 370.07 | +2.90% | 678.82 | +83.43% | $10.39B | $8.84B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
-| QTTB | 10.15 | +2.32% | 39.67 | +290.80% | $303.7M | $263.5M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 22.16 | -0.45% | 57.70 | +160.37% | $1.56B | $1.38B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 12.95 | +2.13% | 25.89 | +99.91% | $669.3M | $363.9M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
-| CGEM | 10.30 | +0.59% | 34.70 | +236.89% | $668.4M | $229.4M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
-| CMPS | 9.52 | -0.52% | 23.31 | +144.88% | $1.35B | $1.10B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 1 | 1 | - |
+| EQ | 1.23 | -3.54% | 8.88 | +624.49% | $100.8M | $67.7M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
+| GPCR | 19.20 | +5.55% | 104.86 | +446.13% | $1.37B | -$135.5M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
+| IKT | 1.79 | +8.48% | 5.55 | +210.06% | $251.1M | $91.0M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | PRICE +8.5%; VOL 3.2x |
+| IMMX | 7.88 | +0.38% | 23.59 | +199.35% | $660.4M | $551.9M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
+| MGTX | 9.00 | +0.33% | 27.75 | +208.33% | $879.6M | $708.7M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
+| PRAX | 369.48 | +2.74% | 678.82 | +83.72% | $10.33B | $8.78B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
+| QTTB | 10.39 | +4.74% | 39.67 | +281.78% | $310.9M | $270.7M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
+| QURE | 21.83 | -1.93% | 57.71 | +164.36% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 13.22 | +4.26% | 25.89 | +95.83% | $683.8M | $378.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
+| CGEM | 10.75 | +4.98% | 34.70 | +222.79% | $697.9M | $258.9M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
+| CMPS | 9.68 | +1.15% | 23.31 | +140.83% | $1.37B | $1.11B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
 ### Details
 
 <details>
-<summary><strong>EQ — Equillium</strong> — Next: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start</summary>
+<summary><strong>EQ — Equillium</strong> — Close 1.23 (-3.54%) | Next: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start</summary>
 
 
 #### Key Metrics
-- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
-- **Market Cap**: $104.6M
-- **EV**: $71.5M (calc; net cash as-of 2025-09-30)
+- **Close (2026-11-30)**: `1.23` (-3.54%)
+- **Volume**: `531,524` (≈ `0.95x` avg)
+- **Market Cap**: $100.8M
+- **EV**: $67.7M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
+  - Upside to PT (mean): `+624.5%`
 - **Net Cash (anchor)**: $33.1M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$2.2M / month
 - **Runway (anchor)**: ~15.2 months
 - **Buyout/SOTP (anchor)**: Bear `0.52` / Base `1.56` / Bull `4.99` (USD/share)
+  - Upside to Base (simple): `+27.3%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -55,20 +58,20 @@
 
 </details>
 <details>
-<summary><strong>GPCR — Structure Therapeutics</strong> — Close 17.96 (-1.26%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
+<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.20 (+5.55%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `17.96` (-1.26%)
-- **Volume**: `98,036` (≈ `0.08x` avg)
-- **Market Cap**: $1.29B
-- **EV**: -$224.2M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
+- **Close (2026-11-30)**: `19.20` (+5.55%)
+- **Volume**: `1,712,577` (≈ `1.39x` avg)
+- **Market Cap**: $1.37B
+- **EV**: -$135.5M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `104.86` (low `70.00` / high `145.00`; n=14)
-  - Upside to PT (mean): `+483.8%`
+  - Upside to PT (mean): `+446.1%`
 - **Net Cash (anchor)**: $1.51B (as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Burn (anchor)**: ~$53.0M / quarter
 - **Buyout/SOTP (anchor)**: Bear `42.88` / Base `106.51` / Bull `336.75` (USD/share)
-  - Upside to Base (simple): `+493.0%`
+  - Upside to Base (simple): `+454.7%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -92,21 +95,21 @@
 
 </details>
 <details>
-<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.70 (+2.73%) | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
+<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.79 (+8.48%) | ⚠️ PRICE +8.5%, VOL 3.2x | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `1.70` (+2.73%)
-- **Volume**: `88,106` (≈ `0.15x` avg)
-- **Market Cap**: $237.8M
-- **EV**: $77.7M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
+- **Close (2026-11-30)**: `1.79` (+8.48%)
+- **Volume**: `1,915,668` (≈ `3.19x` avg)
+- **Market Cap**: $251.1M
+- **EV**: $91.0M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
-  - Upside to PT (mean): `+227.4%`
+  - Upside to PT (mean): `+210.1%`
 - **Net Cash (anchor)**: $160.1M (as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Burn (anchor)**: ~$2.3M / month
 - **Runway (anchor)**: ~71.0 months
 - **Buyout/SOTP (anchor)**: Bear `1.7` / Base `4.32` / Bull `12.67` (USD/share)
-  - Upside to Base (simple): `+154.9%`
+  - Upside to Base (simple): `+141.3%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -129,21 +132,21 @@
 
 </details>
 <details>
-<summary><strong>IMMX — Immix Biopharma</strong> — Close 7.75 (-1.27%) | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
+<summary><strong>IMMX — Immix Biopharma</strong> — Close 7.88 (+0.38%) | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `7.75` (-1.27%)
-- **Volume**: `85,050` (≈ `0.06x` avg)
-- **Market Cap**: $649.5M
-- **EV**: $541.0M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
+- **Close (2026-11-30)**: `7.88` (+0.38%)
+- **Volume**: `1,129,582` (≈ `0.81x` avg)
+- **Market Cap**: $660.4M
+- **EV**: $551.9M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
-  - Upside to PT (mean): `+204.4%`
+  - Upside to PT (mean): `+199.4%`
 - **Net Cash (anchor)**: $108.5M (as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Burn (anchor)**: ~$1.4M / month
 - **Runway (anchor)**: ~76.0 months
 - **Buyout/SOTP (anchor)**: Bear `8.82` / Base `32.69` / Bull `67.43` (USD/share)
-  - Upside to Base (simple): `+321.8%`
+  - Upside to Base (simple): `+314.8%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -167,21 +170,21 @@
 
 </details>
 <details>
-<summary><strong>MGTX — MeiraGTx</strong> — Close 8.88 (-1.06%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
+<summary><strong>MGTX — MeiraGTx</strong> — Close 9.00 (+0.33%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `8.88` (-1.06%)
-- **Volume**: `63,705` (≈ `0.08x` avg)
-- **Market Cap**: $874.2M
-- **EV**: $703.3M (calc; net cash as-of 2025 Q3 (pro forma))
+- **Close (2026-11-30)**: `9.00` (+0.33%)
+- **Volume**: `835,960` (≈ `1.01x` avg)
+- **Market Cap**: $879.6M
+- **EV**: $708.7M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
-  - Upside to PT (mean): `+212.7%`
+  - Upside to PT (mean): `+208.3%`
 - **Net Cash (anchor)**: $170.9M (as-of 2025 Q3 (pro forma))
 - **Burn (anchor)**: ~$34.5M / quarter
 - **Runway (anchor)**: ~21.4 months
 - **Buyout/SOTP (anchor)**: Bear `6.4` / Base `23.31` / Bull `76.34` (USD/share)
-  - Upside to Base (simple): `+162.6%`
+  - Upside to Base (simple): `+159.0%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -205,21 +208,21 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 370.07 (+2.90%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 369.48 (+2.74%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `370.07` (+2.90%)
-- **Volume**: `136,452` (≈ `0.28x` avg)
-- **Market Cap**: $10.39B
-- **EV**: $8.84B (calc; net cash as-of (pro forma))
+- **Close (2026-11-30)**: `369.48` (+2.74%)
+- **Volume**: `624,551` (≈ `1.26x` avg)
+- **Market Cap**: $10.33B
+- **EV**: $8.78B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `678.82` (low `189.00` / high `1201.00`; n=22)
-  - Upside to PT (mean): `+83.4%`
+  - Upside to PT (mean): `+83.7%`
 - **Net Cash (anchor)**: $1.55B (as-of (pro forma))
 - **Burn (anchor)**: ~$600M / year
 - **Runway (anchor)**: ~31.0 months
 - **Buyout/SOTP (anchor)**: Bear `162` / Base `471` / Bull `1485` (USD/share)
-  - Upside to Base (simple): `+27.3%`
+  - Upside to Base (simple): `+27.5%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -243,21 +246,21 @@
 
 </details>
 <details>
-<summary><strong>QTTB — Q32 Bio</strong> — Close 10.15 (+2.32%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
+<summary><strong>QTTB — Q32 Bio</strong> — Close 10.39 (+4.74%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `10.15` (+2.32%)
-- **Volume**: `36,906` (≈ `0.05x` avg)
-- **Market Cap**: $303.7M
-- **EV**: $263.5M (calc; net cash as-of (pro forma est.))
+- **Close (2026-11-30)**: `10.39` (+4.74%)
+- **Volume**: `355,437` (≈ `0.52x` avg)
+- **Market Cap**: $310.9M
+- **EV**: $270.7M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
-  - Upside to PT (mean): `+290.8%`
+  - Upside to PT (mean): `+281.8%`
 - **Net Cash (anchor)**: $40.2M (as-of (pro forma est.))
 - **Burn (anchor)**: ~$3.0M / month
 - **Runway (anchor)**: ~13.2 months
 - **Buyout/SOTP (anchor)**: Bear `4.26` / Base `11.96` / Bull `42.84` (USD/share)
-  - Upside to Base (simple): `+17.8%`
+  - Upside to Base (simple): `+15.1%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -281,21 +284,21 @@
 
 </details>
 <details>
-<summary><strong>QURE — uniQure</strong> — Close 22.16 (-0.45%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
+<summary><strong>QURE — uniQure</strong> — Close 21.83 (-1.93%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `22.16` (-0.45%)
-- **Volume**: `83,954` (≈ `0.04x` avg)
-- **Market Cap**: $1.56B
-- **EV**: $1.38B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.70` (low `27.16` / high `92.14`; n=11)
-  - Upside to PT (mean): `+160.4%`
+- **Close (2026-11-30)**: `21.83` (-1.93%)
+- **Volume**: `759,182` (≈ `0.33x` avg)
+- **Market Cap**: $1.53B
+- **EV**: $1.35B (calc; net cash as-of 2025-09-30)
+- **Price Target (consensus)**: mean `57.71` (low `27.16` / high `92.16`; n=11)
+  - Upside to PT (mean): `+164.4%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
 - **Buyout/SOTP (anchor)**: Bear `8.2` / Base `36.2` / Bull `122.0` (USD/share)
-  - Upside to Base (simple): `+63.4%`
+  - Upside to Base (simple): `+65.8%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -319,21 +322,21 @@
 
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 12.95 (+2.13%) | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 13.22 (+4.26%) | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `12.95` (+2.13%)
-- **Volume**: `108,776` (≈ `0.07x` avg)
-- **Market Cap**: $669.3M
-- **EV**: $363.9M (calc; net cash as-of 2025-09-30)
+- **Close (2026-11-30)**: `13.22` (+4.26%)
+- **Volume**: `1,264,857` (≈ `0.86x` avg)
+- **Market Cap**: $683.8M
+- **EV**: $378.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
-  - Upside to PT (mean): `+99.9%`
+  - Upside to PT (mean): `+95.8%`
 - **Net Cash (anchor)**: $305.4M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$14.4M / month
 - **Runway (anchor)**: ~21.2 months
 - **Buyout/SOTP (anchor)**: Bear `20.57` / Base `56.74` / Bull `130.82` (USD/share)
-  - Upside to Base (simple): `+338.1%`
+  - Upside to Base (simple): `+329.2%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -357,20 +360,20 @@
 
 </details>
 <details>
-<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 10.30 (+0.59%) | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
+<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 10.75 (+4.98%) | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `10.30` (+0.59%)
-- **Volume**: `46,829` (≈ `0.05x` avg)
-- **Market Cap**: $668.4M
-- **EV**: $229.4M (calc; net cash as-of (net cash as of latest filings))
+- **Close (2026-11-30)**: `10.75` (+4.98%)
+- **Volume**: `778,522` (≈ `0.77x` avg)
+- **Market Cap**: $697.9M
+- **EV**: $258.9M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
-  - Upside to PT (mean): `+236.9%`
+  - Upside to PT (mean): `+222.8%`
 - **Net Cash (anchor)**: $439.0M (as-of (net cash as of latest filings))
 - **Burn (anchor)**: ~$36.5M / quarter
 - **Buyout/SOTP (anchor)**: Bear `8.6` / Base `17.9` / Bull `45.9` (USD/share)
-  - Upside to Base (simple): `+73.8%`
+  - Upside to Base (simple): `+66.5%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -394,21 +397,21 @@
 
 </details>
 <details>
-<summary><strong>CMPS — Compass Pathways</strong> — Close 9.52 (-0.52%) | PR 1 / SEC 1 | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
+<summary><strong>CMPS — Compass Pathways</strong> — Close 9.68 (+1.15%) | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `9.52` (-0.52%)
-- **Volume**: `476,096` (≈ `0.15x` avg)
-- **Market Cap**: $1.35B
-- **EV**: $1.10B (calc; net cash as-of (pro forma))
+- **Close (2026-11-30)**: `9.68` (+1.15%)
+- **Volume**: `2,820,946` (≈ `0.87x` avg)
+- **Market Cap**: $1.37B
+- **EV**: $1.11B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.31` (low `10.00` / high `65.00`; n=16)
-  - Upside to PT (mean): `+144.9%`
+  - Upside to PT (mean): `+140.8%`
 - **Net Cash (anchor)**: $259.0M (as-of (pro forma))
 - **Burn (anchor)**: ~$13.3M / month
 - **Runway (anchor)**: ~19.5 months
 - **Buyout/SOTP (anchor)**: Bear `4.51` / Base `16.12` / Bull `60.45` (USD/share)
-  - Upside to Base (simple): `+69.3%`
+  - Upside to Base (simple): `+66.5%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -421,10 +424,10 @@
 - Phase 3 관련 데이터/일정 업데이트
 
 #### New Press Releases
-- [Compass Pathways Appoints Eric Trachtenberg as Chief Legal & Compliance Officer | CMPS Stock News](https://www.stocktitan.net/news/CMPS/compass-pathways-appoints-eric-trachtenberg-as-chief-legal-ua2ba14w672h.html) — _RSS_, Mon, 30 Nov 2026 11:30:00 GMT
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
-- [8-K  - Current report](https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/0001816590-26-000085-index.htm)
+- (신규 없음)
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
