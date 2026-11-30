@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-11-30 13:24:56 KST",
-    "generated_at_utc": "2026-11-30T04:25:17.982708+00:00",
+    "generated_at_local": "2026-11-30 18:00:57 KST",
+    "generated_at_utc": "2026-11-30T09:01:18.105046+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -120,10 +120,10 @@
     },
     {
       "ticker": "QURE",
-      "close": null,
-      "pct": null,
-      "pt": 57.899544,
-      "pt_upside": null,
+      "close": 22.260000228881836,
+      "pct": -0.624997285859874,
+      "pt": 57.886898,
+      "pt_upside": 160.04895509791183,
       "mktcap": "$1.56B",
       "ev": "$1.38B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -552,11 +552,11 @@
     {
       "ticker": "QURE",
       "name": "uniQure",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 22.260000228881836,
+      "pct": -0.624997285859874,
+      "volume": 685500.0,
+      "volume_x": 0.2999551051877575,
+      "last_price_date": "2026-11-27",
       "market_cap": 1561291136,
       "enterprise_value": 1384291136.0,
       "net_cash_m": 177.0,
@@ -571,14 +571,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.899544,
-        "low": 27.250984,
-        "high": 92.458496,
-        "median": 59.367626,
+        "mean": 57.886898,
+        "low": 27.245031,
+        "high": 92.4383,
+        "median": 59.35466,
         "analyst_count": 11,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.38462,
-        "upside_pct": null
+        "upside_pct": 160.04895509791183
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -594,7 +594,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
