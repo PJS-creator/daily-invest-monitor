@@ -1,6 +1,6 @@
-## Daily Report (2026-12-01 12:00:54 KST)
+## Daily Report (2026-12-01 18:01:00 KST)
 
-**Summary:** 1 new PR / 0 new SEC | **Alerts:** IKT
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** IKT
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
@@ -10,9 +10,9 @@
 | IKT | 1.79 | +8.48% | 5.55 | +210.06% | $251.1M | $91.0M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | PRICE +8.5%; VOL 3.3x |
 | IMMX | 7.88 | +0.38% | 23.59 | +199.35% | $660.4M | $551.9M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 9.00 | +0.33% | 27.75 | +208.33% | $879.6M | $708.7M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 369.48 | +2.74% | 678.82 | +83.72% | $10.33B | $8.78B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 1 | 0 | - |
+| PRAX | 369.48 | +2.74% | 678.82 | +83.72% | $10.33B | $8.78B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.36 | +4.44% | 39.67 | +282.88% | $310.0M | $269.8M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 21.82 | -1.98% | 57.77 | +164.74% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 21.82 | -1.98% | 57.88 | +165.26% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 13.22 | +4.26% | 25.89 | +95.83% | $683.8M | $378.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 10.75 | +4.98% | 34.70 | +222.79% | $697.9M | $258.9M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 9.68 | +1.15% | 23.31 | +140.83% | $1.37B | $1.11B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -208,7 +208,7 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 369.48 (+2.74%) | PR 1 / SEC 0 | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 369.48 (+2.74%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
@@ -235,7 +235,7 @@
 - vormatrigine / elsunersen 등 주요 마일스톤 업데이트
 
 #### New Press Releases
-- [Praxis Precision Medicines to Present Clinical and Preclinical Data from Epilepsy Portfolio at 2026 American Epilepsy Society (AES) Annual Meeting | PRAX Stock News](https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-to-present-clinical-and-preclinical-data-jepr7r1590l3.html) — _RSS_, Mon, 30 Nov 2026 21:01:00 GMT
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
@@ -292,8 +292,8 @@
 - **Volume**: `1,108,600` (≈ `0.49x` avg)
 - **Market Cap**: $1.53B
 - **EV**: $1.35B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.77` (low `27.19` / high `92.25`; n=11)
-  - Upside to PT (mean): `+164.7%`
+- **Price Target (consensus)**: mean `57.88` (low `27.24` / high `92.43`; n=11)
+  - Upside to PT (mean): `+165.3%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months

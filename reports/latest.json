@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-01 12:00:54 KST",
-    "generated_at_utc": "2026-12-01T03:01:26.989533+00:00",
+    "generated_at_local": "2026-12-01 18:01:00 KST",
+    "generated_at_utc": "2026-12-01T09:01:16.150415+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 1,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
       "IKT"
@@ -101,7 +101,7 @@
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 21.81999969482422,
       "pct": -1.9766420913452043,
-      "pt": 57.76705,
-      "pt_upside": 164.7435875707301,
+      "pt": 57.880577,
+      "pt_upside": 165.2638763039464,
       "mktcap": "$1.53B",
       "ev": "$1.35B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -463,16 +463,9 @@
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Praxis Precision Medicines to Present Clinical and Preclinical Data from Epilepsy Portfolio at 2026 American Epilepsy Society (AES) Annual Meeting | PRAX Stock News",
-          "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-to-present-clinical-and-preclinical-data-jepr7r1590l3.html",
-          "date_text": "Mon, 30 Nov 2026 21:01:00 GMT",
-          "source": "RSS"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
@@ -583,14 +576,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.76705,
-        "low": 27.188625,
-        "high": 92.246925,
-        "median": 59.231777,
+        "mean": 57.880577,
+        "low": 27.242058,
+        "high": 92.428215,
+        "median": 59.348183,
         "analyst_count": 11,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.38462,
-        "upside_pct": 164.7435875707301
+        "upside_pct": 165.2638763039464
       },
       "anchors": {
         "as_of": "2025-09-30",
