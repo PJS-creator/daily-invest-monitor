@@ -1,21 +1,21 @@
-## Daily Report (2026-12-01 18:01:00 KST)
+## Daily Report (2026-12-01 20:59:45 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** IKT
+**Summary:** 1 new PR / 0 new SEC | **Alerts:** -
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 1.23 | -3.15% | 8.88 | +621.54% | $101.3M | $68.2M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
 | GPCR | 19.21 | +5.61% | 104.86 | +445.85% | $1.38B | -$134.7M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
-| IKT | 1.79 | +8.48% | 5.55 | +210.06% | $251.1M | $91.0M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | PRICE +8.5%; VOL 3.3x |
+| IKT | - | - | 5.55 | - | $251.1M | $91.0M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 7.88 | +0.38% | 23.59 | +199.35% | $660.4M | $551.9M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 9.00 | +0.33% | 27.75 | +208.33% | $879.6M | $708.7M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 369.48 | +2.74% | 678.82 | +83.72% | $10.33B | $8.78B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.36 | +4.44% | 39.67 | +282.88% | $310.0M | $269.8M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 21.82 | -1.98% | 57.88 | +165.26% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 21.82 | -1.98% | 57.91 | +165.38% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 13.22 | +4.26% | 25.89 | +95.83% | $683.8M | $378.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 10.75 | +4.98% | 34.70 | +222.79% | $697.9M | $258.9M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
-| CMPS | 9.68 | +1.15% | 23.31 | +140.83% | $1.37B | $1.11B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
+| CMPS | 9.68 | +1.15% | 23.31 | +140.83% | $1.37B | $1.11B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 1 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
 ### Details
@@ -26,7 +26,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `1.23` (-3.15%)
-- **Volume**: `581,500` (≈ `1.04x` avg)
+- **Volume**: `581,500` (≈ `1.02x` avg)
 - **Market Cap**: $101.3M
 - **EV**: $68.2M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
@@ -63,7 +63,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `19.21` (+5.61%)
-- **Volume**: `1,811,400` (≈ `1.47x` avg)
+- **Volume**: `1,811,400` (≈ `1.45x` avg)
 - **Market Cap**: $1.38B
 - **EV**: -$134.7M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `104.86` (low `70.00` / high `145.00`; n=14)
@@ -95,21 +95,18 @@
 
 </details>
 <details>
-<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.79 (+8.48%) | ⚠️ PRICE +8.5%, VOL 3.3x | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
+<summary><strong>IKT — Inhibikase Therapeutics</strong> — Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
 
 
 #### Key Metrics
-- **Close (2026-11-30)**: `1.79` (+8.48%)
-- **Volume**: `1,957,300` (≈ `3.26x` avg)
+- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
 - **Market Cap**: $251.1M
 - **EV**: $91.0M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
-  - Upside to PT (mean): `+210.1%`
 - **Net Cash (anchor)**: $160.1M (as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Burn (anchor)**: ~$2.3M / month
 - **Runway (anchor)**: ~71.0 months
 - **Buyout/SOTP (anchor)**: Bear `1.7` / Base `4.32` / Bull `12.67` (USD/share)
-  - Upside to Base (simple): `+141.3%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -175,7 +172,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `9.00` (+0.33%)
-- **Volume**: `908,400` (≈ `1.10x` avg)
+- **Volume**: `908,400` (≈ `1.09x` avg)
 - **Market Cap**: $879.6M
 - **EV**: $708.7M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
@@ -213,7 +210,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `369.48` (+2.74%)
-- **Volume**: `718,600` (≈ `1.45x` avg)
+- **Volume**: `718,600` (≈ `1.43x` avg)
 - **Market Cap**: $10.33B
 - **EV**: $8.78B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `678.82` (low `189.00` / high `1201.00`; n=22)
@@ -251,7 +248,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `10.36` (+4.44%)
-- **Volume**: `410,100` (≈ `0.60x` avg)
+- **Volume**: `410,100` (≈ `0.59x` avg)
 - **Market Cap**: $310.0M
 - **EV**: $269.8M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -289,11 +286,11 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `21.82` (-1.98%)
-- **Volume**: `1,108,600` (≈ `0.49x` avg)
+- **Volume**: `1,108,600` (≈ `0.48x` avg)
 - **Market Cap**: $1.53B
 - **EV**: $1.35B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.88` (low `27.24` / high `92.43`; n=11)
-  - Upside to PT (mean): `+165.3%`
+- **Price Target (consensus)**: mean `57.91` (low `27.25` / high `92.47`; n=11)
+  - Upside to PT (mean): `+165.4%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -327,7 +324,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `13.22` (+4.26%)
-- **Volume**: `1,914,600` (≈ `1.30x` avg)
+- **Volume**: `1,914,600` (≈ `1.27x` avg)
 - **Market Cap**: $683.8M
 - **EV**: $378.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -365,7 +362,7 @@
 
 #### Key Metrics
 - **Close (2026-11-30)**: `10.75` (+4.98%)
-- **Volume**: `1,033,800` (≈ `1.02x` avg)
+- **Volume**: `1,033,800` (≈ `1.01x` avg)
 - **Market Cap**: $697.9M
 - **EV**: $258.9M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
@@ -397,12 +394,12 @@
 
 </details>
 <details>
-<summary><strong>CMPS — Compass Pathways</strong> — Close 9.68 (+1.15%) | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
+<summary><strong>CMPS — Compass Pathways</strong> — Close 9.68 (+1.15%) | PR 1 / SEC 0 | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
 
 
 #### Key Metrics
 - **Close (2026-11-30)**: `9.68` (+1.15%)
-- **Volume**: `3,023,100` (≈ `0.93x` avg)
+- **Volume**: `3,023,100` (≈ `0.92x` avg)
 - **Market Cap**: $1.37B
 - **EV**: $1.11B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.31` (low `10.00` / high `65.00`; n=16)
@@ -424,7 +421,7 @@
 - Phase 3 관련 데이터/일정 업데이트
 
 #### New Press Releases
-- (신규 없음)
+- [Compass Pathways Appoints Ashley Kaplowitz as VP, Investor Relations | CMPS Stock News](https://www.stocktitan.net/news/CMPS/compass-pathways-appoints-ashley-kaplowitz-as-vp-investor-vd7ckk7tyxec.html) — _RSS_, Tue, 01 Dec 2026 11:30:00 GMT
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)

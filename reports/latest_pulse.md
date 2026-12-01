@@ -1,14 +1,16 @@
-# Pulse Input (2026-12-01 18:01:00 KST)
+# Pulse Input (2026-12-01 20:59:45 KST)
 
-- 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert IKT
+- 전체 판단: **추가 확인 필요**
+- 요약: PR 1건 / SEC 0건 / Alert -
 
 ## Must Watch
-- **IKT** (Inhibikase Therapeutics) — PRICE +8.5%, VOL 3.3x | 주가 +8.48%
-  - 다음 촉매: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed
+- **CMPS** (Compass Pathways) — PR 1건 | 주가 +1.15%
+  - 변화: PR: Compass Pathways Appoints Ashley Kaplowitz as VP, Investor Relations | CMPS Stock News
+  - 다음 촉매: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing
+  - 체크포인트: Phase 3 관련 데이터/일정 업데이트
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트

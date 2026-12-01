@@ -1,18 +1,16 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-01 18:01:00 KST",
-    "generated_at_utc": "2026-12-01T09:01:16.150415+00:00",
+    "generated_at_local": "2026-12-01 20:59:45 KST",
+    "generated_at_utc": "2026-12-01T12:00:41.585784+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
+    "total_new_press": 1,
     "total_new_sec": 0,
-    "alert_tickers": [
-      "IKT"
-    ],
-    "overall_judgement": "행동 고려"
+    "alert_tickers": [],
+    "overall_judgement": "추가 확인 필요"
   },
   "dashboard": [
     {
@@ -47,10 +45,10 @@
     },
     {
       "ticker": "IKT",
-      "close": 1.7899999618530273,
-      "pct": 8.484847740474578,
+      "close": null,
+      "pct": null,
       "pt": 5.55,
-      "pt_upside": 210.05587252943735,
+      "pt_upside": null,
       "mktcap": "$251.1M",
       "ev": "$91.0M",
       "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
@@ -58,7 +56,7 @@
       "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE +8.5%; VOL 3.3x"
+      "alert": "-"
     },
     {
       "ticker": "IMMX",
@@ -124,8 +122,8 @@
       "ticker": "QURE",
       "close": 21.81999969482422,
       "pct": -1.9766420913452043,
-      "pt": 57.880577,
-      "pt_upside": 165.2638763039464,
+      "pt": 57.90587,
+      "pt_upside": 165.37979289585175,
       "mktcap": "$1.53B",
       "ev": "$1.35B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -176,7 +174,7 @@
       "net_cash": "$259.0M ((pro forma))",
       "runway": "19.5m",
       "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -203,7 +201,7 @@
       "close": 1.2300000190734863,
       "pct": -3.149603342816265,
       "volume": 581500.0,
-      "volume_x": 1.041623750812789,
+      "volume_x": 1.0212773430982551,
       "last_price_date": "2026-11-30",
       "market_cap": 101259384,
       "enterprise_value": 68159384.0,
@@ -253,7 +251,7 @@
       "close": 19.209999084472656,
       "pct": 5.607468501747803,
       "volume": 1811400.0,
-      "volume_x": 1.4669380159165286,
+      "volume_x": 1.4510888373344955,
       "last_price_date": "2026-11-30",
       "market_cap": 1375250560,
       "enterprise_value": -134749440.0,
@@ -300,19 +298,16 @@
     {
       "ticker": "IKT",
       "name": "Inhibikase Therapeutics",
-      "close": 1.7899999618530273,
-      "pct": 8.484847740474578,
-      "volume": 1957300.0,
-      "volume_x": 3.263531910849372,
-      "last_price_date": "2026-11-30",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 251082640,
       "enterprise_value": 90982640.0,
       "net_cash_m": 160.1,
       "runway_months": 71.0,
-      "alerts": [
-        "PRICE +8.5%",
-        "VOL 3.3x"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -327,7 +322,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.33333,
-        "upside_pct": 210.05587252943735
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "2025-09-30 + Nov-2025 offering (pro forma est.)",
@@ -343,7 +338,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -356,7 +351,7 @@
       "close": 7.880000114440918,
       "pct": 0.38216828245623,
       "volume": 1348700.0,
-      "volume_x": 0.9720850781661057,
+      "volume_x": 0.970596405475698,
       "last_price_date": "2026-11-30",
       "market_cap": 660442176,
       "enterprise_value": 551942176.0,
@@ -406,7 +401,7 @@
       "close": 9.0,
       "pct": 0.33444517366918447,
       "volume": 908400.0,
-      "volume_x": 1.0952046817468297,
+      "volume_x": 1.0921944885297936,
       "last_price_date": "2026-11-30",
       "market_cap": 879574912,
       "enterprise_value": 708674912.0,
@@ -456,7 +451,7 @@
       "close": 369.4800109863281,
       "pct": 2.7360682730228403,
       "volume": 718600.0,
-      "volume_x": 1.4549945837593772,
+      "volume_x": 1.4304141154363699,
       "last_price_date": "2026-11-30",
       "market_cap": 10327539712,
       "enterprise_value": 8777539712.0,
@@ -508,7 +503,7 @@
       "close": 10.359999656677246,
       "pct": 4.435479606847759,
       "volume": 410100.0,
-      "volume_x": 0.6002740094966539,
+      "volume_x": 0.5944917103124959,
       "last_price_date": "2026-11-30",
       "market_cap": 310011392,
       "enterprise_value": 269811392.0,
@@ -560,7 +555,7 @@
       "close": 21.81999969482422,
       "pct": -1.9766420913452043,
       "volume": 1108600.0,
-      "volume_x": 0.4850915092795739,
+      "volume_x": 0.48168460130019214,
       "last_price_date": "2026-11-30",
       "market_cap": 1530429952,
       "enterprise_value": 1353429952.0,
@@ -576,14 +571,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.880577,
-        "low": 27.242058,
-        "high": 92.428215,
-        "median": 59.348183,
+        "mean": 57.90587,
+        "low": 27.253962,
+        "high": 92.4686,
+        "median": 59.374115,
         "analyst_count": 11,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.38462,
-        "upside_pct": 165.2638763039464
+        "upside_pct": 165.37979289585175
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -612,7 +607,7 @@
       "close": 13.220000267028809,
       "pct": 4.258674675525098,
       "volume": 1914600.0,
-      "volume_x": 1.3027715706474257,
+      "volume_x": 1.2658378489880437,
       "last_price_date": "2026-11-30",
       "market_cap": 683779008,
       "enterprise_value": 378379008.0,
@@ -664,7 +659,7 @@
       "close": 10.75,
       "pct": 4.980471096496375,
       "volume": 1033800.0,
-      "volume_x": 1.024893673973173,
+      "volume_x": 1.011727148794745,
       "last_price_date": "2026-11-30",
       "market_cap": 697899904,
       "enterprise_value": 258899904.0,
@@ -716,16 +711,23 @@
       "close": 9.680000305175781,
       "pct": 1.1494317017695987,
       "volume": 3023100.0,
-      "volume_x": 0.9345190585503347,
+      "volume_x": 0.9225946421699391,
       "last_price_date": "2026-11-30",
       "market_cap": 1371756288,
       "enterprise_value": 1112756288.0,
       "net_cash_m": 259.0,
       "runway_months": 19.5,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Compass Pathways Appoints Ashley Kaplowitz as VP, Investor Relations | CMPS Stock News",
+          "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-appoints-ashley-kaplowitz-as-vp-investor-vd7ckk7tyxec.html",
+          "date_text": "Tue, 01 Dec 2026 11:30:00 GMT",
+          "source": "RSS"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "checklist": [
