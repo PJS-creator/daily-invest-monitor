@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-01 09:11:23 KST",
-    "generated_at_utc": "2026-12-01T00:11:46.546461+00:00",
+    "generated_at_local": "2026-12-01 12:00:54 KST",
+    "generated_at_utc": "2026-12-01T03:01:26.989533+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 17,
+    "total_new_press": 1,
     "total_new_sec": 0,
     "alert_tickers": [
       "IKT"
@@ -41,7 +41,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 8,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 21.81999969482422,
       "pct": -1.9766420913452043,
-      "pt": 57.716736,
-      "pt_upside": 164.51300094972328,
+      "pt": 57.76705,
+      "pt_upside": 164.7435875707301,
       "mktcap": "$1.53B",
       "ev": "$1.35B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -146,7 +146,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 8,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -202,8 +202,8 @@
       "name": "Equillium",
       "close": 1.2300000190734863,
       "pct": -3.149603342816265,
-      "volume": 581523.0,
-      "volume_x": 1.0416649500325115,
+      "volume": 581500.0,
+      "volume_x": 1.041623750812789,
       "last_price_date": "2026-11-30",
       "market_cap": 101259384,
       "enterprise_value": 68159384.0,
@@ -241,7 +241,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -250,66 +252,17 @@
       "name": "Structure Therapeutics",
       "close": 19.209999084472656,
       "pct": 5.607468501747803,
-      "volume": 1810134.0,
-      "volume_x": 1.4659127627818536,
+      "volume": 1811400.0,
+      "volume_x": 1.4669380159165286,
       "last_price_date": "2026-11-30",
       "market_cap": 1375250560,
       "enterprise_value": -134749440.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 8,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Causal AI Market Size, Share, and Global Forecast to 2031 | 36.8% CAGR Creates a USD 761.4 Million Opportunity in Agentic AI, Digital Twins, and Decision Intelligence",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412279/28124/en/causal-ai-market-size-share-and-global-forecast-to-2031-36-8-cagr-creates-a-usd-761-4-million-opportunity-in-agentic-ai-digital-twins-and-decision-intelligence.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Chimeric Antigen Receptor T-Cell Therapy (CAR-T) Pipeline Analysis Report 2026 | 100+ Drugs and 50+ Companies Drive Growth Across Cancer Indications",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412249/28124/en/chimeric-antigen-receptor-t-cell-therapy-car-t-pipeline-analysis-report-2026-100-drugs-and-50-companies-drive-growth-across-cancer-indications.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Preclinical CRO - Global Strategic Business Report 2026: Capitalize on 8% CAGR to Secure the US$11.3 Billion Market as Charles River, IQVIA, Labcorp, and WuXi AppTec Accelerate Through 2032",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412215/28124/en/preclinical-cro-global-strategic-business-report-2026-capitalize-on-8-cagr-to-secure-the-us-11-3-billion-market-as-charles-river-iqvia-labcorp-and-wuxi-apptec-accelerate-through-20.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Clinical Trial Site Management Organizations - Global Strategic Business Report 2026: Capture $3 Billion in Growth by 2032 as IQVIA, ICON plc, Parexel, and Syneos Health Disrupt Trial Execution",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412212/28124/en/clinical-trial-site-management-organizations-global-strategic-business-report-2026-capture-3-billion-in-growth-by-2032-as-iqvia-icon-plc-parexel-and-syneos-health-disrupt-trial-exe.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Non-alcoholic Steatohepatitis Clinical Trials - Global Strategic Business Report 2026: Capitalize on the $4.3B Market by 2032 as Madrigal, Novo Nordisk, Gilead and Akero Accelerate the NASH Race",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412211/28124/en/non-alcoholic-steatohepatitis-clinical-trials-global-strategic-business-report-2026-capitalize-on-the-4-3b-market-by-2032-as-madrigal-novo-nordisk-gilead-and-akero-accelerate-the-n.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "In Silico Clinical Trials - Global Strategic Business Report 2026: Secure 40-60% Cost Savings in a US$5.3 Billion Market by 2032 with Certara, Clarivate, Dassault Systèmes, and Insilico Medicine",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412206/28124/en/in-silico-clinical-trials-global-strategic-business-report-2026-secure-40-60-cost-savings-in-a-us-5-3-billion-market-by-2032-with-certara-clarivate-dassault-syst%c3%a8mes-and-insilico-m.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Global Healthcare Contract Manufacturing Organization (CMO) Market Intelligence Report 2026-2031 | Biologics and Asia Pacific Drive 12.0% CAGR Toward $388.1 Billion",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412177/28124/en/global-healthcare-contract-manufacturing-organization-cmo-market-intelligence-report-2026-2031-biologics-and-asia-pacific-drive-12-0-cagr-toward-388-1-billion.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Attention Long-Term Shareholders of Lincoln Educational Services Corporation (NASDAQ: LINC); Millrose Properties, Inc. (NYSE: MRP); MNTN Inc. (NYSE: MNTN); Unicycive Therapeutics, Inc. (NASDAQ: UNCY): Grabar Law Office is Investigating Claims on Your Behalf",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412167/0/en/attention-long-term-shareholders-of-lincoln-educational-services-corporation-nasdaq-linc-millrose-properties-inc-nyse-mrp-mntn-inc-nyse-mntn-unicycive-therapeutics-inc-nasdaq-uncy-.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -338,7 +291,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -347,8 +302,8 @@
       "name": "Inhibikase Therapeutics",
       "close": 1.7899999618530273,
       "pct": 8.484847740474578,
-      "volume": 1957290.0,
-      "volume_x": 3.263515237207565,
+      "volume": 1957300.0,
+      "volume_x": 3.263531910849372,
       "last_price_date": "2026-11-30",
       "market_cap": 251082640,
       "enterprise_value": 90982640.0,
@@ -389,7 +344,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -398,8 +355,8 @@
       "name": "Immix Biopharma",
       "close": 7.880000114440918,
       "pct": 0.38216828245623,
-      "volume": 1348550.0,
-      "volume_x": 0.9719769646036196,
+      "volume": 1348700.0,
+      "volume_x": 0.9720850781661057,
       "last_price_date": "2026-11-30",
       "market_cap": 660442176,
       "enterprise_value": 551942176.0,
@@ -437,7 +394,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -446,8 +405,8 @@
       "name": "MeiraGTx",
       "close": 9.0,
       "pct": 0.33444517366918447,
-      "volume": 906487.0,
-      "volume_x": 1.092898289677057,
+      "volume": 908400.0,
+      "volume_x": 1.0952046817468297,
       "last_price_date": "2026-11-30",
       "market_cap": 879574912,
       "enterprise_value": 708674912.0,
@@ -485,7 +444,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -494,8 +455,8 @@
       "name": "Praxis Precision Medicines",
       "close": 369.4800109863281,
       "pct": 2.7360682730228403,
-      "volume": 708026.0,
-      "volume_x": 1.433584741387165,
+      "volume": 718600.0,
+      "volume_x": 1.4549945837593772,
       "last_price_date": "2026-11-30",
       "market_cap": 10327539712,
       "enterprise_value": 8777539712.0,
@@ -506,10 +467,10 @@
       "new_sec_count": 0,
       "new_press": [
         {
-          "title": "Praxis Precision Medicines to Present Clinical and Preclinical Data from Epilepsy Portfolio at 2026 American Epilepsy Society (AES) Annual Meeting",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412442/0/en/praxis-precision-medicines-to-present-clinical-and-preclinical-data-from-epilepsy-portfolio-at-2026-american-epilepsy-society-aes-annual-meeting.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
+          "title": "Praxis Precision Medicines to Present Clinical and Preclinical Data from Epilepsy Portfolio at 2026 American Epilepsy Society (AES) Annual Meeting | PRAX Stock News",
+          "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-to-present-clinical-and-preclinical-data-jepr7r1590l3.html",
+          "date_text": "Mon, 30 Nov 2026 21:01:00 GMT",
+          "source": "RSS"
         }
       ],
       "new_sec": [],
@@ -542,7 +503,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -551,8 +514,8 @@
       "name": "Q32 Bio",
       "close": 10.359999656677246,
       "pct": 4.435479606847759,
-      "volume": 410007.0,
-      "volume_x": 0.6001378829838931,
+      "volume": 410100.0,
+      "volume_x": 0.6002740094966539,
       "last_price_date": "2026-11-30",
       "market_cap": 310011392,
       "enterprise_value": 269811392.0,
@@ -592,7 +555,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -601,8 +566,8 @@
       "name": "uniQure",
       "close": 21.81999969482422,
       "pct": -1.9766420913452043,
-      "volume": 1108546.0,
-      "volume_x": 0.4850678804310252,
+      "volume": 1108600.0,
+      "volume_x": 0.4850915092795739,
       "last_price_date": "2026-11-30",
       "market_cap": 1530429952,
       "enterprise_value": 1353429952.0,
@@ -618,14 +583,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.716736,
-        "low": 27.164944,
-        "high": 92.16657,
-        "median": 59.180183,
+        "mean": 57.76705,
+        "low": 27.188625,
+        "high": 92.246925,
+        "median": 59.231777,
         "analyst_count": 11,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.38462,
-        "upside_pct": 164.51300094972328
+        "upside_pct": 164.7435875707301
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -642,7 +607,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -651,66 +618,17 @@
       "name": "ArriVent BioPharma",
       "close": 13.220000267028809,
       "pct": 4.258674675525098,
-      "volume": 1914506.0,
-      "volume_x": 1.3027076092311294,
+      "volume": 1914600.0,
+      "volume_x": 1.3027715706474257,
       "last_price_date": "2026-11-30",
       "market_cap": 683779008,
       "enterprise_value": 378379008.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 8,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Kraken Bond Introduces AeroSeal Gasket Foam for Drywall Air Sealing",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412428/0/en/kraken-bond-introduces-aeroseal-gasket-foam-for-drywall-air-sealing.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Verra raises $5M to unlock institutional memory for consulting firms",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412415/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Exosome Treatment for Hair Loss: None is FDA Approved, and a Practice Offering One Should Say So Before a Patient Has to Ask",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412390/0/en/exosome-treatment-for-hair-loss-none-is-fda-approved-and-a-practice-offering-one-should-say-so-before-a-patient-has-to-ask.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Jin Jiang Hotels Opens First Metropolo Jinjiang Hotels in Southeast Asia in Laos, with Thailand a Market to Watch",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412386/0/en/jin-jiang-hotels-opens-first-metropolo-jinjiang-hotels-in-southeast-asia-in-laos-with-thailand-a-market-to-watch.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "As Canada Weighs New Privacy Legislation, Blue-Pencil Makes the Case for Scheduled Shredding",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412377/0/en/as-canada-weighs-new-privacy-legislation-blue-pencil-makes-the-case-for-scheduled-shredding.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Physical AI Market by Offering, Robot Type, Level of Autonomy, Vertical, and Region - Forecast to 2032 | 47.2% CAGR Unlocks a USD 15.24 Billion Autonomous Robotics Opportunity",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412273/28124/en/physical-ai-market-by-offering-robot-type-level-of-autonomy-vertical-and-region-forecast-to-2032-47-2-cagr-unlocks-a-usd-15-24-billion-autonomous-robotics-opportunity.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Appnigma AI Launches Integration Factory to Build and Maintain Native Integrations for SaaS Companies",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412197/0/en/appnigma-ai-launches-integration-factory-to-build-and-maintain-native-integrations-for-saas-companies.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Digital Logistics Market - Global Forecast 2026-2032 | AI, Cloud Platforms, and Automation Drive 18.83% CAGR as Market Reaches USD 165.22 Billion",
-          "url": "https://www.globenewswire.com/news-release/2026/11/30/3412160/28124/en/digital-logistics-market-global-forecast-2026-2032-ai-cloud-platforms-and-automation-drive-18-83-cagr-as-market-reaches-usd-165-22-billion.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -741,7 +659,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -750,8 +670,8 @@
       "name": "Cullinan Therapeutics",
       "close": 10.75,
       "pct": 4.980471096496375,
-      "volume": 1014636.0,
-      "volume_x": 1.005894774410374,
+      "volume": 1033800.0,
+      "volume_x": 1.024893673973173,
       "last_price_date": "2026-11-30",
       "market_cap": 697899904,
       "enterprise_value": 258899904.0,
@@ -791,7 +711,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -800,8 +722,8 @@
       "name": "Compass Pathways",
       "close": 9.680000305175781,
       "pct": 1.1494317017695987,
-      "volume": 3019239.0,
-      "volume_x": 0.933325522747661,
+      "volume": 3023100.0,
+      "volume_x": 0.9345190585503347,
       "last_price_date": "2026-11-30",
       "market_cap": 1371756288,
       "enterprise_value": 1112756288.0,
@@ -841,7 +763,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -891,7 +815,9 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     }
