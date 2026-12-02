@@ -1,15 +1,18 @@
-# Pulse Input (2026-12-03 03:22:43 KST)
+# Pulse Input (2026-12-03 06:01:00 KST)
 
 - 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert QURE
+- 요약: PR 0건 / SEC 0건 / Alert PRAX, QURE
 
 ## Must Watch
-- **QURE** (uniQure) — PRICE +11.1% | 주가 +11.07%
+- **QURE** (uniQure) — PRICE +12.1% | 주가 +12.12%
   - 다음 촉매: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes
   - 체크포인트: AMT-130 / AMT-191 / AMT-260 업데이트
+- **PRAX** (Praxis Precision Medicines) — PT 678.82→681.91
+  - 다음 촉매: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline
+  - 체크포인트: vormatrigine / elsunersen 등 주요 마일스톤 업데이트
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, QTTB, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
