@@ -1,15 +1,15 @@
-# Pulse Input (2026-12-03 00:00:57 KST)
+# Pulse Input (2026-12-03 03:22:43 KST)
 
-- 전체 판단: **추가 확인 필요**
-- 요약: PR 1건 / SEC 0건 / Alert -
+- 전체 판단: **행동 고려**
+- 요약: PR 0건 / SEC 0건 / Alert QURE
 
 ## Must Watch
-- **MGTX** (MeiraGTx) — PR 1건 | 주가 +3.28%
-  - 변화: PR: MeiraGTx Announces Submission of Marketing Authorisation Application (MAA) to the European Medicines Agency (EMA) for botaretigene sparoparvovec (bota-vec) for the treatment of X-linked retinitis pigmentosa | MGTX Stock News
-  - 다음 촉매: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates
+- **QURE** (uniQure) — PRICE +11.1% | 주가 +11.07%
+  - 다음 촉매: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes
+  - 체크포인트: AMT-130 / AMT-191 / AMT-260 업데이트
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
