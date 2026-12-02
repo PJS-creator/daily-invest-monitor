@@ -1,4 +1,4 @@
-## Daily Report (2026-12-02 06:00:58 KST)
+## Daily Report (2026-12-02 12:00:55 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ
 
@@ -12,7 +12,7 @@
 | MGTX | 9.00 | +0.00% | 27.75 | +208.33% | $879.6M | $708.7M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 389.36 | +5.38% | 678.82 | +74.34% | $10.88B | $9.33B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.28 | -0.77% | 39.67 | +285.86% | $307.6M | $267.4M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 21.78 | -0.18% | 57.58 | +164.37% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 21.78 | -0.18% | 57.56 | +164.28% | $1.53B | $1.35B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 13.66 | +3.33% | 25.89 | +89.52% | $706.5M | $401.1M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 11.47 | +6.70% | 34.70 | +202.53% | $744.6M | $305.6M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 9.68 | +0.00% | 23.31 | +140.83% | $1.37B | $1.11B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -26,7 +26,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `1.33` (+8.13%)
-- **Volume**: `1,028,095` (≈ `1.81x` avg)
+- **Volume**: `1,028,200` (≈ `1.81x` avg)
 - **Market Cap**: $109.5M
 - **EV**: $76.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
@@ -63,7 +63,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `19.14` (-0.36%)
-- **Volume**: `1,102,260` (≈ `0.88x` avg)
+- **Volume**: `1,112,400` (≈ `0.89x` avg)
 - **Market Cap**: $1.37B
 - **EV**: -$139.8M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `104.86` (low `70.00` / high `145.00`; n=14)
@@ -100,7 +100,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `1.71` (-4.47%)
-- **Volume**: `496,140` (≈ `0.79x` avg)
+- **Volume**: `569,800` (≈ `0.91x` avg)
 - **Market Cap**: $239.9M
 - **EV**: $79.8M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
@@ -137,7 +137,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `7.84` (-0.51%)
-- **Volume**: `2,323,783` (≈ `1.67x` avg)
+- **Volume**: `2,333,200` (≈ `1.68x` avg)
 - **Market Cap**: $657.1M
 - **EV**: $548.6M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
@@ -175,7 +175,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `9.00` (+0.00%)
-- **Volume**: `916,416` (≈ `1.10x` avg)
+- **Volume**: `930,200` (≈ `1.12x` avg)
 - **Market Cap**: $879.6M
 - **EV**: $708.7M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
@@ -213,7 +213,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `389.36` (+5.38%)
-- **Volume**: `803,323` (≈ `1.60x` avg)
+- **Volume**: `820,500` (≈ `1.63x` avg)
 - **Market Cap**: $10.88B
 - **EV**: $9.33B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `678.82` (low `189.00` / high `1201.00`; n=22)
@@ -251,7 +251,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `10.28` (-0.77%)
-- **Volume**: `618,777` (≈ `0.90x` avg)
+- **Volume**: `622,100` (≈ `0.90x` avg)
 - **Market Cap**: $307.6M
 - **EV**: $267.4M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -280,6 +280,7 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
+- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
 </details>
 
 </details>
@@ -289,11 +290,11 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `21.78` (-0.18%)
-- **Volume**: `743,758` (≈ `0.32x` avg)
+- **Volume**: `765,100` (≈ `0.33x` avg)
 - **Market Cap**: $1.53B
 - **EV**: $1.35B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.58` (low `27.10` / high `91.95`; n=11)
-  - Upside to PT (mean): `+164.4%`
+- **Price Target (consensus)**: mean `57.56` (low `27.09` / high `91.92`; n=11)
+  - Upside to PT (mean): `+164.3%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -327,7 +328,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `13.66` (+3.33%)
-- **Volume**: `489,219` (≈ `0.32x` avg)
+- **Volume**: `685,500` (≈ `0.45x` avg)
 - **Market Cap**: $706.5M
 - **EV**: $401.1M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -365,7 +366,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `11.47` (+6.70%)
-- **Volume**: `1,068,984` (≈ `1.05x` avg)
+- **Volume**: `1,188,100` (≈ `1.16x` avg)
 - **Market Cap**: $744.6M
 - **EV**: $305.6M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
@@ -402,7 +403,7 @@
 
 #### Key Metrics
 - **Close (2026-12-01)**: `9.68` (+0.00%)
-- **Volume**: `2,256,422` (≈ `0.69x` avg)
+- **Volume**: `2,276,900` (≈ `0.69x` avg)
 - **Market Cap**: $1.37B
 - **EV**: $1.11B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.31` (low `10.00` / high `65.00`; n=16)
