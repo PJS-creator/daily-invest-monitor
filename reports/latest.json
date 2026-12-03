@@ -1,16 +1,15 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-03 06:01:00 KST",
-    "generated_at_utc": "2026-12-02T21:01:15.931556+00:00",
+    "generated_at_local": "2026-12-03 12:00:57 KST",
+    "generated_at_utc": "2026-12-03T03:01:19.252799+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
-    "total_new_sec": 0,
+    "total_new_press": 2,
+    "total_new_sec": 3,
     "alert_tickers": [
-      "PRAX",
       "QURE"
     ],
     "overall_judgement": "행동 고려"
@@ -27,7 +26,7 @@
       "net_cash": "$33.1M (2025-09-30)",
       "runway": "15.2m",
       "next": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -93,10 +92,10 @@
     },
     {
       "ticker": "PRAX",
-      "close": null,
-      "pct": null,
+      "close": 401.7099914550781,
+      "pct": 3.1718734765115997,
       "pt": 681.9091,
-      "pt_upside": null,
+      "pt_upside": 69.75159057657035,
       "mktcap": "$11.23B",
       "ev": "$9.68B",
       "net_cash": "$1.55B ((pro forma))",
@@ -104,7 +103,7 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PT 678.82→681.91"
+      "alert": "-"
     },
     {
       "ticker": "QTTB",
@@ -125,8 +124,8 @@
       "ticker": "QURE",
       "close": 24.420000076293945,
       "pct": 12.121208936724992,
-      "pt": 57.466473,
-      "pt_upside": 135.32544152522905,
+      "pt": 57.41668,
+      "pt_upside": 135.12153898696354,
       "mktcap": "$1.71B",
       "ev": "$1.54B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -147,8 +146,8 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
-      "new_sec": 0,
+      "new_pr": 1,
+      "new_sec": 1,
       "alert": "-"
     },
     {
@@ -178,7 +177,7 @@
       "runway": "19.5m",
       "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "new_pr": 0,
-      "new_sec": 0,
+      "new_sec": 2,
       "alert": "-"
     },
     {
@@ -203,17 +202,24 @@
       "name": "Equillium",
       "close": 1.3600000143051147,
       "pct": 2.255636873816247,
-      "volume": 510065.0,
-      "volume_x": 0.8728952642054157,
+      "volume": 510100.0,
+      "volume_x": 0.8729551611484468,
       "last_price_date": "2026-12-02",
       "market_cap": 111961600,
       "enterprise_value": 78861600.0,
       "net_cash_m": 33.1,
       "runway_months": 15.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Equillium Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) | EQ Stock News",
+          "url": "https://www.stocktitan.net/news/EQ/equillium-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-hph2bymuowct.html",
+          "date_text": "Wed, 02 Dec 2026 21:05:00 GMT",
+          "source": "RSS"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
       "checklist": [],
@@ -253,8 +259,8 @@
       "name": "Structure Therapeutics",
       "close": 19.979999542236328,
       "pct": 4.388715670713084,
-      "volume": 676565.0,
-      "volume_x": 0.5416528230890859,
+      "volume": 790600.0,
+      "volume_x": 0.6329483818025339,
       "last_price_date": "2026-12-02",
       "market_cap": 1430375168,
       "enterprise_value": -79624832.0,
@@ -303,8 +309,8 @@
       "name": "Inhibikase Therapeutics",
       "close": 1.7100000381469727,
       "pct": 0.0,
-      "volume": 210078.0,
-      "volume_x": 0.33329367024745005,
+      "volume": 211300.0,
+      "volume_x": 0.33523240188542447,
       "last_price_date": "2026-12-02",
       "market_cap": 239861072,
       "enterprise_value": 79761072.0,
@@ -353,8 +359,8 @@
       "name": "Immix Biopharma",
       "close": 7.800000190734863,
       "pct": -0.5102035851341613,
-      "volume": 1930660.0,
-      "volume_x": 1.3773359443832107,
+      "volume": 1975400.0,
+      "volume_x": 1.409253532229701,
       "last_price_date": "2026-12-02",
       "market_cap": 653737152,
       "enterprise_value": 545237152.0,
@@ -403,8 +409,8 @@
       "name": "MeiraGTx",
       "close": 9.390000343322754,
       "pct": 4.333337148030592,
-      "volume": 579656.0,
-      "volume_x": 0.6928943354546889,
+      "volume": 589000.0,
+      "volume_x": 0.7040637267324271,
       "last_price_date": "2026-12-02",
       "market_cap": 917689856,
       "enterprise_value": 746789856.0,
@@ -451,18 +457,16 @@
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 401.7099914550781,
+      "pct": 3.1718734765115997,
+      "volume": 1009900.0,
+      "volume_x": 1.9765607568824397,
+      "last_price_date": "2026-12-02",
       "market_cap": 11228418048,
       "enterprise_value": 9678418048.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
-      "alerts": [
-        "PT 678.82→681.91"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -479,7 +483,7 @@
         "analyst_count": 22,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.36364,
-        "upside_pct": null
+        "upside_pct": 69.75159057657035
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -495,7 +499,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -507,8 +511,8 @@
       "name": "Q32 Bio",
       "close": 10.899999618530273,
       "pct": 6.03112744809271,
-      "volume": 332992.0,
-      "volume_x": 0.4806064157446403,
+      "volume": 371900.0,
+      "volume_x": 0.5367622225621989,
       "last_price_date": "2026-12-02",
       "market_cap": 326170304,
       "enterprise_value": 285970304.0,
@@ -549,7 +553,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -559,8 +564,8 @@
       "name": "uniQure",
       "close": 24.420000076293945,
       "pct": 12.121208936724992,
-      "volume": 2285248.0,
-      "volume_x": 1.0050519821564359,
+      "volume": 2308800.0,
+      "volume_x": 1.0154101508469888,
       "last_price_date": "2026-12-02",
       "market_cap": 1712791040,
       "enterprise_value": 1535791040.0,
@@ -578,14 +583,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.466473,
-        "low": 27.047155,
-        "high": 91.76694,
-        "median": 58.923576,
+        "mean": 57.41668,
+        "low": 27.02372,
+        "high": 91.68742,
+        "median": 58.87252,
         "analyst_count": 11,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.38462,
-        "upside_pct": 135.32544152522905
+        "upside_pct": 135.12153898696354
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -613,18 +618,32 @@
       "name": "ArriVent BioPharma",
       "close": 13.510000228881836,
       "pct": -1.0980938521656824,
-      "volume": 839847.0,
-      "volume_x": 0.5537203268863711,
+      "volume": 857800.0,
+      "volume_x": 0.5655569364457206,
       "last_price_date": "2026-12-02",
       "market_cap": 698778688,
       "enterprise_value": 393378688.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 0,
-      "new_sec_count": 0,
-      "new_press": [],
-      "new_sec": [],
+      "new_pr_count": 1,
+      "new_sec_count": 1,
+      "new_press": [
+        {
+          "title": "ArriVent BioPharma Receives FDA Fast Track Designation for ARR-217 in Patients with Relapsed or Refractory Metastatic Colorectal Cancer | AVBP Stock News",
+          "url": "https://www.stocktitan.net/news/AVBP/arri-vent-bio-pharma-receives-fda-fast-track-designation-for-arr-217-qnzx3643exe0.html",
+          "date_text": "Wed, 02 Dec 2026 21:01:00 GMT",
+          "source": "RSS"
+        }
+      ],
+      "new_sec": [
+        {
+          "title": "144  - Report of proposed sale of securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1868279/000195004726011777/0001950047-26-011777-index.htm",
+          "date_text": "",
+          "source": "SEC"
+        }
+      ],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
         "FURVENT / ALPACCA 관련 업데이트"
@@ -665,8 +684,8 @@
       "name": "Cullinan Therapeutics",
       "close": 11.869999885559082,
       "pct": 3.4873549190761244,
-      "volume": 713409.0,
-      "volume_x": 0.6935957439775376,
+      "volume": 723500.0,
+      "volume_x": 0.7034064902009205,
       "last_price_date": "2026-12-02",
       "market_cap": 770611392,
       "enterprise_value": 331611392.0,
@@ -717,8 +736,8 @@
       "name": "Compass Pathways",
       "close": 9.529999732971191,
       "pct": -1.5495926392108283,
-      "volume": 3095716.0,
-      "volume_x": 0.943122601039297,
+      "volume": 3141900.0,
+      "volume_x": 0.9571927464293777,
       "last_price_date": "2026-12-02",
       "market_cap": 1350499584,
       "enterprise_value": 1091499584.0,
@@ -726,9 +745,22 @@
       "runway_months": 19.5,
       "alerts": [],
       "new_pr_count": 0,
-      "new_sec_count": 0,
+      "new_sec_count": 2,
       "new_press": [],
-      "new_sec": [],
+      "new_sec": [
+        {
+          "title": "4  - Statement of changes in beneficial ownership of securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000091/0001816590-26-000091-index.htm",
+          "date_text": "",
+          "source": "SEC"
+        },
+        {
+          "title": "3  - Initial statement of beneficial ownership of securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000089/0001816590-26-000089-index.htm",
+          "date_text": "",
+          "source": "SEC"
+        }
+      ],
       "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "checklist": [
         "Phase 3 관련 데이터/일정 업데이트"
