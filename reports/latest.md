@@ -1,4 +1,4 @@
-## Daily Report (2026-12-03 18:00:51 KST)
+## Daily Report (2026-12-03 22:38:55 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** QURE
 
@@ -26,7 +26,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `1.36` (+2.26%)
-- **Volume**: `510,100` (≈ `0.87x` avg)
+- **Volume**: `510,100` (≈ `0.86x` avg)
 - **Market Cap**: $112.0M
 - **EV**: $78.9M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
@@ -137,7 +137,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `7.80` (-0.51%)
-- **Volume**: `1,975,400` (≈ `1.41x` avg)
+- **Volume**: `1,975,400` (≈ `1.39x` avg)
 - **Market Cap**: $653.7M
 - **EV**: $545.2M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
@@ -175,7 +175,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `9.39` (+4.33%)
-- **Volume**: `589,000` (≈ `0.70x` avg)
+- **Volume**: `589,000` (≈ `0.71x` avg)
 - **Market Cap**: $917.7M
 - **EV**: $746.8M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
@@ -213,7 +213,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `401.71` (+3.17%)
-- **Volume**: `1,009,900` (≈ `1.98x` avg)
+- **Volume**: `1,009,900` (≈ `1.93x` avg)
 - **Market Cap**: $11.23B
 - **EV**: $9.68B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `681.91` (low `189.00` / high `1201.00`; n=22)
@@ -289,7 +289,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `24.42` (+12.12%)
-- **Volume**: `2,308,800` (≈ `1.02x` avg)
+- **Volume**: `2,308,800` (≈ `1.01x` avg)
 - **Market Cap**: $1.71B
 - **EV**: $1.54B (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `57.37` (low `27.00` / high `91.61`; n=11)
@@ -327,7 +327,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `13.51` (-1.10%)
-- **Volume**: `857,800` (≈ `0.57x` avg)
+- **Volume**: `857,800` (≈ `0.56x` avg)
 - **Market Cap**: $698.8M
 - **EV**: $393.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -402,7 +402,7 @@
 
 #### Key Metrics
 - **Close (2026-12-02)**: `9.53` (-1.55%)
-- **Volume**: `3,141,900` (≈ `0.96x` avg)
+- **Volume**: `3,141,900` (≈ `0.95x` avg)
 - **Market Cap**: $1.35B
 - **EV**: $1.09B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.31` (low `10.00` / high `65.00`; n=16)
@@ -466,7 +466,6 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
-- rss https://www.stocktitan.net/rss/news/CRNX -> HTTP 429
 </details>
 
 </details>

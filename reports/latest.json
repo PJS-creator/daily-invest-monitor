@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-03 18:00:51 KST",
-    "generated_at_utc": "2026-12-03T09:02:05.595784+00:00",
+    "generated_at_local": "2026-12-03 22:38:55 KST",
+    "generated_at_utc": "2026-12-03T13:40:32.731954+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -203,7 +203,7 @@
       "close": 1.3600000143051147,
       "pct": 2.255636873816247,
       "volume": 510100.0,
-      "volume_x": 0.8729551611484468,
+      "volume_x": 0.864425363029844,
       "last_price_date": "2026-12-02",
       "market_cap": 111961600,
       "enterprise_value": 78861600.0,
@@ -253,7 +253,7 @@
       "close": 19.979999542236328,
       "pct": 4.388715670713084,
       "volume": 790600.0,
-      "volume_x": 0.6329483818025339,
+      "volume_x": 0.6315685203114865,
       "last_price_date": "2026-12-02",
       "market_cap": 1430375168,
       "enterprise_value": -79624832.0,
@@ -303,7 +303,7 @@
       "close": 1.7100000381469727,
       "pct": 0.0,
       "volume": 211300.0,
-      "volume_x": 0.33523240188542447,
+      "volume_x": 0.33828730245894684,
       "last_price_date": "2026-12-02",
       "market_cap": 239861072,
       "enterprise_value": 79761072.0,
@@ -353,7 +353,7 @@
       "close": 7.800000190734863,
       "pct": -0.5102035851341613,
       "volume": 1975400.0,
-      "volume_x": 1.409253532229701,
+      "volume_x": 1.3934092040906443,
       "last_price_date": "2026-12-02",
       "market_cap": 653737152,
       "enterprise_value": 545237152.0,
@@ -403,7 +403,7 @@
       "close": 9.390000343322754,
       "pct": 4.333337148030592,
       "volume": 589000.0,
-      "volume_x": 0.7040637267324271,
+      "volume_x": 0.7072696270323495,
       "last_price_date": "2026-12-02",
       "market_cap": 917689856,
       "enterprise_value": 746789856.0,
@@ -422,8 +422,8 @@
         "high": 50.0,
         "median": 23.5,
         "analyst_count": 8,
-        "recommendation_key": "none",
-        "recommendation_mean": null,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.5,
         "upside_pct": 195.52714574428185
       },
       "anchors": {
@@ -453,7 +453,7 @@
       "close": 401.7099914550781,
       "pct": 3.1718734765115997,
       "volume": 1009900.0,
-      "volume_x": 1.9765607568824397,
+      "volume_x": 1.9273268573827744,
       "last_price_date": "2026-12-02",
       "market_cap": 11228418048,
       "enterprise_value": 9678418048.0,
@@ -505,7 +505,7 @@
       "close": 10.899999618530273,
       "pct": 6.03112744809271,
       "volume": 371900.0,
-      "volume_x": 0.5367622225621989,
+      "volume_x": 0.5382608053794239,
       "last_price_date": "2026-12-02",
       "market_cap": 326170304,
       "enterprise_value": 285970304.0,
@@ -557,7 +557,7 @@
       "close": 24.420000076293945,
       "pct": 12.121208936724992,
       "volume": 2308800.0,
-      "volume_x": 1.0154101508469888,
+      "volume_x": 1.0083483099203603,
       "last_price_date": "2026-12-02",
       "market_cap": 1712791040,
       "enterprise_value": 1535791040.0,
@@ -580,8 +580,8 @@
         "high": 91.608055,
         "median": 58.821556,
         "analyst_count": 11,
-        "recommendation_key": "strong_buy",
-        "recommendation_mean": 1.38462,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
         "upside_pct": 134.91800909406953
       },
       "anchors": {
@@ -611,7 +611,7 @@
       "close": 13.510000228881836,
       "pct": -1.0980938521656824,
       "volume": 857800.0,
-      "volume_x": 0.5655569364457206,
+      "volume_x": 0.5632067989263747,
       "last_price_date": "2026-12-02",
       "market_cap": 698778688,
       "enterprise_value": 393378688.0,
@@ -663,7 +663,7 @@
       "close": 11.869999885559082,
       "pct": 3.4873549190761244,
       "volume": 723500.0,
-      "volume_x": 0.7034064902009205,
+      "volume_x": 0.7012140161390681,
       "last_price_date": "2026-12-02",
       "market_cap": 770611392,
       "enterprise_value": 331611392.0,
@@ -715,7 +715,7 @@
       "close": 9.529999732971191,
       "pct": -1.5495926392108283,
       "volume": 3141900.0,
-      "volume_x": 0.9571927464293777,
+      "volume_x": 0.95105454783212,
       "last_price_date": "2026-12-02",
       "market_cap": 1350499584,
       "enterprise_value": 1091499584.0,
@@ -808,8 +808,7 @@
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/CRNX -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
