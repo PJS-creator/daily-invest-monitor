@@ -1,15 +1,13 @@
-# Pulse Input (2026-12-03 22:38:55 KST)
+# Pulse Input (2026-12-04 00:01:07 KST)
 
-- 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert QURE
+- 전체 판단: **감시만**
+- 요약: PR 0건 / SEC 0건 / Alert -
 
 ## Must Watch
-- **QURE** (uniQure) — PRICE +12.1% | 주가 +12.12%
-  - 다음 촉매: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes
-  - 체크포인트: AMT-130 / AMT-191 / AMT-260 업데이트
+- 오늘은 즉시 대응할 내용 없음
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
