@@ -1,27 +1,27 @@
-## Daily Report (2026-12-03 12:00:57 KST)
+## Daily Report (2026-12-03 18:00:51 KST)
 
-**Summary:** 2 new PR / 3 new SEC | **Alerts:** QURE
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** QURE
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
-| EQ | 1.36 | +2.26% | 8.88 | +552.57% | $112.0M | $78.9M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 1 | 0 | - |
+| EQ | 1.36 | +2.26% | 8.88 | +552.57% | $112.0M | $78.9M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
 | GPCR | 19.98 | +4.39% | 104.86 | +424.81% | $1.43B | -$79.6M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
 | IKT | 1.71 | +0.00% | 5.55 | +224.56% | $239.9M | $79.8M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 7.80 | -0.51% | 23.59 | +202.42% | $653.7M | $545.2M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 9.39 | +4.33% | 27.75 | +195.53% | $917.7M | $746.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 401.71 | +3.17% | 681.91 | +69.75% | $11.23B | $9.68B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.90 | +6.03% | 39.67 | +263.91% | $326.2M | $286.0M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 24.42 | +12.12% | 57.42 | +135.12% | $1.71B | $1.54B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | PRICE +12.1% |
-| AVBP | 13.51 | -1.10% | 25.89 | +91.63% | $698.8M | $393.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 1 | 1 | - |
+| QURE | 24.42 | +12.12% | 57.37 | +134.92% | $1.71B | $1.54B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | PRICE +12.1% |
+| AVBP | 13.51 | -1.10% | 25.89 | +91.63% | $698.8M | $393.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 11.87 | +3.49% | 34.70 | +192.33% | $770.6M | $331.6M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
-| CMPS | 9.53 | -1.55% | 23.31 | +144.62% | $1.35B | $1.09B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 2 | - |
+| CMPS | 9.53 | -1.55% | 23.31 | +144.62% | $1.35B | $1.09B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
 ### Details
 
 <details>
-<summary><strong>EQ — Equillium</strong> — Close 1.36 (+2.26%) | PR 1 / SEC 0 | Next: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start</summary>
+<summary><strong>EQ — Equillium</strong> — Close 1.36 (+2.26%) | Next: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start</summary>
 
 
 #### Key Metrics
@@ -47,7 +47,7 @@
 - (없음)
 
 #### New Press Releases
-- [Equillium Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) | EQ Stock News](https://www.stocktitan.net/news/EQ/equillium-reports-inducement-grants-under-nasdaq-listing-rule-5635-c-hph2bymuowct.html) — _RSS_, Wed, 02 Dec 2026 21:05:00 GMT
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
@@ -280,7 +280,6 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
-- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
 </details>
 
 </details>
@@ -293,8 +292,8 @@
 - **Volume**: `2,308,800` (≈ `1.02x` avg)
 - **Market Cap**: $1.71B
 - **EV**: $1.54B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.42` (low `27.02` / high `91.69`; n=11)
-  - Upside to PT (mean): `+135.1%`
+- **Price Target (consensus)**: mean `57.37` (low `27.00` / high `91.61`; n=11)
+  - Upside to PT (mean): `+134.9%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -323,7 +322,7 @@
 
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 13.51 (-1.10%) | PR 1 / SEC 1 | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 13.51 (-1.10%) | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
@@ -350,10 +349,10 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- [ArriVent BioPharma Receives FDA Fast Track Designation for ARR-217 in Patients with Relapsed or Refractory Metastatic Colorectal Cancer | AVBP Stock News](https://www.stocktitan.net/news/AVBP/arri-vent-bio-pharma-receives-fda-fast-track-designation-for-arr-217-qnzx3643exe0.html) — _RSS_, Wed, 02 Dec 2026 21:01:00 GMT
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
-- [144  - Report of proposed sale of securities](https://www.sec.gov/Archives/edgar/data/1868279/000195004726011777/0001950047-26-011777-index.htm)
+- (신규 없음)
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
@@ -398,7 +397,7 @@
 
 </details>
 <details>
-<summary><strong>CMPS — Compass Pathways</strong> — Close 9.53 (-1.55%) | PR 0 / SEC 2 | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
+<summary><strong>CMPS — Compass Pathways</strong> — Close 9.53 (-1.55%) | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
 
 
 #### Key Metrics
@@ -428,8 +427,7 @@
 - (신규 없음)
 
 #### New SEC Filings (EDGAR)
-- [4  - Statement of changes in beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1816590/000181659026000091/0001816590-26-000091-index.htm)
-- [3  - Initial statement of beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1816590/000181659026000089/0001816590-26-000089-index.htm)
+- (신규 없음)
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
@@ -468,6 +466,7 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
+- rss https://www.stocktitan.net/rss/news/CRNX -> HTTP 429
 </details>
 
 </details>
