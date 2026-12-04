@@ -1,6 +1,6 @@
-## Daily Report (2026-12-04 12:00:57 KST)
+## Daily Report (2026-12-04 18:00:49 KST)
 
-**Summary:** 0 new PR / 5 new SEC | **Alerts:** -
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
@@ -8,12 +8,12 @@
 | EQ | 1.38 | +1.47% | 8.88 | +543.12% | $113.6M | $80.5M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
 | GPCR | 20.79 | +4.05% | 104.86 | +404.36% | $1.49B | -$21.6M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
 | IKT | 1.71 | +0.00% | 5.55 | +224.56% | $239.9M | $79.8M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
-| IMMX | - | - | 23.59 | - | $648.7M | $540.2M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
+| IMMX | 7.74 | -0.77% | 23.59 | +204.77% | $648.7M | $540.2M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 9.36 | -0.32% | 27.75 | +196.47% | $914.8M | $743.9M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 387.12 | -3.63% | 681.91 | +76.15% | $10.82B | $9.27B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 11.30 | +3.67% | 39.67 | +251.03% | $338.1M | $297.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 24.28 | -0.57% | 57.32 | +136.07% | $1.70B | $1.53B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 13.16 | -2.59% | 25.89 | +96.72% | $680.7M | $375.3M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 5 | - |
+| QURE | 24.28 | -0.57% | 57.27 | +135.89% | $1.70B | $1.53B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 13.16 | -2.59% | 25.89 | +96.72% | $680.7M | $375.3M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 11.75 | -1.01% | 34.70 | +195.32% | $762.8M | $323.8M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 9.71 | +1.89% | 23.53 | +142.32% | $1.38B | $1.12B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
@@ -132,18 +132,21 @@
 
 </details>
 <details>
-<summary><strong>IMMX — Immix Biopharma</strong> — Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
+<summary><strong>IMMX — Immix Biopharma</strong> — Close 7.74 (-0.77%) | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
 
 
 #### Key Metrics
-- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
+- **Close (2026-12-03)**: `7.74` (-0.77%)
+- **Volume**: `1,234,200` (≈ `0.87x` avg)
 - **Market Cap**: $648.7M
 - **EV**: $540.2M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
+  - Upside to PT (mean): `+204.8%`
 - **Net Cash (anchor)**: $108.5M (as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Burn (anchor)**: ~$1.4M / month
 - **Runway (anchor)**: ~76.0 months
 - **Buyout/SOTP (anchor)**: Bear `8.82` / Base `32.69` / Bull `67.43` (USD/share)
+  - Upside to Base (simple): `+322.4%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -289,8 +292,8 @@
 - **Volume**: `1,625,700` (≈ `0.71x` avg)
 - **Market Cap**: $1.70B
 - **EV**: $1.53B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.32` (low `26.98` / high `91.53`; n=11)
-  - Upside to PT (mean): `+136.1%`
+- **Price Target (consensus)**: mean `57.27` (low `26.96` / high `91.46`; n=11)
+  - Upside to PT (mean): `+135.9%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -319,7 +322,7 @@
 
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 13.16 (-2.59%) | PR 0 / SEC 5 | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 13.16 (-2.59%) | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
@@ -349,11 +352,7 @@
 - (신규 없음)
 
 #### New SEC Filings (EDGAR)
-- [4  - Statement of changes in beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1868279/000110465926134474/0001104659-26-134474-index.htm)
-- [4  - Statement of changes in beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1868279/000110465926134473/0001104659-26-134473-index.htm)
-- [4  - Statement of changes in beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1868279/000110465926134471/0001104659-26-134471-index.htm)
-- [4  - Statement of changes in beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1868279/000110465926134470/0001104659-26-134470-index.htm)
-- [3  - Initial statement of beneficial ownership of securities](https://www.sec.gov/Archives/edgar/data/1868279/000110465926134467/0001104659-26-134467-index.htm)
+- (신규 없음)
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
