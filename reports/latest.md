@@ -1,4 +1,4 @@
-## Daily Report (2026-12-05 18:00:47 KST)
+## Daily Report (2026-12-06 00:00:47 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -26,7 +26,7 @@
 
 #### Key Metrics
 - **Close (2026-12-04)**: `1.37` (-0.72%)
-- **Volume**: `406,100` (≈ `0.68x` avg)
+- **Volume**: `406,100` (≈ `0.69x` avg)
 - **Market Cap**: $112.4M
 - **EV**: $79.3M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
@@ -63,7 +63,7 @@
 
 #### Key Metrics
 - **Close (2026-12-04)**: `20.02` (-3.70%)
-- **Volume**: `856,200` (≈ `0.67x` avg)
+- **Volume**: `856,200` (≈ `0.68x` avg)
 - **Market Cap**: $1.43B
 - **EV**: -$76.8M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `102.00` (low `70.00` / high `140.00`; n=14)
@@ -213,7 +213,7 @@
 
 #### Key Metrics
 - **Close (2026-12-04)**: `392.43` (+1.37%)
-- **Volume**: `669,000` (≈ `1.26x` avg)
+- **Volume**: `669,000` (≈ `1.25x` avg)
 - **Market Cap**: $10.97B
 - **EV**: $9.42B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `681.91` (low `189.00` / high `1201.00`; n=22)
@@ -251,7 +251,7 @@
 
 #### Key Metrics
 - **Close (2026-12-04)**: `11.88` (+5.13%)
-- **Volume**: `370,600` (≈ `0.54x` avg)
+- **Volume**: `370,600` (≈ `0.55x` avg)
 - **Market Cap**: $355.5M
 - **EV**: $315.3M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -266,7 +266,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+191 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+192 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
