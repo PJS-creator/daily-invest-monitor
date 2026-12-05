@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-05 13:36:32 KST",
-    "generated_at_utc": "2026-12-05T04:36:49.695679+00:00",
+    "generated_at_local": "2026-12-05 18:00:47 KST",
+    "generated_at_utc": "2026-12-05T09:01:03.524514+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -9,10 +9,8 @@
   "summary": {
     "total_new_press": 0,
     "total_new_sec": 0,
-    "alert_tickers": [
-      "GPCR"
-    ],
-    "overall_judgement": "행동 고려"
+    "alert_tickers": [],
+    "overall_judgement": "감시만"
   },
   "dashboard": [
     {
@@ -43,7 +41,7 @@
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PT 104.86→102.00"
+      "alert": "-"
     },
     {
       "ticker": "IKT",
@@ -152,10 +150,10 @@
     },
     {
       "ticker": "CGEM",
-      "close": null,
-      "pct": null,
+      "close": 11.029999732971191,
+      "pct": -6.127661847053689,
       "pt": 34.7,
-      "pt_upside": null,
+      "pt_upside": 214.5965624665771,
       "mktcap": "$716.1M",
       "ev": "$277.1M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
@@ -259,9 +257,7 @@
       "enterprise_value": -76761088.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
-      "alerts": [
-        "PT 104.86→102.00"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -548,7 +544,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -660,11 +657,11 @@
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 11.029999732971191,
+      "pct": -6.127661847053689,
+      "volume": 906900.0,
+      "volume_x": 0.8761396142821674,
+      "last_price_date": "2026-12-04",
       "market_cap": 716077760,
       "enterprise_value": 277077760.0,
       "net_cash_m": 439.0,
@@ -686,7 +683,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": null
+        "upside_pct": 214.5965624665771
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -702,7 +699,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
