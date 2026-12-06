@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-06 12:00:47 KST",
-    "generated_at_utc": "2026-12-06T03:01:04.933072+00:00",
+    "generated_at_local": "2026-12-06 13:09:26 KST",
+    "generated_at_utc": "2026-12-06T04:09:42.814349+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -15,10 +15,10 @@
   "dashboard": [
     {
       "ticker": "EQ",
-      "close": 1.3700000047683716,
-      "pct": -0.7246369925949403,
+      "close": null,
+      "pct": null,
       "pt": 8.875,
-      "pt_upside": 547.8102167233578,
+      "pt_upside": null,
       "mktcap": "$112.4M",
       "ev": "$79.3M",
       "net_cash": "$33.1M (2025-09-30)",
@@ -198,11 +198,11 @@
     {
       "ticker": "EQ",
       "name": "Equillium",
-      "close": 1.3700000047683716,
-      "pct": -0.7246369925949403,
-      "volume": 406100.0,
-      "volume_x": 0.6876395894820436,
-      "last_price_date": "2026-12-04",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 112373224,
       "enterprise_value": 79273224.0,
       "net_cash_m": 33.1,
@@ -222,7 +222,7 @@
         "analyst_count": 8,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.125,
-        "upside_pct": 547.8102167233578
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -238,7 +238,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
