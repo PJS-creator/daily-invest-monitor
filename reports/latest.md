@@ -1,4 +1,4 @@
-## Daily Report (2026-12-07 13:25:04 KST)
+## Daily Report (2026-12-07 18:00:53 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -12,7 +12,7 @@
 | MGTX | 9.18 | -1.92% | 27.75 | +202.29% | $897.2M | $726.3M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 392.43 | +1.37% | 681.91 | +73.77% | $10.97B | $9.42B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 11.88 | +5.13% | 39.67 | +233.89% | $355.5M | $315.3M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 23.11 | -4.82% | 57.39 | +148.32% | $1.62B | $1.44B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 23.11 | -4.82% | 57.54 | +148.99% | $1.62B | $1.44B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 12.72 | -3.34% | 25.89 | +103.53% | $657.9M | $352.5M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 11.03 | -6.13% | 34.70 | +214.60% | $716.1M | $277.1M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 9.76 | +0.51% | 23.53 | +141.08% | $1.38B | $1.12B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -52,6 +52,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>GPCR — Structure Therapeutics</strong> — Close 20.02 (-3.70%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
@@ -85,6 +89,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.73 (+1.17%) | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
@@ -117,6 +125,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -152,6 +164,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>MGTX — MeiraGTx</strong> — Close 9.18 (-1.92%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
@@ -185,6 +201,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -220,6 +240,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>QTTB — Q32 Bio</strong> — Close 11.88 (+5.13%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
@@ -254,6 +278,11 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
+- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
+</details>
+
 </details>
 <details>
 <summary><strong>QURE — uniQure</strong> — Close 23.11 (-4.82%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
@@ -264,8 +293,8 @@
 - **Volume**: `841,600` (≈ `0.37x` avg)
 - **Market Cap**: $1.62B
 - **EV**: $1.44B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.39` (low `27.01` / high `91.64`; n=11)
-  - Upside to PT (mean): `+148.3%`
+- **Price Target (consensus)**: mean `57.54` (low `27.08` / high `91.89`; n=11)
+  - Upside to PT (mean): `+149.0%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -287,6 +316,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -322,6 +355,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 11.03 (-6.13%) | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
@@ -356,7 +393,7 @@
 - (신규 없음)
 
 <details><summary>DEBUG(Press source errors)</summary>
-- rss https://www.stocktitan.net/rss/news/CGEM -> HTTP 429
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
 </details>
 
 </details>
@@ -393,6 +430,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
@@ -423,5 +464,9 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>

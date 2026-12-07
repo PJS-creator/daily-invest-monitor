@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-07 13:25:04 KST",
-    "generated_at_utc": "2026-12-07T04:25:33.726026+00:00",
+    "generated_at_local": "2026-12-07 18:00:53 KST",
+    "generated_at_utc": "2026-12-07T09:01:11.682857+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -122,8 +122,8 @@
       "ticker": "QURE",
       "close": 23.110000610351562,
       "pct": -4.818781067570022,
-      "pt": 57.38561,
-      "pt_upside": 148.3150518580926,
+      "pt": 57.54132,
+      "pt_upside": 148.9888294257585,
       "mktcap": "$1.62B",
       "ev": "$1.44B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -239,7 +239,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -287,7 +289,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -335,7 +339,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -383,7 +389,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -431,7 +439,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -481,7 +491,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -531,7 +543,10 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
+        ],
         "sec_error": null
       }
     },
@@ -557,14 +572,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.38561,
-        "low": 27.009094,
-        "high": 91.6378,
-        "median": 58.84066,
+        "mean": 57.54132,
+        "low": 27.082384,
+        "high": 91.88646,
+        "median": 59.000324,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 148.3150518580926
+        "upside_pct": 148.9888294257585
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -581,7 +596,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -631,7 +648,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -682,7 +701,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "rss https://www.stocktitan.net/rss/news/CGEM -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
@@ -733,7 +752,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -783,7 +804,9 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     }
