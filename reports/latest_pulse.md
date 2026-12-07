@@ -1,13 +1,15 @@
-# Pulse Input (2026-12-07 18:00:53 KST)
+# Pulse Input (2026-12-08 00:01:07 KST)
 
-- 전체 판단: **감시만**
-- 요약: PR 0건 / SEC 0건 / Alert -
+- 전체 판단: **추가 확인 필요**
+- 요약: PR 1건 / SEC 0건 / Alert -
 
 ## Must Watch
-- 오늘은 즉시 대응할 내용 없음
+- **IMMX** (Immix Biopharma) — PR 1건 | 주가 -1.84%
+  - 변화: PR: Immix Biopharma Announces Key Appointments in Clinical Development and Medical Affairs, including William Go, M.D., Ph.D., as Chief Medical Officer | IMMX Stock News
+  - 다음 촉매: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
