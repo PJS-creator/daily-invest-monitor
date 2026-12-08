@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-08 09:38:46 KST",
-    "generated_at_utc": "2026-12-08T00:39:19.848277+00:00",
+    "generated_at_local": "2026-12-08 12:01:03 KST",
+    "generated_at_utc": "2026-12-08T03:01:22.406959+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -92,10 +92,10 @@
     },
     {
       "ticker": "PRAX",
-      "close": null,
-      "pct": null,
+      "close": 392.8900146484375,
+      "pct": 0.11722395872946212,
       "pt": 681.9091,
-      "pt_upside": null,
+      "pt_upside": 73.5623392236578,
       "mktcap": "$10.98B",
       "ev": "$9.43B",
       "net_cash": "$1.55B ((pro forma))",
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 22.469999313354492,
       "pct": -2.7693694508618805,
-      "pt": 57.647694,
-      "pt_upside": 156.55405323372,
+      "pt": 57.616367,
+      "pt_upside": 156.4146362290146,
       "mktcap": "$1.58B",
       "ev": "$1.40B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -202,8 +202,8 @@
       "name": "Equillium",
       "close": 1.2100000381469727,
       "pct": -11.678829639745182,
-      "volume": 731522.0,
-      "volume_x": 1.2386690169344583,
+      "volume": 731600.0,
+      "volume_x": 1.2388010925020023,
       "last_price_date": "2026-12-07",
       "market_cap": 99612896,
       "enterprise_value": 66512896.0,
@@ -254,8 +254,8 @@
       "name": "Structure Therapeutics",
       "close": 18.760000228881836,
       "pct": -6.293707293064587,
-      "volume": 1090510.0,
-      "volume_x": 0.8615857931691608,
+      "volume": 1090800.0,
+      "volume_x": 0.8618149152129927,
       "last_price_date": "2026-12-07",
       "market_cap": 1343035008,
       "enterprise_value": -166964992.0,
@@ -304,8 +304,8 @@
       "name": "Inhibikase Therapeutics",
       "close": 1.6699999570846558,
       "pct": -3.46821163741744,
-      "volume": 403909.0,
-      "volume_x": 0.6509065593610655,
+      "volume": 403900.0,
+      "volume_x": 0.6508920557005027,
       "last_price_date": "2026-12-07",
       "market_cap": 234250272,
       "enterprise_value": 74150272.0,
@@ -354,8 +354,8 @@
       "name": "Immix Biopharma",
       "close": 7.53000020980835,
       "pct": -1.1810981247033059,
-      "volume": 997722.0,
-      "volume_x": 0.7070220903213736,
+      "volume": 997700.0,
+      "volume_x": 0.7070065003213666,
       "last_price_date": "2026-12-07",
       "market_cap": 631107840,
       "enterprise_value": 522607840.0,
@@ -404,8 +404,8 @@
       "name": "MeiraGTx",
       "close": 9.130000114440918,
       "pct": -0.5446643689834385,
-      "volume": 928196.0,
-      "volume_x": 1.1233377385983512,
+      "volume": 928200.0,
+      "volume_x": 1.1233425795489203,
       "last_price_date": "2026-12-07",
       "market_cap": 892279872,
       "enterprise_value": 721379872.0,
@@ -452,11 +452,11 @@
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 392.8900146484375,
+      "pct": 0.11722395872946212,
+      "volume": 473500.0,
+      "volume_x": 0.8856178283191964,
+      "last_price_date": "2026-12-07",
       "market_cap": 10981885952,
       "enterprise_value": 9431885952.0,
       "net_cash_m": 1550.0,
@@ -477,8 +477,8 @@
         "median": 604.0,
         "analyst_count": 22,
         "recommendation_key": "strong_buy",
-        "recommendation_mean": 1.36364,
-        "upside_pct": null
+        "recommendation_mean": 1.34783,
+        "upside_pct": 73.5623392236578
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -494,7 +494,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -506,8 +506,8 @@
       "name": "Q32 Bio",
       "close": 11.829999923706055,
       "pct": -0.4208770223333991,
-      "volume": 329656.0,
-      "volume_x": 0.4855930343377922,
+      "volume": 329700.0,
+      "volume_x": 0.48565784763865993,
       "last_price_date": "2026-12-07",
       "market_cap": 353999520,
       "enterprise_value": 313799520.0,
@@ -548,7 +548,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -575,14 +576,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.647694,
-        "low": 27.132448,
-        "high": 92.05633,
-        "median": 59.10939,
+        "mean": 57.616367,
+        "low": 27.117704,
+        "high": 92.0063,
+        "median": 59.07727,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 156.55405323372
+        "upside_pct": 156.4146362290146
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -610,8 +611,8 @@
       "name": "ArriVent BioPharma",
       "close": 12.239999771118164,
       "pct": -3.773588725110655,
-      "volume": 676289.0,
-      "volume_x": 0.44618362638457393,
+      "volume": 676300.0,
+      "volume_x": 0.44619088366643156,
       "last_price_date": "2026-12-07",
       "market_cap": 633090368,
       "enterprise_value": 327690368.0,
@@ -652,8 +653,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/AVBP -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
@@ -663,8 +663,8 @@
       "name": "Cullinan Therapeutics",
       "close": 10.539999961853027,
       "pct": -4.44242776954421,
-      "volume": 752535.0,
-      "volume_x": 0.7284424929869496,
+      "volume": 752500.0,
+      "volume_x": 0.7284086135165535,
       "last_price_date": "2026-12-07",
       "market_cap": 684266560,
       "enterprise_value": 245266560.0,
@@ -715,8 +715,8 @@
       "name": "Compass Pathways",
       "close": 9.640000343322754,
       "pct": -1.229506995337748,
-      "volume": 2533374.0,
-      "volume_x": 0.762556622682906,
+      "volume": 2534400.0,
+      "volume_x": 0.7628654531575508,
       "last_price_date": "2026-12-07",
       "market_cap": 1366087808,
       "enterprise_value": 1107087808.0,
