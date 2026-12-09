@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-09 16:48:06 KST",
-    "generated_at_utc": "2026-12-09T07:48:22.780619+00:00",
+    "generated_at_local": "2026-12-09 18:01:04 KST",
+    "generated_at_utc": "2026-12-09T09:02:19.739258+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
+    "total_new_press": 20,
     "total_new_sec": 0,
     "alert_tickers": [],
-    "overall_judgement": "감시만"
+    "overall_judgement": "추가 확인 필요"
   },
   "dashboard": [
     {
@@ -39,7 +39,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -54,7 +54,7 @@
       "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
       "runway": "71.0m",
       "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -69,7 +69,7 @@
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
       "runway": "76.0m",
       "next": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -122,14 +122,14 @@
       "ticker": "QURE",
       "close": 22.110000610351562,
       "pct": -1.602130458406259,
-      "pt": 57.616367,
-      "pt_upside": 160.58962193345621,
+      "pt": 57.62263,
+      "pt_upside": 160.61794848174708,
       "mktcap": "$1.55B",
       "ev": "$1.37B",
       "net_cash": "$177.0M (2025-09-30)",
       "runway": "15.9m",
       "next": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -144,7 +144,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -159,7 +159,7 @@
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -239,9 +239,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -258,9 +256,58 @@
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Bonito Biosciences and DaltonTx Expand Collaboration to Advance AI-Driven Small Molecule Delivery Ligand Discovery",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418001/0/en/bonito-biosciences-and-daltontx-expand-collaboration-to-advance-ai-driven-small-molecule-delivery-ligand-discovery.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Global Recombinant Proteins Market Forecast to 2031 | Projected to Reach USD 3.90 Billion as Biologics, Cell and Gene Therapy, and AI Driven Protein Engineering Accelerate Growth",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417615/28124/en/global-recombinant-proteins-market-forecast-to-2031-projected-to-reach-usd-3-90-billion-as-biologics-cell-and-gene-therapy-and-ai-driven-protein-engineering-accelerate-growth.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "AI in Drug Screening Market Forecast to Grow from $0.34 Billion (2025) to $1.14 Billion by 2031, Profiling Absci, Atomwise, BenchSci & 17 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417537/28124/en/ai-in-drug-screening-market-forecast-to-grow-from-0-34-billion-2025-to-1-14-billion-by-2031-profiling-absci-atomwise-benchsci-17-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Comprehensive Global Corporate Wellness Market Assessment, Competitive Intelligence & Forecasting",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417475/0/en/comprehensive-global-corporate-wellness-market-assessment-competitive-intelligence-forecasting.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "AI-Enabled Behavioral Therapy Market Forecast to Grow from $2.3 Billion (2025) to $7.7 Billion by 2032, Profiling Wysa, Limbic, Ellipsis Health, Flow Neuroscience & 6 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417428/28124/en/ai-enabled-behavioral-therapy-market-forecast-to-grow-from-2-3-billion-2025-to-7-7-billion-by-2032-profiling-wysa-limbic-ellipsis-health-flow-neuroscience-6-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "AI in Healthcare Market Forecast to Grow from $66.6 Billion (2025) to $534.5 Billion by 2032, Profiling Accenture, Advantech, aetherAI, Aignostics & Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417417/28124/en/ai-in-healthcare-market-forecast-to-grow-from-66-6-billion-2025-to-534-5-billion-by-2032-profiling-accenture-advantech-aetherai-aignostics-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pharmaceutical Services Outsourcing Market Forecast to Grow from $95.47 Billion (2026) to $152.16 Billion by 2032, Profiling Charles River Laboratories, IQVIA, Thermo Fisher Scientific & 18 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417363/28124/en/pharmaceutical-services-outsourcing-market-forecast-to-grow-from-95-47-billion-2026-to-152-16-billion-by-2032-profiling-charles-river-laboratories-iqvia-thermo-fisher-scientific-18.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Capricor Releases Additional Analyses Supporting HOPE-3 Results for Deramiocel in Duchenne Muscular Dystrophy",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417281/0/en/capricor-releases-additional-analyses-supporting-hope-3-results-for-deramiocel-in-duchenne-muscular-dystrophy.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -289,9 +336,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -308,9 +353,16 @@
       "net_cash_m": 160.1,
       "runway_months": 71.0,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Avalo Therapeutics Appoints Chadwick J. Orevillo as Chief Development Officer",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416189/0/en/avalo-therapeutics-appoints-chadwick-j-orevillo-as-chief-development-officer.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
       "checklist": [],
@@ -339,9 +391,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -358,9 +408,16 @@
       "net_cash_m": 108.5,
       "runway_months": 76.0,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Immix Biopharma Announces Key Appointments in Clinical Development and Medical Affairs, including William Go, M.D., Ph.D., as Chief Medical Officer",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416327/0/en/immix-biopharma-announces-key-appointments-in-clinical-development-and-medical-affairs-including-william-go-m-d-ph-d-as-chief-medical-officer.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
       "checklist": [],
@@ -389,9 +446,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -439,9 +494,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -491,9 +544,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -543,10 +594,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -563,23 +611,30 @@
       "net_cash_m": 177.0,
       "runway_months": 15.9,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Cell and Gene Therapy Manufacturing Services Market Forecast to Grow from $9.48 Billion (2025) to $21.28 Billion by 2030, Profiling Thermo Fisher Scientific, Lonza, Catalent & 18 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416529/28124/en/cell-and-gene-therapy-manufacturing-services-market-forecast-to-grow-from-9-48-billion-2025-to-21-28-billion-by-2030-profiling-thermo-fisher-scientific-lonza-catalent-18-other-key-.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
       "checklist": [
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.616367,
-        "low": 27.117704,
-        "high": 92.0063,
-        "median": 59.07727,
+        "mean": 57.62263,
+        "low": 27.120651,
+        "high": 92.016304,
+        "median": 59.083694,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 160.58962193345621
+        "upside_pct": 160.61794848174708
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -596,9 +651,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -615,9 +668,58 @@
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Furnished Quarters Stands Out as White Plains’ Best Apartment Rental Company in 2026",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3417966/0/en/furnished-quarters-stands-out-as-white-plains-best-apartment-rental-company-in-2026.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Intermestic Partners Publishes 2027 Border and Trade Agenda Setting Out Five Priorities for Congress",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3417914/0/en/intermestic-partners-publishes-2027-border-and-trade-agenda-setting-out-five-priorities-for-congress.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "USS Zumwalt (DDG 1000) Completes Build Yard Modernization Period",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417885/14858/en/uss-zumwalt-ddg-1000-completes-build-yard-modernization-period.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "THOUSANDS OF CHICAGOANS KICKED OFF THE HOLIDAY SEASON AT 900 NORTH MICHIGAN SHOPS' 10TH ANNUAL \"ILLUMINATE 900,\" RAISING MORE THAN $26,000 FOR  MAKE-A-WISH ILLINOIS",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417821/0/en/thousands-of-chicagoans-kicked-off-the-holiday-season-at-900-north-michigan-shops-10th-annual-illuminate-900-raising-more-than-26-000-for-make-a-wish-illinois.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "J.D. Glass Completes Space Shuttle Endeavour Glass Enclosure, Selected for Two Federal Courthouses",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417745/0/en/j-d-glass-completes-space-shuttle-endeavour-glass-enclosure-selected-for-two-federal-courthouses.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Solitaire x Alex Armen Launches Private Jewellery Legacy Consultations for Toronto Families",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417737/0/en/solitaire-x-alex-armen-launches-private-jewellery-legacy-consultations-for-toronto-families.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Golf Tickets Augusta Provides 2027 Masters Golf Packages and VIP Hospitality Packages in Augusta, Georgia",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417701/0/en/golf-tickets-augusta-provides-2027-masters-golf-packages-and-vip-hospitality-packages-in-augusta-georgia.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Simple Modern Partners with Two-Time ‘Dancing with the Stars’ Champion Daniella Karagach to Debut New Chrome Collection",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417671/0/en/simple-modern-partners-with-two-time-dancing-with-the-stars-champion-daniella-karagach-to-debut-new-chrome-collection.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -648,9 +750,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -667,9 +767,16 @@
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "T-Cypher Bio Welcomes Owen Hughes as Independent Chair and Tim Clackson, Ph.D., to its Board of Directors",
+          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417093/0/en/t-cypher-bio-welcomes-owen-hughes-as-independent-chair-and-tim-clackson-ph-d-to-its-board-of-directors.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
@@ -700,9 +807,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -752,9 +857,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -804,9 +907,7 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }
