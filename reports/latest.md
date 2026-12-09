@@ -1,41 +1,41 @@
-## Daily Report (2026-12-09 18:01:04 KST)
+## Daily Report (2026-12-10 00:01:08 KST)
 
-**Summary:** 20 new PR / 0 new SEC | **Alerts:** -
+**Summary:** 14 new PR / 0 new SEC | **Alerts:** -
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
-| EQ | 1.12 | -7.44% | 8.88 | +692.41% | $92.2M | $59.1M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 18.51 | -1.33% | 102.00 | +451.05% | $1.33B | -$184.9M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 8 | 0 | - |
-| IKT | 1.57 | -5.99% | 5.55 | +253.50% | $220.2M | $60.1M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 1 | 0 | - |
-| IMMX | 7.12 | -5.44% | 23.59 | +231.30% | $596.7M | $488.2M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 1 | 0 | - |
-| MGTX | 9.23 | +1.10% | 27.75 | +200.65% | $902.1M | $731.2M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 371.00 | -5.57% | 681.91 | +83.80% | $10.37B | $8.82B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
-| QTTB | 11.05 | -6.59% | 39.67 | +258.97% | $330.7M | $290.5M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 22.11 | -1.60% | 57.62 | +160.62% | $1.55B | $1.37B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 1 | 0 | - |
-| AVBP | 11.35 | -7.27% | 25.89 | +128.10% | $587.1M | $281.7M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 8 | 0 | - |
-| CGEM | 10.06 | -4.55% | 34.70 | +244.93% | $653.1M | $214.1M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 1 | 0 | - |
-| CMPS | 8.95 | -7.16% | 23.53 | +162.90% | $1.27B | $1.01B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
+| EQ | 1.16 | +3.57% | 8.88 | +665.09% | $95.5M | $62.4M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
+| GPCR | 18.81 | +1.62% | 102.00 | +442.26% | $1.35B | -$163.4M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 6 | 0 | - |
+| IKT | 1.58 | +0.64% | 5.55 | +251.27% | $221.6M | $61.5M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
+| IMMX | 7.39 | +3.79% | 23.59 | +219.20% | $619.4M | $510.9M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
+| MGTX | 9.51 | +3.03% | 27.75 | +191.80% | $927.5M | $756.6M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
+| PRAX | 378.00 | +1.89% | 681.91 | +80.40% | $10.58B | $9.03B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
+| QTTB | 11.39 | +3.08% | 39.67 | +248.26% | $340.8M | $300.6M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
+| QURE | 22.39 | +1.27% | 57.68 | +157.61% | $1.58B | $1.41B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 11.36 | +0.09% | 25.89 | +127.90% | $587.6M | $282.2M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 8 | 0 | - |
+| CGEM | 10.26 | +1.99% | 34.70 | +238.21% | $666.1M | $227.1M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
+| CMPS | 9.18 | +2.57% | 23.53 | +156.31% | $1.30B | $1.04B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
 ### Details
 
 <details>
-<summary><strong>EQ — Equillium</strong> — Close 1.12 (-7.44%) | Next: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start</summary>
+<summary><strong>EQ — Equillium</strong> — Close 1.16 (+3.57%) | Next: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `1.12` (-7.44%)
-- **Volume**: `625,200` (≈ `1.05x` avg)
-- **Market Cap**: $92.2M
-- **EV**: $59.1M (calc; net cash as-of 2025-09-30)
+- **Close (2026-12-09)**: `1.16` (+3.57%)
+- **Volume**: `20,394` (≈ `0.03x` avg)
+- **Market Cap**: $95.5M
+- **EV**: $62.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
-  - Upside to PT (mean): `+692.4%`
+  - Upside to PT (mean): `+665.1%`
 - **Net Cash (anchor)**: $33.1M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$2.2M / month
 - **Runway (anchor)**: ~15.2 months
 - **Buyout/SOTP (anchor)**: Bear `0.52` / Base `1.56` / Bull `4.99` (USD/share)
-  - Upside to Base (simple): `+39.3%`
+  - Upside to Base (simple): `+34.5%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -54,20 +54,20 @@
 
 </details>
 <details>
-<summary><strong>GPCR — Structure Therapeutics</strong> — Close 18.51 (-1.33%) | PR 8 / SEC 0 | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
+<summary><strong>GPCR — Structure Therapeutics</strong> — Close 18.81 (+1.62%) | PR 6 / SEC 0 | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `18.51` (-1.33%)
-- **Volume**: `596,800` (≈ `0.49x` avg)
-- **Market Cap**: $1.33B
-- **EV**: -$184.9M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
+- **Close (2026-12-09)**: `18.81` (+1.62%)
+- **Volume**: `44,422` (≈ `0.04x` avg)
+- **Market Cap**: $1.35B
+- **EV**: -$163.4M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `102.00` (low `70.00` / high `140.00`; n=14)
-  - Upside to PT (mean): `+451.1%`
+  - Upside to PT (mean): `+442.3%`
 - **Net Cash (anchor)**: $1.51B (as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Burn (anchor)**: ~$53.0M / quarter
 - **Buyout/SOTP (anchor)**: Bear `42.88` / Base `106.51` / Bull `336.75` (USD/share)
-  - Upside to Base (simple): `+475.4%`
+  - Upside to Base (simple): `+466.2%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -80,35 +80,33 @@
 - (없음)
 
 #### New Press Releases
-- [Bonito Biosciences and DaltonTx Expand Collaboration to Advance AI-Driven Small Molecule Delivery Ligand Discovery](https://www.globenewswire.com/news-release/2026/12/09/3418001/0/en/bonito-biosciences-and-daltontx-expand-collaboration-to-advance-ai-driven-small-molecule-delivery-ligand-discovery.html) — _GlobeNewswire_
-- [Global Recombinant Proteins Market Forecast to 2031 | Projected to Reach USD 3.90 Billion as Biologics, Cell and Gene Therapy, and AI Driven Protein Engineering Accelerate Growth](https://www.globenewswire.com/news-release/2026/12/08/3417615/28124/en/global-recombinant-proteins-market-forecast-to-2031-projected-to-reach-usd-3-90-billion-as-biologics-cell-and-gene-therapy-and-ai-driven-protein-engineering-accelerate-growth.html) — _GlobeNewswire_
-- [AI in Drug Screening Market Forecast to Grow from $0.34 Billion (2025) to $1.14 Billion by 2031, Profiling Absci, Atomwise, BenchSci & 17 Other Key Players](https://www.globenewswire.com/news-release/2026/12/08/3417537/28124/en/ai-in-drug-screening-market-forecast-to-grow-from-0-34-billion-2025-to-1-14-billion-by-2031-profiling-absci-atomwise-benchsci-17-other-key-players.html) — _GlobeNewswire_
-- [Comprehensive Global Corporate Wellness Market Assessment, Competitive Intelligence & Forecasting](https://www.globenewswire.com/news-release/2026/12/08/3417475/0/en/comprehensive-global-corporate-wellness-market-assessment-competitive-intelligence-forecasting.html) — _GlobeNewswire_
-- [AI-Enabled Behavioral Therapy Market Forecast to Grow from $2.3 Billion (2025) to $7.7 Billion by 2032, Profiling Wysa, Limbic, Ellipsis Health, Flow Neuroscience & 6 Other Key Players](https://www.globenewswire.com/news-release/2026/12/08/3417428/28124/en/ai-enabled-behavioral-therapy-market-forecast-to-grow-from-2-3-billion-2025-to-7-7-billion-by-2032-profiling-wysa-limbic-ellipsis-health-flow-neuroscience-6-other-key-players.html) — _GlobeNewswire_
-- [AI in Healthcare Market Forecast to Grow from $66.6 Billion (2025) to $534.5 Billion by 2032, Profiling Accenture, Advantech, aetherAI, Aignostics & Other Key Players](https://www.globenewswire.com/news-release/2026/12/08/3417417/28124/en/ai-in-healthcare-market-forecast-to-grow-from-66-6-billion-2025-to-534-5-billion-by-2032-profiling-accenture-advantech-aetherai-aignostics-other-key-players.html) — _GlobeNewswire_
-- [Pharmaceutical Services Outsourcing Market Forecast to Grow from $95.47 Billion (2026) to $152.16 Billion by 2032, Profiling Charles River Laboratories, IQVIA, Thermo Fisher Scientific & 18 Other Key Players](https://www.globenewswire.com/news-release/2026/12/08/3417363/28124/en/pharmaceutical-services-outsourcing-market-forecast-to-grow-from-95-47-billion-2026-to-152-16-billion-by-2032-profiling-charles-river-laboratories-iqvia-thermo-fisher-scientific-18.html) — _GlobeNewswire_
-- [Capricor Releases Additional Analyses Supporting HOPE-3 Results for Deramiocel in Duchenne Muscular Dystrophy](https://www.globenewswire.com/news-release/2026/12/08/3417281/0/en/capricor-releases-additional-analyses-supporting-hope-3-results-for-deramiocel-in-duchenne-muscular-dystrophy.html) — _GlobeNewswire_
+- [Genomics in Cancer Care - Global Strategic Business Report 2026: Capitalize on 16.2% CAGR to Secure the $33.5 Billion 2032 Market](https://www.globenewswire.com/news-release/2026/12/09/3418357/28124/en/genomics-in-cancer-care-global-strategic-business-report-2026-capitalize-on-16-2-cagr-to-secure-the-33-5-billion-2032-market.html) — _GlobeNewswire_
+- [Bioinductive Implant Market Forecast to Grow from $2.14 Billion (2026) to $3.2 Billion by 2030, Profiling Smith & Nephew, Arthrex, Zimmer Biomet, CONMED & 7 Other Key Players](https://www.globenewswire.com/news-release/2026/12/09/3418342/28124/en/bioinductive-implant-market-forecast-to-grow-from-2-14-billion-2026-to-3-2-billion-by-2030-profiling-smith-nephew-arthrex-zimmer-biomet-conmed-7-other-key-players.html) — _GlobeNewswire_
+- [Synthetic DNA Market Forecast to Grow from $1.5 Billion (2025) to $5.3 Billion by 2032, Profiling Twist Bioscience, Integrated DNA Technologies, Codexis, Eurofins Scientific & 6 Other Key Players](https://www.globenewswire.com/news-release/2026/12/09/3418337/28124/en/synthetic-dna-market-forecast-to-grow-from-1-5-billion-2025-to-5-3-billion-by-2032-profiling-twist-bioscience-integrated-dna-technologies-codexis-eurofins-scientific-6-other-key-pl.html) — _GlobeNewswire_
+- [Medidata’s Integrated Patient Payment & Travel Solution Reduces Patient and Site Burden to Help Keep Clinical Trials on Time, on Track and on Budget](https://www.globenewswire.com/news-release/2026/12/09/3418164/0/en/medidata-s-integrated-patient-payment-travel-solution-reduces-patient-and-site-burden-to-help-keep-clinical-trials-on-time-on-track-and-on-budget.html) — _GlobeNewswire_
+- [AEON Reports Comparable Behavior of ABP-450 and BOTOX® Across Four Stress Conditions in Completed Pilot Forced Degradation Study](https://www.globenewswire.com/news-release/2026/12/09/3418165/0/en/aeon-reports-comparable-behavior-of-abp-450-and-botox-across-four-stress-conditions-in-completed-pilot-forced-degradation-study.html) — _GlobeNewswire_
+- [Cellbricks Reaches €25 Million in Total Funding to Advance Living Human Tissue Implants Toward the Clinic](https://www.globenewswire.com/news-release/2026/12/09/3418039/0/en/cellbricks-reaches-25-million-in-total-funding-to-advance-living-human-tissue-implants-toward-the-clinic.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
 </details>
 <details>
-<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.57 (-5.99%) | PR 1 / SEC 0 | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
+<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.58 (+0.64%) | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `1.57` (-5.99%)
-- **Volume**: `501,300` (≈ `0.81x` avg)
-- **Market Cap**: $220.2M
-- **EV**: $60.1M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
+- **Close (2026-12-09)**: `1.58` (+0.64%)
+- **Volume**: `17,843` (≈ `0.03x` avg)
+- **Market Cap**: $221.6M
+- **EV**: $61.5M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
-  - Upside to PT (mean): `+253.5%`
+  - Upside to PT (mean): `+251.3%`
 - **Net Cash (anchor)**: $160.1M (as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Burn (anchor)**: ~$2.3M / month
 - **Runway (anchor)**: ~71.0 months
 - **Buyout/SOTP (anchor)**: Bear `1.7` / Base `4.32` / Bull `12.67` (USD/share)
-  - Upside to Base (simple): `+175.2%`
+  - Upside to Base (simple): `+173.4%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -120,28 +118,28 @@
 - (없음)
 
 #### New Press Releases
-- [Avalo Therapeutics Appoints Chadwick J. Orevillo as Chief Development Officer](https://www.globenewswire.com/news-release/2026/12/07/3416189/0/en/avalo-therapeutics-appoints-chadwick-j-orevillo-as-chief-development-officer.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
 </details>
 <details>
-<summary><strong>IMMX — Immix Biopharma</strong> — Close 7.12 (-5.44%) | PR 1 / SEC 0 | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
+<summary><strong>IMMX — Immix Biopharma</strong> — Close 7.39 (+3.79%) | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `7.12` (-5.44%)
-- **Volume**: `1,008,000` (≈ `0.72x` avg)
-- **Market Cap**: $596.7M
-- **EV**: $488.2M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
+- **Close (2026-12-09)**: `7.39` (+3.79%)
+- **Volume**: `60,626` (≈ `0.04x` avg)
+- **Market Cap**: $619.4M
+- **EV**: $510.9M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
-  - Upside to PT (mean): `+231.3%`
+  - Upside to PT (mean): `+219.2%`
 - **Net Cash (anchor)**: $108.5M (as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Burn (anchor)**: ~$1.4M / month
 - **Runway (anchor)**: ~76.0 months
 - **Buyout/SOTP (anchor)**: Bear `8.82` / Base `32.69` / Bull `67.43` (USD/share)
-  - Upside to Base (simple): `+359.1%`
+  - Upside to Base (simple): `+342.4%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -154,28 +152,28 @@
 - (없음)
 
 #### New Press Releases
-- [Immix Biopharma Announces Key Appointments in Clinical Development and Medical Affairs, including William Go, M.D., Ph.D., as Chief Medical Officer](https://www.globenewswire.com/news-release/2026/12/07/3416327/0/en/immix-biopharma-announces-key-appointments-in-clinical-development-and-medical-affairs-including-william-go-m-d-ph-d-as-chief-medical-officer.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
 </details>
 <details>
-<summary><strong>MGTX — MeiraGTx</strong> — Close 9.23 (+1.10%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
+<summary><strong>MGTX — MeiraGTx</strong> — Close 9.51 (+3.03%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `9.23` (+1.10%)
-- **Volume**: `499,900` (≈ `0.60x` avg)
-- **Market Cap**: $902.1M
-- **EV**: $731.2M (calc; net cash as-of 2025 Q3 (pro forma))
+- **Close (2026-12-09)**: `9.51` (+3.03%)
+- **Volume**: `24,674` (≈ `0.03x` avg)
+- **Market Cap**: $927.5M
+- **EV**: $756.6M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
-  - Upside to PT (mean): `+200.7%`
+  - Upside to PT (mean): `+191.8%`
 - **Net Cash (anchor)**: $170.9M (as-of 2025 Q3 (pro forma))
 - **Burn (anchor)**: ~$34.5M / quarter
 - **Runway (anchor)**: ~21.4 months
 - **Buyout/SOTP (anchor)**: Bear `6.4` / Base `23.31` / Bull `76.34` (USD/share)
-  - Upside to Base (simple): `+152.5%`
+  - Upside to Base (simple): `+145.1%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -195,21 +193,21 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 371.00 (-5.57%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 378.00 (+1.89%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `371.00` (-5.57%)
-- **Volume**: `836,300` (≈ `1.55x` avg)
-- **Market Cap**: $10.37B
-- **EV**: $8.82B (calc; net cash as-of (pro forma))
+- **Close (2026-12-09)**: `378.00` (+1.89%)
+- **Volume**: `35,311` (≈ `0.06x` avg)
+- **Market Cap**: $10.58B
+- **EV**: $9.03B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `681.91` (low `189.00` / high `1201.00`; n=22)
-  - Upside to PT (mean): `+83.8%`
+  - Upside to PT (mean): `+80.4%`
 - **Net Cash (anchor)**: $1.55B (as-of (pro forma))
 - **Burn (anchor)**: ~$600M / year
 - **Runway (anchor)**: ~31.0 months
 - **Buyout/SOTP (anchor)**: Bear `162` / Base `471` / Bull `1485` (USD/share)
-  - Upside to Base (simple): `+27.0%`
+  - Upside to Base (simple): `+24.6%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -229,27 +227,27 @@
 
 </details>
 <details>
-<summary><strong>QTTB — Q32 Bio</strong> — Close 11.05 (-6.59%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
+<summary><strong>QTTB — Q32 Bio</strong> — Close 11.39 (+3.08%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `11.05` (-6.59%)
-- **Volume**: `262,500` (≈ `0.39x` avg)
-- **Market Cap**: $330.7M
-- **EV**: $290.5M (calc; net cash as-of (pro forma est.))
+- **Close (2026-12-09)**: `11.39` (+3.08%)
+- **Volume**: `13,137` (≈ `0.02x` avg)
+- **Market Cap**: $340.8M
+- **EV**: $300.6M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
-  - Upside to PT (mean): `+259.0%`
+  - Upside to PT (mean): `+248.3%`
 - **Net Cash (anchor)**: $40.2M (as-of (pro forma est.))
 - **Burn (anchor)**: ~$3.0M / month
 - **Runway (anchor)**: ~13.2 months
 - **Buyout/SOTP (anchor)**: Bear `4.26` / Base `11.96` / Bull `42.84` (USD/share)
-  - Upside to Base (simple): `+8.2%`
+  - Upside to Base (simple): `+5.0%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+195 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+196 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -263,21 +261,21 @@
 
 </details>
 <details>
-<summary><strong>QURE — uniQure</strong> — Close 22.11 (-1.60%) | PR 1 / SEC 0 | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
+<summary><strong>QURE — uniQure</strong> — Close 22.39 (+1.27%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `22.11` (-1.60%)
-- **Volume**: `696,900` (≈ `0.31x` avg)
-- **Market Cap**: $1.55B
-- **EV**: $1.37B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.62` (low `27.12` / high `92.02`; n=11)
-  - Upside to PT (mean): `+160.6%`
+- **Close (2026-12-09)**: `22.39` (+1.27%)
+- **Volume**: `20,640` (≈ `0.01x` avg)
+- **Market Cap**: $1.58B
+- **EV**: $1.41B (calc; net cash as-of 2025-09-30)
+- **Price Target (consensus)**: mean `57.68` (low `27.15` / high `92.11`; n=11)
+  - Upside to PT (mean): `+157.6%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
 - **Buyout/SOTP (anchor)**: Bear `8.2` / Base `36.2` / Bull `122.0` (USD/share)
-  - Upside to Base (simple): `+63.7%`
+  - Upside to Base (simple): `+61.7%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -290,28 +288,28 @@
 - AMT-130 / AMT-191 / AMT-260 업데이트
 
 #### New Press Releases
-- [Cell and Gene Therapy Manufacturing Services Market Forecast to Grow from $9.48 Billion (2025) to $21.28 Billion by 2030, Profiling Thermo Fisher Scientific, Lonza, Catalent & 18 Other Key Players](https://www.globenewswire.com/news-release/2026/12/07/3416529/28124/en/cell-and-gene-therapy-manufacturing-services-market-forecast-to-grow-from-9-48-billion-2025-to-21-28-billion-by-2030-profiling-thermo-fisher-scientific-lonza-catalent-18-other-key-.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 11.35 (-7.27%) | PR 8 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 11.36 (+0.09%) | PR 8 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `11.35` (-7.27%)
-- **Volume**: `524,100` (≈ `0.35x` avg)
-- **Market Cap**: $587.1M
-- **EV**: $281.7M (calc; net cash as-of 2025-09-30)
+- **Close (2026-12-09)**: `11.36` (+0.09%)
+- **Volume**: `14,542` (≈ `0.01x` avg)
+- **Market Cap**: $587.6M
+- **EV**: $282.2M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
-  - Upside to PT (mean): `+128.1%`
+  - Upside to PT (mean): `+127.9%`
 - **Net Cash (anchor)**: $305.4M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$14.4M / month
 - **Runway (anchor)**: ~21.2 months
 - **Buyout/SOTP (anchor)**: Bear `20.57` / Base `56.74` / Bull `130.82` (USD/share)
-  - Upside to Base (simple): `+399.9%`
+  - Upside to Base (simple): `+399.5%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -324,34 +322,34 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- [Furnished Quarters Stands Out as White Plains’ Best Apartment Rental Company in 2026](https://www.globenewswire.com/news-release/2026/12/09/3417966/0/en/furnished-quarters-stands-out-as-white-plains-best-apartment-rental-company-in-2026.html) — _GlobeNewswire_
-- [Intermestic Partners Publishes 2027 Border and Trade Agenda Setting Out Five Priorities for Congress](https://www.globenewswire.com/news-release/2026/12/09/3417914/0/en/intermestic-partners-publishes-2027-border-and-trade-agenda-setting-out-five-priorities-for-congress.html) — _GlobeNewswire_
-- [USS Zumwalt (DDG 1000) Completes Build Yard Modernization Period](https://www.globenewswire.com/news-release/2026/12/08/3417885/14858/en/uss-zumwalt-ddg-1000-completes-build-yard-modernization-period.html) — _GlobeNewswire_
-- [THOUSANDS OF CHICAGOANS KICKED OFF THE HOLIDAY SEASON AT 900 NORTH MICHIGAN SHOPS' 10TH ANNUAL "ILLUMINATE 900," RAISING MORE THAN $26,000 FOR  MAKE-A-WISH ILLINOIS](https://www.globenewswire.com/news-release/2026/12/08/3417821/0/en/thousands-of-chicagoans-kicked-off-the-holiday-season-at-900-north-michigan-shops-10th-annual-illuminate-900-raising-more-than-26-000-for-make-a-wish-illinois.html) — _GlobeNewswire_
-- [J.D. Glass Completes Space Shuttle Endeavour Glass Enclosure, Selected for Two Federal Courthouses](https://www.globenewswire.com/news-release/2026/12/08/3417745/0/en/j-d-glass-completes-space-shuttle-endeavour-glass-enclosure-selected-for-two-federal-courthouses.html) — _GlobeNewswire_
-- [Solitaire x Alex Armen Launches Private Jewellery Legacy Consultations for Toronto Families](https://www.globenewswire.com/news-release/2026/12/08/3417737/0/en/solitaire-x-alex-armen-launches-private-jewellery-legacy-consultations-for-toronto-families.html) — _GlobeNewswire_
-- [Golf Tickets Augusta Provides 2027 Masters Golf Packages and VIP Hospitality Packages in Augusta, Georgia](https://www.globenewswire.com/news-release/2026/12/08/3417701/0/en/golf-tickets-augusta-provides-2027-masters-golf-packages-and-vip-hospitality-packages-in-augusta-georgia.html) — _GlobeNewswire_
-- [Simple Modern Partners with Two-Time ‘Dancing with the Stars’ Champion Daniella Karagach to Debut New Chrome Collection](https://www.globenewswire.com/news-release/2026/12/08/3417671/0/en/simple-modern-partners-with-two-time-dancing-with-the-stars-champion-daniella-karagach-to-debut-new-chrome-collection.html) — _GlobeNewswire_
+- [Myseum.AI Details Post-Quantum Cryptography Peer-to-Peer Communications Platform, Privacy-First Social Media Progress and Path to Scale and Revenue in Letter to Shareholders](https://www.globenewswire.com/news-release/2026/12/09/3418322/0/en/myseum-ai-details-post-quantum-cryptography-peer-to-peer-communications-platform-privacy-first-social-media-progress-and-path-to-scale-and-revenue-in-letter-to-shareholders.html) — _GlobeNewswire_
+- [Last Mile Delivery Market Forecast to Grow from $190.14 Billion (2026) to $331.26 Billion by 2032, Profiling Amazon, DHL Group, FedEx, UPS & 21 Other Key Players](https://www.globenewswire.com/news-release/2026/12/09/3418285/28124/en/last-mile-delivery-market-forecast-to-grow-from-190-14-billion-2026-to-331-26-billion-by-2032-profiling-amazon-dhl-group-fedex-ups-21-other-key-players.html) — _GlobeNewswire_
+- [AAA Game Veterans Launch Little YAYMEE! Village, Designed to Be a Preschooler’s First Console Gaming Experience](https://www.globenewswire.com/news-release/2026/12/09/3418240/0/en/aaa-game-veterans-launch-little-yaymee-village-designed-to-be-a-preschooler-s-first-console-gaming-experience.html) — _GlobeNewswire_
+- [Fieldstone Bio Appoints Alice Dineen as Global Head of Mining Sales](https://www.globenewswire.com/news-release/2026/12/09/3418253/0/en/fieldstone-bio-appoints-alice-dineen-as-global-head-of-mining-sales.html) — _GlobeNewswire_
+- [The Boeing Company (NYSE: BA) SHAREHOLDER ALERT: Investors With Losses May Seek to Lead the Class Action in The Boeing Company Securities Lawsuit - Contact Portnoy Law Firm](https://www.globenewswire.com/news-release/2026/12/09/3418261/0/en/the-boeing-company-nyse-ba-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-the-boeing-company-securities-lawsuit-contact-portnoy-law-firm.html) — _GlobeNewswire_
+- [CTERA Brings Hybrid PQC Protection to Enterprise File Data in Transit As NSA Urges Immediate Post-Quantum Transition](https://www.globenewswire.com/news-release/2026/12/09/3418187/0/en/ctera-brings-hybrid-pqc-protection-to-enterprise-file-data-in-transit-as-nsa-urges-immediate-post-quantum-transition.html) — _GlobeNewswire_
+- [Stable Home Fund Receives Grant from Capital One to Expand Rent Relief and Provide Resident Services in Partnership with Esusu](https://www.globenewswire.com/news-release/2026/12/09/3418150/0/en/stable-home-fund-receives-grant-from-capital-one-to-expand-rent-relief-and-provide-resident-services-in-partnership-with-esusu.html) — _GlobeNewswire_
+- [iPronics Appoints Manufacturing Veteran Dr. Olivier Potavin to Scale High-Volume OCS Production for AI Data Centers](https://www.globenewswire.com/news-release/2026/12/09/3418183/0/en/ipronics-appoints-manufacturing-veteran-dr-olivier-potavin-to-scale-high-volume-ocs-production-for-ai-data-centers.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
 </details>
 <details>
-<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 10.06 (-4.55%) | PR 1 / SEC 0 | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
+<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 10.26 (+1.99%) | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `10.06` (-4.55%)
-- **Volume**: `602,200` (≈ `0.58x` avg)
-- **Market Cap**: $653.1M
-- **EV**: $214.1M (calc; net cash as-of (net cash as of latest filings))
+- **Close (2026-12-09)**: `10.26` (+1.99%)
+- **Volume**: `16,860` (≈ `0.02x` avg)
+- **Market Cap**: $666.1M
+- **EV**: $227.1M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
-  - Upside to PT (mean): `+244.9%`
+  - Upside to PT (mean): `+238.2%`
 - **Net Cash (anchor)**: $439.0M (as-of (net cash as of latest filings))
 - **Burn (anchor)**: ~$36.5M / quarter
 - **Buyout/SOTP (anchor)**: Bear `8.6` / Base `17.9` / Bull `45.9` (USD/share)
-  - Upside to Base (simple): `+77.9%`
+  - Upside to Base (simple): `+74.5%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -364,28 +362,28 @@
 - CLN-978 / CLN-049 업데이트
 
 #### New Press Releases
-- [T-Cypher Bio Welcomes Owen Hughes as Independent Chair and Tim Clackson, Ph.D., to its Board of Directors](https://www.globenewswire.com/news-release/2026/12/08/3417093/0/en/t-cypher-bio-welcomes-owen-hughes-as-independent-chair-and-tim-clackson-ph-d-to-its-board-of-directors.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
 </details>
 <details>
-<summary><strong>CMPS — Compass Pathways</strong> — Close 8.95 (-7.16%) | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
+<summary><strong>CMPS — Compass Pathways</strong> — Close 9.18 (+2.57%) | Next: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-08)**: `8.95` (-7.16%)
-- **Volume**: `1,813,700` (≈ `0.55x` avg)
-- **Market Cap**: $1.27B
-- **EV**: $1.01B (calc; net cash as-of (pro forma))
+- **Close (2026-12-09)**: `9.18` (+2.57%)
+- **Volume**: `565,660` (≈ `0.18x` avg)
+- **Market Cap**: $1.30B
+- **EV**: $1.04B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.53` (low `10.00` / high `65.00`; n=17)
-  - Upside to PT (mean): `+162.9%`
+  - Upside to PT (mean): `+156.3%`
 - **Net Cash (anchor)**: $259.0M (as-of (pro forma))
 - **Burn (anchor)**: ~$13.3M / month
 - **Runway (anchor)**: ~19.5 months
 - **Buyout/SOTP (anchor)**: Bear `4.51` / Base `16.12` / Bull `60.45` (USD/share)
-  - Upside to Base (simple): `+80.1%`
+  - Upside to Base (simple): `+75.6%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
