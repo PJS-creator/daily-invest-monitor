@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-09 12:00:54 KST",
-    "generated_at_utc": "2026-12-09T03:01:13.212077+00:00",
+    "generated_at_local": "2026-12-09 16:48:06 KST",
+    "generated_at_utc": "2026-12-09T07:48:22.780619+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -122,8 +122,8 @@
       "ticker": "QURE",
       "close": 22.110000610351562,
       "pct": -1.602130458406259,
-      "pt": 57.628895,
-      "pt_upside": 160.6462840757184,
+      "pt": 57.616367,
+      "pt_upside": 160.58962193345621,
       "mktcap": "$1.55B",
       "ev": "$1.37B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -572,14 +572,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.628895,
-        "low": 27.1236,
-        "high": 92.0263,
-        "median": 59.090115,
+        "mean": 57.616367,
+        "low": 27.117704,
+        "high": 92.0063,
+        "median": 59.07727,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 160.6462840757184
+        "upside_pct": 160.58962193345621
       },
       "anchors": {
         "as_of": "2025-09-30",
