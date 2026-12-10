@@ -1,16 +1,14 @@
-# Pulse Input (2026-12-10 10:37:33 KST)
+# Pulse Input (2026-12-10 12:00:57 KST)
 
-- 전체 판단: **추가 확인 필요**
-- 요약: PR 0건 / SEC 1건 / Alert -
+- 전체 판단: **행동 고려**
+- 요약: PR 0건 / SEC 0건 / Alert GPCR
 
 ## Must Watch
-- **AVBP** (ArriVent BioPharma) — SEC 1건 | 주가 -7.27%
-  - 변화: SEC: 144  - Report of proposed sale of securities
-  - 다음 촉매: early-2026: FURVENT Phase 3 topline
-  - 체크포인트: FURVENT / ALPACCA 관련 업데이트
+- **GPCR** (Structure Therapeutics) — PRICE +10.0% | 주가 +9.99%
+  - 다음 촉매: 2026 Q1: ACCESS II 44-week results (company guidance)
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
