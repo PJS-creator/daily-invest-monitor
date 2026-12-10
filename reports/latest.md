@@ -1,4 +1,4 @@
-## Daily Report (2026-12-10 12:00:57 KST)
+## Daily Report (2026-12-10 18:00:58 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** GPCR
 
@@ -12,7 +12,7 @@
 | MGTX | 9.35 | +1.30% | 27.75 | +196.79% | $913.8M | $742.9M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 373.58 | +0.70% | 681.91 | +82.53% | $10.44B | $8.89B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 11.14 | +0.81% | 39.67 | +256.07% | $333.4M | $293.2M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 22.14 | +0.14% | 57.69 | +160.58% | $1.55B | $1.38B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 22.14 | +0.14% | 57.54 | +159.90% | $1.55B | $1.38B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.92 | +5.02% | 25.89 | +117.19% | $616.5M | $311.1M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 10.32 | +2.58% | 34.70 | +236.24% | $670.0M | $231.0M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 9.13 | +2.01% | 23.53 | +157.72% | $1.29B | $1.03B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -280,7 +280,6 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
-- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
 </details>
 
 </details>
@@ -293,8 +292,8 @@
 - **Volume**: `482,800` (≈ `0.21x` avg)
 - **Market Cap**: $1.55B
 - **EV**: $1.38B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.69` (low `27.15` / high `92.13`; n=11)
-  - Upside to PT (mean): `+160.6%`
+- **Price Target (consensus)**: mean `57.54` (low `27.08` / high `91.89`; n=11)
+  - Upside to PT (mean): `+159.9%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
