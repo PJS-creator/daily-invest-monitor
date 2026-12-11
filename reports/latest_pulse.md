@@ -1,15 +1,13 @@
-# Pulse Input (2026-12-11 21:12:07 KST)
+# Pulse Input (2026-12-12 00:00:57 KST)
 
-- 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert CMPS
+- 전체 판단: **감시만**
+- 요약: PR 0건 / SEC 0건 / Alert -
 
 ## Must Watch
-- **CMPS** (Compass Pathways) — PRICE -9.4% | 주가 -9.42%
-  - 다음 촉매: early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing
-  - 체크포인트: Phase 3 관련 데이터/일정 업데이트
+- 오늘은 즉시 대응할 내용 없음
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
