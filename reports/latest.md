@@ -1,4 +1,4 @@
-## Daily Report (2026-12-11 18:00:57 KST)
+## Daily Report (2026-12-11 21:12:07 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** CMPS
 
@@ -12,7 +12,7 @@
 | MGTX | 9.00 | -3.74% | 27.75 | +208.33% | $879.6M | $708.7M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 368.11 | -1.46% | 681.91 | +85.25% | $10.29B | $8.74B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.27 | -7.81% | 39.67 | +286.24% | $307.3M | $267.1M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 21.05 | -4.92% | 57.45 | +172.91% | $1.48B | $1.30B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 21.05 | -4.92% | 57.41 | +172.73% | $1.48B | $1.30B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.48 | -3.69% | 25.89 | +125.51% | $593.8M | $288.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 9.81 | -4.94% | 34.70 | +253.72% | $636.9M | $197.9M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 8.27 | -9.42% | 23.53 | +184.52% | $1.17B | $912.9M | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | PRICE -9.4% |
@@ -63,7 +63,7 @@
 
 #### Key Metrics
 - **Close (2026-12-10)**: `21.71` (+6.63%)
-- **Volume**: `1,574,500` (≈ `1.29x` avg)
+- **Volume**: `1,574,500` (≈ `1.28x` avg)
 - **Market Cap**: $1.55B
 - **EV**: $44.2M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `102.00` (low `70.00` / high `140.00`; n=14)
@@ -251,7 +251,7 @@
 
 #### Key Metrics
 - **Close (2026-12-10)**: `10.27` (-7.81%)
-- **Volume**: `368,900` (≈ `0.56x` avg)
+- **Volume**: `368,900` (≈ `0.58x` avg)
 - **Market Cap**: $307.3M
 - **EV**: $267.1M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -292,8 +292,8 @@
 - **Volume**: `925,900` (≈ `0.41x` avg)
 - **Market Cap**: $1.48B
 - **EV**: $1.30B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `57.45` (low `27.04` / high `91.74`; n=11)
-  - Upside to PT (mean): `+172.9%`
+- **Price Target (consensus)**: mean `57.41` (low `27.02` / high `91.68`; n=11)
+  - Upside to PT (mean): `+172.7%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -431,6 +431,7 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
+- rss https://www.stocktitan.net/rss/news/CMPS -> HTTP 429
 </details>
 
 </details>
