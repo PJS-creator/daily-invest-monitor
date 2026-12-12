@@ -1,4 +1,4 @@
-## Daily Report (2026-12-13 00:00:52 KST)
+## Daily Report (2026-12-13 06:00:52 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ, GPCR, IKT, QTTB
 
@@ -393,7 +393,6 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
-- rss https://www.stocktitan.net/rss/news/CGEM -> HTTP 429
 </details>
 
 </details>

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-13 00:00:52 KST",
-    "generated_at_utc": "2026-12-12T15:01:15.793883+00:00",
+    "generated_at_local": "2026-12-13 06:00:52 KST",
+    "generated_at_utc": "2026-12-12T21:01:21.862009+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -713,8 +713,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/CGEM -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
