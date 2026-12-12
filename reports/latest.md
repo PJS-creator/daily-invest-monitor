@@ -1,4 +1,4 @@
-## Daily Report (2026-12-12 18:01:01 KST)
+## Daily Report (2026-12-12 21:24:08 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ, GPCR, IKT, QTTB
 
@@ -7,11 +7,11 @@
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 1.17 | +9.35% | 8.88 | +658.55% | $96.3M | $63.2M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | PRICE +9.3% |
 | GPCR | 19.97 | -8.01% | 102.00 | +410.77% | $1.43B | -$80.3M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | PRICE -8.0% |
-| IKT | 1.51 | -0.66% | 5.55 | +267.55% | $211.8M | $51.7M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | VOL 3.3x |
+| IKT | 1.51 | -0.66% | 5.55 | +267.55% | $211.8M | $51.7M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | VOL 3.2x |
 | IMMX | 7.08 | +0.28% | 23.59 | +233.18% | $593.4M | $484.9M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 8.94 | -0.67% | 27.75 | +210.40% | $873.7M | $702.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 385.18 | +4.64% | 681.91 | +77.04% | $10.77B | $9.22B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
-| QTTB | 10.37 | +0.97% | 39.67 | +282.51% | $310.3M | $270.1M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | VOL 3.8x |
+| QTTB | 10.37 | +0.97% | 39.67 | +282.51% | $310.3M | $270.1M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | VOL 3.7x |
 | QURE | 20.95 | -0.48% | 57.21 | +173.06% | $1.47B | $1.29B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.35 | -1.13% | 25.89 | +128.10% | $587.1M | $281.7M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 10.22 | +4.18% | 34.70 | +239.53% | $663.5M | $224.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
@@ -52,6 +52,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.97 (-8.01%) | ⚠️ PRICE -8.0% | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
@@ -85,14 +89,18 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
-<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.51 (-0.66%) | ⚠️ VOL 3.3x | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
+<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.51 (-0.66%) | ⚠️ VOL 3.2x | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
 
 
 #### Key Metrics
 - **Close (2026-12-11)**: `1.51` (-0.66%)
-- **Volume**: `2,077,000` (≈ `3.30x` avg)
+- **Volume**: `2,077,000` (≈ `3.19x` avg)
 - **Market Cap**: $211.8M
 - **EV**: $51.7M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
@@ -118,6 +126,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>IMMX — Immix Biopharma</strong> — Close 7.08 (+0.28%) | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
@@ -125,7 +137,7 @@
 
 #### Key Metrics
 - **Close (2026-12-11)**: `7.08` (+0.28%)
-- **Volume**: `2,121,200` (≈ `1.53x` avg)
+- **Volume**: `2,121,200` (≈ `1.52x` avg)
 - **Market Cap**: $593.4M
 - **EV**: $484.9M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
@@ -152,6 +164,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>MGTX — MeiraGTx</strong> — Close 8.94 (-0.67%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
@@ -159,7 +175,7 @@
 
 #### Key Metrics
 - **Close (2026-12-11)**: `8.94` (-0.67%)
-- **Volume**: `1,448,600` (≈ `1.75x` avg)
+- **Volume**: `1,448,600` (≈ `1.73x` avg)
 - **Market Cap**: $873.7M
 - **EV**: $702.8M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.75` (low `16.00` / high `50.00`; n=8)
@@ -186,6 +202,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 385.18 (+4.64%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
@@ -193,7 +213,7 @@
 
 #### Key Metrics
 - **Close (2026-12-11)**: `385.18` (+4.64%)
-- **Volume**: `825,900` (≈ `1.50x` avg)
+- **Volume**: `825,900` (≈ `1.49x` avg)
 - **Market Cap**: $10.77B
 - **EV**: $9.22B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `681.91` (low `189.00` / high `1201.00`; n=22)
@@ -220,14 +240,18 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
-<summary><strong>QTTB — Q32 Bio</strong> — Close 10.37 (+0.97%) | ⚠️ VOL 3.8x | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
+<summary><strong>QTTB — Q32 Bio</strong> — Close 10.37 (+0.97%) | ⚠️ VOL 3.7x | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
 
 
 #### Key Metrics
 - **Close (2026-12-11)**: `10.37` (+0.97%)
-- **Volume**: `2,454,300` (≈ `3.85x` avg)
+- **Volume**: `2,454,300` (≈ `3.68x` avg)
 - **Market Cap**: $310.3M
 - **EV**: $270.1M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -253,6 +277,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
+- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
+</details>
 
 </details>
 <details>
@@ -288,6 +317,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>AVBP — ArriVent BioPharma</strong> — Close 11.35 (-1.13%) | Next: early-2026: FURVENT Phase 3 topline</summary>
@@ -295,7 +328,7 @@
 
 #### Key Metrics
 - **Close (2026-12-11)**: `11.35` (-1.13%)
-- **Volume**: `657,900` (≈ `0.43x` avg)
+- **Volume**: `657,900` (≈ `0.44x` avg)
 - **Market Cap**: $587.1M
 - **EV**: $281.7M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -322,6 +355,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 10.22 (+4.18%) | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
@@ -329,7 +366,7 @@
 
 #### Key Metrics
 - **Close (2026-12-11)**: `10.22` (+4.18%)
-- **Volume**: `1,415,800` (≈ `1.41x` avg)
+- **Volume**: `1,415,800` (≈ `1.40x` avg)
 - **Market Cap**: $663.5M
 - **EV**: $224.5M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
@@ -354,6 +391,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -389,6 +430,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
@@ -419,5 +464,9 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
