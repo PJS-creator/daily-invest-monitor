@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-12 12:00:59 KST",
-    "generated_at_utc": "2026-12-12T03:01:17.453180+00:00",
+    "generated_at_local": "2026-12-12 13:23:02 KST",
+    "generated_at_utc": "2026-12-12T04:23:25.683471+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -65,10 +65,10 @@
     },
     {
       "ticker": "IMMX",
-      "close": null,
-      "pct": null,
+      "close": 7.079999923706055,
+      "pct": 0.2832858511134795,
       "pt": 23.58889,
-      "pt_upside": null,
+      "pt_upside": 233.17641601968126,
       "mktcap": "$593.4M",
       "ev": "$484.9M",
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
@@ -155,10 +155,10 @@
     },
     {
       "ticker": "CGEM",
-      "close": 10.220000267028809,
-      "pct": 4.17940703236106,
+      "close": null,
+      "pct": null,
       "pt": 34.7,
-      "pt_upside": 239.53032380974778,
+      "pt_upside": null,
       "mktcap": "$663.5M",
       "ev": "$224.5M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
@@ -359,11 +359,11 @@
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 7.079999923706055,
+      "pct": 0.2832858511134795,
+      "volume": 2121200.0,
+      "volume_x": 1.5318177879199284,
+      "last_price_date": "2026-12-11",
       "market_cap": 593392192,
       "enterprise_value": 484892192.0,
       "net_cash_m": 108.5,
@@ -383,7 +383,7 @@
         "analyst_count": 9,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": null
+        "upside_pct": 233.17641601968126
       },
       "anchors": {
         "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
@@ -399,7 +399,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -557,8 +557,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
@@ -670,11 +669,11 @@
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": 10.220000267028809,
-      "pct": 4.17940703236106,
-      "volume": 1415800.0,
-      "volume_x": 1.407785477277857,
-      "last_price_date": "2026-12-11",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 663491840,
       "enterprise_value": 224491840.0,
       "net_cash_m": 439.0,
@@ -696,7 +695,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": 239.53032380974778
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -712,7 +711,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -818,7 +817,8 @@
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/CRNX -> HTTP 429"
         ],
         "sec_error": null
       }
