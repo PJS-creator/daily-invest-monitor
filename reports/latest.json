@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-12 13:23:02 KST",
-    "generated_at_utc": "2026-12-12T04:23:25.683471+00:00",
+    "generated_at_local": "2026-12-12 18:01:01 KST",
+    "generated_at_utc": "2026-12-12T09:01:19.379199+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -155,10 +155,10 @@
     },
     {
       "ticker": "CGEM",
-      "close": null,
-      "pct": null,
+      "close": 10.220000267028809,
+      "pct": 4.17940703236106,
       "pt": 34.7,
-      "pt_upside": null,
+      "pt_upside": 239.53032380974778,
       "mktcap": "$663.5M",
       "ev": "$224.5M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
@@ -227,8 +227,8 @@
         "high": 20.0,
         "median": 7.0,
         "analyst_count": 8,
-        "recommendation_key": "strong_buy",
-        "recommendation_mean": 1.125,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
         "upside_pct": 658.5470363703481
       },
       "anchors": {
@@ -246,9 +246,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -298,9 +296,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -350,9 +346,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -400,9 +394,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -450,9 +442,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -502,9 +492,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -556,9 +544,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -608,9 +594,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -641,8 +625,8 @@
         "high": 29.0,
         "median": 27.0,
         "analyst_count": 9,
-        "recommendation_key": "strong_buy",
-        "recommendation_mean": 1.0,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
         "upside_pct": 128.0959394703352
       },
       "anchors": {
@@ -660,20 +644,18 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 10.220000267028809,
+      "pct": 4.17940703236106,
+      "volume": 1415800.0,
+      "volume_x": 1.407785477277857,
+      "last_price_date": "2026-12-11",
       "market_cap": 663491840,
       "enterprise_value": 224491840.0,
       "net_cash_m": 439.0,
@@ -695,7 +677,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": null
+        "upside_pct": 239.53032380974778
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -711,10 +693,8 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "price_error": null,
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -764,9 +744,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -816,10 +794,7 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/CRNX -> HTTP 429"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }
