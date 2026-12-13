@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-13 12:00:51 KST",
-    "generated_at_utc": "2026-12-13T03:01:09.843200+00:00",
+    "generated_at_local": "2026-12-13 12:03:56 KST",
+    "generated_at_utc": "2026-12-13T03:04:13.365421+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -125,10 +125,10 @@
     },
     {
       "ticker": "QURE",
-      "close": null,
-      "pct": null,
+      "close": 20.950000762939453,
+      "pct": -0.4750521508097627,
       "pt": 57.206024,
-      "pt_upside": null,
+      "pt_upside": 173.05977048553353,
       "mktcap": "$1.47B",
       "ev": "$1.29B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -557,8 +557,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
@@ -566,11 +565,11 @@
     {
       "ticker": "QURE",
       "name": "uniQure",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 20.950000762939453,
+      "pct": -0.4750521508097627,
+      "volume": 809900.0,
+      "volume_x": 0.3640662682420845,
+      "last_price_date": "2026-12-11",
       "market_cap": 1469409280,
       "enterprise_value": 1292409280.0,
       "net_cash_m": 177.0,
@@ -592,7 +591,7 @@
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": null
+        "upside_pct": 173.05977048553353
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -608,7 +607,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
