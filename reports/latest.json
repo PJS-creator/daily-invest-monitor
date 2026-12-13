@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-14 00:01:00 KST",
-    "generated_at_utc": "2026-12-13T15:01:42.990598+00:00",
+    "generated_at_local": "2026-12-14 06:00:51 KST",
+    "generated_at_utc": "2026-12-13T21:01:07.501329+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 2,
+    "total_new_press": 1,
     "total_new_sec": 0,
     "alert_tickers": [
       "EQ",
@@ -44,7 +44,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "PRICE -8.0%"
     },
@@ -80,10 +80,10 @@
     },
     {
       "ticker": "MGTX",
-      "close": null,
-      "pct": null,
+      "close": 8.9399995803833,
+      "pct": -0.6666713290744308,
       "pt": 27.75,
-      "pt_upside": null,
+      "pt_upside": 210.40269913312704,
       "mktcap": "$873.7M",
       "ev": "$702.8M",
       "net_cash": "$170.9M (2025 Q3 (pro forma))",
@@ -246,7 +246,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -265,16 +267,9 @@
       "alerts": [
         "PRICE -8.0%"
       ],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Disc Medicine Presents Updated Positive Phase 2 RALLY-MF Data of Selcodebart in Anemia of Myelofibrosis at 68th American Society of Hematology (ASH) Annual Meeting, Demonstrating Robust Hematologic Responses Across Patient Subgroups",
-          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420329/0/en/disc-medicine-presents-updated-positive-phase-2-rally-mf-data-of-selcodebart-in-anemia-of-myelofibrosis-at-68th-american-society-of-hematology-ash-annual-meeting-demonstrating-robu.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -303,7 +298,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -353,7 +350,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -401,18 +400,20 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
     {
       "ticker": "MGTX",
       "name": "MeiraGTx",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 8.9399995803833,
+      "pct": -0.6666713290744308,
+      "volume": 1448600.0,
+      "volume_x": 1.7257708844367299,
+      "last_price_date": "2026-12-11",
       "market_cap": 873711040,
       "enterprise_value": 702811040.0,
       "net_cash_m": 170.9,
@@ -432,7 +433,7 @@
         "analyst_count": 8,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": null
+        "upside_pct": 210.40269913312704
       },
       "anchors": {
         "as_of": "2025 Q3 (pro forma)",
@@ -448,8 +449,10 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [],
+        "price_error": null,
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -499,7 +502,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -551,7 +556,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -601,7 +608,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -651,7 +660,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -672,10 +683,10 @@
       "new_sec_count": 0,
       "new_press": [
         {
-          "title": "Cullinan Therapeutics Announces Positive Updated Data from Phase 1 Dose Escalation Study of CLN-049 in Patients with R/R AML at 68th ASH Annual Meeting",
-          "url": "https://www.globenewswire.com/news-release/2026/12/13/3420360/0/en/cullinan-therapeutics-announces-positive-updated-data-from-phase-1-dose-escalation-study-of-cln-049-in-patients-with-r-r-aml-at-68th-ash-annual-meeting.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
+          "title": "Cullinan Therapeutics Announces Positive Updated Data from Phase 1 Dose Escalation Study of CLN-049 in Patients with R/R AML at 68th ASH Annual Meeting | CGEM Stock News",
+          "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-announces-positive-updated-data-from-phase-1-49ozz561fy6x.html",
+          "date_text": "Sun, 13 Dec 2026 14:00:00 GMT",
+          "source": "RSS"
         }
       ],
       "new_sec": [],
@@ -708,7 +719,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -758,7 +771,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -808,7 +823,9 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     }
