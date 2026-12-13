@@ -1,4 +1,4 @@
-## Daily Report (2026-12-13 18:00:52 KST)
+## Daily Report (2026-12-13 19:09:18 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ, GPCR, IKT, QTTB
 
@@ -356,7 +356,6 @@
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
-- rss https://www.stocktitan.net/rss/news/AVBP -> HTTP 429
 </details>
 
 </details>
