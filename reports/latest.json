@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-14 18:00:49 KST",
-    "generated_at_utc": "2026-12-14T09:01:28.790223+00:00",
+    "generated_at_local": "2026-12-14 19:55:22 KST",
+    "generated_at_utc": "2026-12-14T10:55:39.935092+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -127,8 +127,8 @@
       "ticker": "QURE",
       "close": 20.950000762939453,
       "pct": -0.4750521508097627,
-      "pt": 57.07668,
-      "pt_upside": 172.4423767132679,
+      "pt": 57.070538,
+      "pt_upside": 172.4130592919012,
       "mktcap": "$1.47B",
       "ev": "$1.29B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -557,7 +557,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -584,14 +585,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.07668,
-        "low": 26.863695,
-        "high": 91.144485,
-        "median": 58.5239,
+        "mean": 57.070538,
+        "low": 26.860804,
+        "high": 91.134674,
+        "median": 58.5176,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 172.4423767132679
+        "upside_pct": 172.4130592919012
       },
       "anchors": {
         "as_of": "2025-09-30",
