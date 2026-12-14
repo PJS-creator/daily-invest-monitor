@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-14 11:34:05 KST",
-    "generated_at_utc": "2026-12-14T02:34:21.460814+00:00",
+    "generated_at_local": "2026-12-14 12:00:55 KST",
+    "generated_at_utc": "2026-12-14T03:01:13.539975+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -127,8 +127,8 @@
       "ticker": "QURE",
       "close": 20.950000762939453,
       "pct": -0.4750521508097627,
-      "pt": 57.18751,
-      "pt_upside": 172.97139817371604,
+      "pt": 57.156677,
+      "pt_upside": 172.82422395473205,
       "mktcap": "$1.47B",
       "ev": "$1.29B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -170,10 +170,10 @@
     },
     {
       "ticker": "CMPS",
-      "close": 8.449999809265137,
-      "pct": 2.1765337549949804,
+      "close": null,
+      "pct": null,
       "pt": 23.52941,
-      "pt_upside": 178.45456249834234,
+      "pt_upside": null,
       "mktcap": "$1.20B",
       "ev": "$938.5M",
       "net_cash": "$259.0M ((pro forma))",
@@ -585,14 +585,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.18751,
-        "low": 26.91586,
-        "high": 91.32147,
-        "median": 58.637543,
+        "mean": 57.156677,
+        "low": 26.901346,
+        "high": 91.27223,
+        "median": 58.605927,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 172.97139817371604
+        "upside_pct": 172.82422395473205
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -722,11 +722,11 @@
     {
       "ticker": "CMPS",
       "name": "Compass Pathways",
-      "close": 8.449999809265137,
-      "pct": 2.1765337549949804,
-      "volume": 2547200.0,
-      "volume_x": 0.7985180768479603,
-      "last_price_date": "2026-12-11",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 1197452416,
       "enterprise_value": 938452416.0,
       "net_cash_m": 259.0,
@@ -748,7 +748,7 @@
         "analyst_count": 17,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.35294,
-        "upside_pct": 178.45456249834234
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -764,7 +764,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
