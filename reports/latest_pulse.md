@@ -1,16 +1,17 @@
-# Pulse Input (2026-12-15 00:00:59 KST)
+# Pulse Input (2026-12-15 06:01:01 KST)
 
-- 전체 판단: **추가 확인 필요**
-- 요약: PR 0건 / SEC 1건 / Alert -
+- 전체 판단: **행동 고려**
+- 요약: PR 1건 / SEC 0건 / Alert IKT
 
 ## Must Watch
-- **CGEM** (Cullinan Therapeutics) — SEC 1건 | 주가 -3.23%
-  - 변화: SEC: 8-K  - Current report
-  - 다음 촉매: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)
-  - 체크포인트: CLN-978 / CLN-049 업데이트
+- **IKT** (Inhibikase Therapeutics) — PRICE -9.6% | 주가 -9.60%
+  - 다음 촉매: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed
+- **IMMX** (Immix Biopharma) — PR 1건 | 주가 -6.78%
+  - 변화: PR: At ASH 2026 Oral Presentation, Immix Biopharma Reports Positive Interim Phase 2 NXC-201 Results in Relapsed/Refractory AL Amyloidosis | IMMX Stock News
+  - 다음 촉매: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
