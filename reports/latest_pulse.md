@@ -1,7 +1,7 @@
-# Pulse Input (2026-12-14 06:00:51 KST)
+# Pulse Input (2026-12-14 11:34:05 KST)
 
 - 전체 판단: **행동 고려**
-- 요약: PR 1건 / SEC 0건 / Alert EQ, GPCR, IKT, QTTB
+- 요약: PR 0건 / SEC 0건 / Alert EQ, GPCR, IKT, QTTB
 
 ## Must Watch
 - **EQ** (Equillium) — PRICE +9.3% | 주가 +9.35%
@@ -13,13 +13,9 @@
   - 체크포인트: SIGNAL-AA Phase 2 업데이트
 - **IKT** (Inhibikase Therapeutics) — VOL 3.2x | 주가 -0.66%
   - 다음 촉매: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed
-- **CGEM** (Cullinan Therapeutics) — PR 1건 | 주가 +4.18%
-  - 변화: PR: Cullinan Therapeutics Announces Positive Updated Data from Phase 1 Dose Escalation Study of CLN-049 in Patients with R/R AML at 68th ASH Annual Meeting | CGEM Stock News
-  - 다음 촉매: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)
-  - 체크포인트: CLN-978 / CLN-049 업데이트
 
 ## Ignore / Noise
-- 큰 변화 없음: IMMX, MGTX, PRAX, QURE, AVBP, CMPS, CRNX
+- 큰 변화 없음: IMMX, MGTX, PRAX, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트

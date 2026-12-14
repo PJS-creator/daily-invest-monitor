@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-14 06:00:51 KST",
-    "generated_at_utc": "2026-12-13T21:01:07.501329+00:00",
+    "generated_at_local": "2026-12-14 11:34:05 KST",
+    "generated_at_utc": "2026-12-14T02:34:21.460814+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 1,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
       "EQ",
@@ -127,8 +127,8 @@
       "ticker": "QURE",
       "close": 20.950000762939453,
       "pct": -0.4750521508097627,
-      "pt": 57.206024,
-      "pt_upside": 173.05977048553353,
+      "pt": 57.18751,
+      "pt_upside": 172.97139817371604,
       "mktcap": "$1.47B",
       "ev": "$1.29B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -164,7 +164,7 @@
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -557,7 +557,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -584,14 +585,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 57.206024,
-        "low": 26.924572,
-        "high": 91.35103,
-        "median": 58.65652,
+        "mean": 57.18751,
+        "low": 26.91586,
+        "high": 91.32147,
+        "median": 58.637543,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 173.05977048553353
+        "upside_pct": 172.97139817371604
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -679,16 +680,9 @@
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Cullinan Therapeutics Announces Positive Updated Data from Phase 1 Dose Escalation Study of CLN-049 in Patients with R/R AML at 68th ASH Annual Meeting | CGEM Stock News",
-          "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-announces-positive-updated-data-from-phase-1-49ozz561fy6x.html",
-          "date_text": "Sun, 13 Dec 2026 14:00:00 GMT",
-          "source": "RSS"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
