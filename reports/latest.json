@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-15 17:48:37 KST",
-    "generated_at_utc": "2026-12-15T08:48:53.203757+00:00",
+    "generated_at_local": "2026-12-15 18:00:54 KST",
+    "generated_at_utc": "2026-12-15T09:01:15.779039+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
+    "total_new_press": 17,
     "total_new_sec": 0,
     "alert_tickers": [
       "IKT"
@@ -41,7 +41,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -71,7 +71,7 @@
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
       "runway": "76.0m",
       "next": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 20.235000610351562,
       "pct": -3.4128884322177533,
-      "pt": 56.96628,
-      "pt_upside": 181.52349039642687,
+      "pt": 56.94792,
+      "pt_upside": 181.43275652221783,
       "mktcap": "$1.42B",
       "ev": "$1.24B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -146,7 +146,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -241,9 +241,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -260,9 +258,58 @@
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421294/0/en/novartis-receives-fda-approval-for-khondaya-ianalumab-first-targeted-treatment-for-sj%c3%b6gren-s-disease.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pyxis Oncology to Host Webcast to Present Preliminary Data for MICVO in Combination with KEYTRUDA (pembrolizumab) in 1L R/M HNSCC",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421170/0/en/pyxis-oncology-to-host-webcast-to-present-preliminary-data-for-micvo-in-combination-with-keytruda-pembrolizumab-in-1l-r-m-hnscc.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of CD73 Inhibitors Report Maps Antibody, RNA, Nucleotide and Small-Molecule R&D Programs by Development Phase",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421118/28124/en/pipeline-of-cd73-inhibitors-report-maps-antibody-rna-nucleotide-and-small-molecule-r-d-programs-by-development-phase.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of Nectin-4-Targeted Immunotherapies Report Maps R&D Programs Following Enfortumab Vedotin by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421117/28124/en/pipeline-of-nectin-4-targeted-immunotherapies-report-maps-r-d-programs-following-enfortumab-vedotin-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of EpCAM-Targeted Immunotherapies Report Maps ADC, Bispecific and Conditionally Activated R&D Programs by Development Phase",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421116/28124/en/pipeline-of-epcam-targeted-immunotherapies-report-maps-adc-bispecific-and-conditionally-activated-r-d-programs-by-development-phase.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of Mesothelin-Targeted Immunotherapies Report Maps Next-Generation R&D Programs by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421114/28124/en/pipeline-of-mesothelin-targeted-immunotherapies-report-maps-next-generation-r-d-programs-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of NaPi2b-Targeted Immunotherapies Report Maps Next-Generation ADC and Other R&D Programs by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421113/28124/en/pipeline-of-napi2b-targeted-immunotherapies-report-maps-next-generation-adc-and-other-r-d-programs-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -291,9 +338,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -343,9 +388,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -362,9 +405,16 @@
       "net_cash_m": 108.5,
       "runway_months": 76.0,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "At ASH 2026 Oral Presentation, Immix Biopharma Reports Positive Interim Phase 2 NXC-201 Results in Relapsed/Refractory AL Amyloidosis",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421085/0/en/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase-2-nxc-201-results-in-relapsed-refractory-al-amyloidosis.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
       "checklist": [],
@@ -393,9 +443,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -443,9 +491,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -495,9 +541,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -547,10 +591,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -576,14 +617,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.96628,
-        "low": 26.811735,
-        "high": 90.96819,
-        "median": 58.4107,
+        "mean": 56.94792,
+        "low": 26.803095,
+        "high": 90.93887,
+        "median": 58.391876,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 181.52349039642687
+        "upside_pct": 181.43275652221783
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -600,9 +641,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -619,9 +658,58 @@
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Piano Launches Intelligent Agents That Help Teams Make Decisions in Time to Act",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421325/0/en/piano-launches-intelligent-agents-that-help-teams-make-decisions-in-time-to-act.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "CTW AI Research Scientist Co-Authors NeurIPS 2026 Benchmark Study on AI Agents in Live Multiplayer Games",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421184/0/en/ctw-ai-research-scientist-co-authors-neurips-2026-benchmark-study-on-ai-agents-in-live-multiplayer-games.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Fleur de Mer Introduces Winter Rosé, Offering a First Taste of the 2026 Provence Vintage",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421133/0/en/fleur-de-mer-introduces-winter-ros%c3%a9-offering-a-first-taste-of-the-2026-provence-vintage.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Burning Bush Ink Announces New Book Already Burning: A Parable About Being On Mission With God",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421078/0/en/burning-bush-ink-announces-new-book-already-burning-a-parable-about-being-on-mission-with-god.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Barbarian Taps Walter Geer III as Chief Creative Officer to Usher in a New Breed of Creative Ambition",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3421050/0/en/barbarian-taps-walter-geer-iii-as-chief-creative-officer-to-usher-in-a-new-breed-of-creative-ambition.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "GIL Shareholder Alert: December 14, 2026 Lead Plaintiff Deadline in Gildan Activewear Inc. Securities Class Action - Contact Levi & Korsinsky",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420968/3080/en/gil-shareholder-alert-december-14-2026-lead-plaintiff-deadline-in-gildan-activewear-inc-securities-class-action-contact-levi-korsinsky.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "LEN Shareholder Alert: Lennar Corporation Securities Class Action Lawsuit - Investors Should Contact Levi & Korsinsky",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420929/3080/en/len-shareholder-alert-lennar-corporation-securities-class-action-lawsuit-investors-should-contact-levi-korsinsky.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Maeci: Italy hands over guest of honour role at Guadalajara International Book Fair to Buenos Aires",
+          "url": "https://www.globenewswire.com/news-release/2026/12/14/3420833/0/en/maeci-italy-hands-over-guest-of-honour-role-at-guadalajara-international-book-fair-to-buenos-aires.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -652,9 +740,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -704,9 +790,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -756,9 +840,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -808,9 +890,7 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }

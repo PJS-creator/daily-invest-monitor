@@ -1,19 +1,19 @@
-## Daily Report (2026-12-15 17:48:37 KST)
+## Daily Report (2026-12-15 18:00:54 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** IKT
+**Summary:** 17 new PR / 0 new SEC | **Alerts:** IKT
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 1.14 | -2.56% | 8.88 | +678.51% | $93.9M | $60.8M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 19.81 | -0.80% | 102.00 | +414.89% | $1.42B | -$91.8M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
+| GPCR | 19.81 | -0.80% | 102.00 | +414.89% | $1.42B | -$91.8M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 8 | 0 | - |
 | IKT | 1.37 | -9.60% | 5.55 | +306.59% | $191.5M | $31.4M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | PRICE -9.6% |
-| IMMX | 6.60 | -6.78% | 23.59 | +257.41% | $553.2M | $444.7M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
+| IMMX | 6.60 | -6.78% | 23.59 | +257.41% | $553.2M | $444.7M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 1 | 0 | - |
 | MGTX | 8.72 | -2.46% | 27.75 | +218.23% | $852.2M | $681.3M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 363.10 | -5.73% | 681.91 | +87.80% | $10.15B | $8.60B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 11.13 | +7.33% | 39.67 | +256.39% | $333.1M | $292.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 20.24 | -3.41% | 56.97 | +181.52% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 11.16 | -1.67% | 25.89 | +131.98% | $577.2M | $271.8M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
+| QURE | 20.24 | -3.41% | 56.95 | +181.43% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 11.16 | -1.67% | 25.89 | +131.98% | $577.2M | $271.8M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 8 | 0 | - |
 | CGEM | 9.45 | -7.53% | 34.70 | +267.20% | $613.5M | $174.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 8.99 | +6.39% | 23.33 | +159.55% | $1.27B | $1.01B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
@@ -52,13 +52,9 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
-<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.81 (-0.80%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
+<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.81 (-0.80%) | PR 8 / SEC 0 | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
 
 
 #### Key Metrics
@@ -84,14 +80,17 @@
 - (없음)
 
 #### New Press Releases
-- (신규 없음)
+- [Novartis receives FDA approval for Khondaya® (ianalumab), first targeted treatment for Sjögren's disease](https://www.globenewswire.com/news-release/2026/12/15/3421294/0/en/novartis-receives-fda-approval-for-khondaya-ianalumab-first-targeted-treatment-for-sj%c3%b6gren-s-disease.html) — _GlobeNewswire_
+- [Pyxis Oncology to Host Webcast to Present Preliminary Data for MICVO in Combination with KEYTRUDA (pembrolizumab) in 1L R/M HNSCC](https://www.globenewswire.com/news-release/2026/12/14/3421170/0/en/pyxis-oncology-to-host-webcast-to-present-preliminary-data-for-micvo-in-combination-with-keytruda-pembrolizumab-in-1l-r-m-hnscc.html) — _GlobeNewswire_
+- [Relay Therapeutics Announces Updated Interim Clinical Data for Zovegalisib in Patients with PIK3CA-Driven Vascular Anomalies at the 68th ASH Annual Meeting](https://www.globenewswire.com/news-release/2026/12/14/3421166/0/en/relay-therapeutics-announces-updated-interim-clinical-data-for-zovegalisib-in-patients-with-pik3ca-driven-vascular-anomalies-at-the-68th-ash-annual-meeting.html) — _GlobeNewswire_
+- [Pipeline of CD73 Inhibitors Report Maps Antibody, RNA, Nucleotide and Small-Molecule R&D Programs by Development Phase](https://www.globenewswire.com/news-release/2026/12/14/3421118/28124/en/pipeline-of-cd73-inhibitors-report-maps-antibody-rna-nucleotide-and-small-molecule-r-d-programs-by-development-phase.html) — _GlobeNewswire_
+- [Pipeline of Nectin-4-Targeted Immunotherapies Report Maps R&D Programs Following Enfortumab Vedotin by Development Phase and Drug Modality](https://www.globenewswire.com/news-release/2026/12/14/3421117/28124/en/pipeline-of-nectin-4-targeted-immunotherapies-report-maps-r-d-programs-following-enfortumab-vedotin-by-development-phase-and-drug-modality.html) — _GlobeNewswire_
+- [Pipeline of EpCAM-Targeted Immunotherapies Report Maps ADC, Bispecific and Conditionally Activated R&D Programs by Development Phase](https://www.globenewswire.com/news-release/2026/12/14/3421116/28124/en/pipeline-of-epcam-targeted-immunotherapies-report-maps-adc-bispecific-and-conditionally-activated-r-d-programs-by-development-phase.html) — _GlobeNewswire_
+- [Pipeline of Mesothelin-Targeted Immunotherapies Report Maps Next-Generation R&D Programs by Development Phase and Drug Modality](https://www.globenewswire.com/news-release/2026/12/14/3421114/28124/en/pipeline-of-mesothelin-targeted-immunotherapies-report-maps-next-generation-r-d-programs-by-development-phase-and-drug-modality.html) — _GlobeNewswire_
+- [Pipeline of NaPi2b-Targeted Immunotherapies Report Maps Next-Generation ADC and Other R&D Programs by Development Phase and Drug Modality](https://www.globenewswire.com/news-release/2026/12/14/3421113/28124/en/pipeline-of-napi2b-targeted-immunotherapies-report-maps-next-generation-adc-and-other-r-d-programs-by-development-phase-and-drug-modality.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -126,13 +125,9 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
-<summary><strong>IMMX — Immix Biopharma</strong> — Close 6.60 (-6.78%) | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
+<summary><strong>IMMX — Immix Biopharma</strong> — Close 6.60 (-6.78%) | PR 1 / SEC 0 | Next: 2026 H1~H2: NEXICART-2 enrollment maturity / data updates</summary>
 
 
 #### Key Metrics
@@ -159,14 +154,10 @@
 - (없음)
 
 #### New Press Releases
-- (신규 없음)
+- [At ASH 2026 Oral Presentation, Immix Biopharma Reports Positive Interim Phase 2 NXC-201 Results in Relapsed/Refractory AL Amyloidosis](https://www.globenewswire.com/news-release/2026/12/14/3421085/0/en/at-ash-2026-oral-presentation-immix-biopharma-reports-positive-interim-phase-2-nxc-201-results-in-relapsed-refractory-al-amyloidosis.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -202,10 +193,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
 <summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 363.10 (-5.73%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
@@ -239,10 +226,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -278,11 +261,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
-- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
-</details>
-
 </details>
 <details>
 <summary><strong>QURE — uniQure</strong> — Close 20.24 (-3.41%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
@@ -293,8 +271,8 @@
 - **Volume**: `1,425,000` (≈ `0.63x` avg)
 - **Market Cap**: $1.42B
 - **EV**: $1.24B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.97` (low `26.81` / high `90.97`; n=11)
-  - Upside to PT (mean): `+181.5%`
+- **Price Target (consensus)**: mean `56.95` (low `26.80` / high `90.94`; n=11)
+  - Upside to PT (mean): `+181.4%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -317,13 +295,9 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 11.16 (-1.67%) | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 11.16 (-1.67%) | PR 8 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
@@ -350,14 +324,17 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- (신규 없음)
+- [Piano Launches Intelligent Agents That Help Teams Make Decisions in Time to Act](https://www.globenewswire.com/news-release/2026/12/15/3421325/0/en/piano-launches-intelligent-agents-that-help-teams-make-decisions-in-time-to-act.html) — _GlobeNewswire_
+- [CTW AI Research Scientist Co-Authors NeurIPS 2026 Benchmark Study on AI Agents in Live Multiplayer Games](https://www.globenewswire.com/news-release/2026/12/14/3421184/0/en/ctw-ai-research-scientist-co-authors-neurips-2026-benchmark-study-on-ai-agents-in-live-multiplayer-games.html) — _GlobeNewswire_
+- [Fleur de Mer Introduces Winter Rosé, Offering a First Taste of the 2026 Provence Vintage](https://www.globenewswire.com/news-release/2026/12/14/3421133/0/en/fleur-de-mer-introduces-winter-ros%c3%a9-offering-a-first-taste-of-the-2026-provence-vintage.html) — _GlobeNewswire_
+- [Burning Bush Ink Announces New Book Already Burning: A Parable About Being On Mission With God](https://www.globenewswire.com/news-release/2026/12/14/3421078/0/en/burning-bush-ink-announces-new-book-already-burning-a-parable-about-being-on-mission-with-god.html) — _GlobeNewswire_
+- [Barbarian Taps Walter Geer III as Chief Creative Officer to Usher in a New Breed of Creative Ambition](https://www.globenewswire.com/news-release/2026/12/14/3421050/0/en/barbarian-taps-walter-geer-iii-as-chief-creative-officer-to-usher-in-a-new-breed-of-creative-ambition.html) — _GlobeNewswire_
+- [GIL Shareholder Alert: December 14, 2026 Lead Plaintiff Deadline in Gildan Activewear Inc. Securities Class Action - Contact Levi & Korsinsky](https://www.globenewswire.com/news-release/2026/12/14/3420968/3080/en/gil-shareholder-alert-december-14-2026-lead-plaintiff-deadline-in-gildan-activewear-inc-securities-class-action-contact-levi-korsinsky.html) — _GlobeNewswire_
+- [LEN Shareholder Alert: Lennar Corporation Securities Class Action Lawsuit - Investors Should Contact Levi & Korsinsky](https://www.globenewswire.com/news-release/2026/12/14/3420929/3080/en/len-shareholder-alert-lennar-corporation-securities-class-action-lawsuit-investors-should-contact-levi-korsinsky.html) — _GlobeNewswire_
+- [Maeci: Italy hands over guest of honour role at Guadalajara International Book Fair to Buenos Aires](https://www.globenewswire.com/news-release/2026/12/14/3420833/0/en/maeci-italy-hands-over-guest-of-honour-role-at-guadalajara-international-book-fair-to-buenos-aires.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -391,10 +368,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -430,10 +403,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
 <summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
@@ -464,9 +433,5 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
