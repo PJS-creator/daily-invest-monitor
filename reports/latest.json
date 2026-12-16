@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-16 12:01:02 KST",
-    "generated_at_utc": "2026-12-16T03:01:30.461045+00:00",
+    "generated_at_local": "2026-12-16 14:07:02 KST",
+    "generated_at_utc": "2026-12-16T05:07:19.239562+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 1,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
       "IKT"
@@ -101,7 +101,7 @@
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 20.235000610351562,
       "pct": -3.4128884322177533,
-      "pt": 56.972404,
-      "pt_upside": 181.5537547888918,
+      "pt": 56.95404,
+      "pt_upside": 181.46300114695416,
       "mktcap": "$1.40B",
       "ev": "$1.23B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -462,16 +462,9 @@
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Praxis Precision Medicines Provides Regulatory and Clinical Update | PRAX Stock News",
-          "url": "https://www.stocktitan.net/news/PRAX/praxis-precision-medicines-provides-regulatory-and-clinical-gp8acjm5rl1p.html",
-          "date_text": "Tue, 15 Dec 2026 23:00:00 GMT",
-          "source": "RSS"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
@@ -583,14 +576,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.972404,
-        "low": 26.814617,
-        "high": 90.977974,
-        "median": 58.41698,
+        "mean": 56.95404,
+        "low": 26.805973,
+        "high": 90.94865,
+        "median": 58.39815,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 181.5537547888918
+        "upside_pct": 181.46300114695416
       },
       "anchors": {
         "as_of": "2025-09-30",
