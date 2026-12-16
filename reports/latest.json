@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-16 18:00:55 KST",
-    "generated_at_utc": "2026-12-16T09:01:27.896672+00:00",
+    "generated_at_local": "2026-12-16 19:14:58 KST",
+    "generated_at_utc": "2026-12-16T10:15:23.249330+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -10,8 +10,7 @@
     "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
-      "IKT",
-      "PRAX"
+      "IKT"
     ],
     "overall_judgement": "행동 고려"
   },
@@ -104,7 +103,7 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PT 681.91→680.45"
+      "alert": "-"
     },
     {
       "ticker": "QTTB",
@@ -125,8 +124,8 @@
       "ticker": "QURE",
       "close": 20.235000610351562,
       "pct": -3.4128884322177533,
-      "pt": 56.838017,
-      "pt_upside": 180.88962335352505,
+      "pt": 56.856308,
+      "pt_upside": 180.98001623441598,
       "mktcap": "$1.40B",
       "ev": "$1.23B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -462,9 +461,7 @@
       "enterprise_value": 9313370240.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
-      "alerts": [
-        "PT 681.91→680.45"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -578,14 +575,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.838017,
-        "low": 26.751366,
-        "high": 90.763374,
-        "median": 58.279186,
+        "mean": 56.856308,
+        "low": 26.759974,
+        "high": 90.79258,
+        "median": 58.29794,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 180.88962335352505
+        "upside_pct": 180.98001623441598
       },
       "anchors": {
         "as_of": "2025-09-30",
