@@ -1,10 +1,10 @@
-# Pulse Input (2026-12-17 05:22:07 KST)
+# Pulse Input (2026-12-17 06:00:54 KST)
 
 - 전체 판단: **행동 고려**
 - 요약: PR 0건 / SEC 0건 / Alert PRAX
 
 ## Must Watch
-- **PRAX** (Praxis Precision Medicines) — VOL 3.6x | 주가 -7.72%
+- **PRAX** (Praxis Precision Medicines) — PRICE -8.6%, VOL 4.2x | 주가 -8.57%
   - 다음 촉매: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline
   - 체크포인트: vormatrigine / elsunersen 등 주요 마일스톤 업데이트
 
