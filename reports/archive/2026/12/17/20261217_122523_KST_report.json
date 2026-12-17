@@ -1,0 +1,920 @@
+{
+  "meta": {
+    "generated_at_local": "2026-12-17 12:25:06 KST",
+    "generated_at_utc": "2026-12-17T03:25:23.216199+00:00",
+    "timezone": "Asia/Seoul",
+    "repository": "PJS-creator/daily-invest-monitor",
+    "ref_name": "main"
+  },
+  "summary": {
+    "total_new_press": 20,
+    "total_new_sec": 0,
+    "alert_tickers": [
+      "PRAX"
+    ],
+    "overall_judgement": "행동 고려"
+  },
+  "dashboard": [
+    {
+      "ticker": "EQ",
+      "close": 1.100000023841858,
+      "pct": -2.6548647359614486,
+      "pt": 8.875,
+      "pt_upside": 706.8181643308691,
+      "mktcap": "$90.6M",
+      "ev": "$57.5M",
+      "net_cash": "$33.1M (2025-09-30)",
+      "runway": "15.2m",
+      "next": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "GPCR",
+      "close": 20.84000015258789,
+      "pct": 1.8075273651426693,
+      "pt": 102.0,
+      "pt_upside": 389.4433745353584,
+      "mktcap": "$1.49B",
+      "ev": "-$18.1M",
+      "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
+      "runway": "-",
+      "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
+      "new_pr": 8,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "IKT",
+      "close": 1.4700000286102295,
+      "pct": 1.379308984055716,
+      "pt": 5.55,
+      "pt_upside": 277.5510130599856,
+      "mktcap": "$206.2M",
+      "ev": "$46.1M",
+      "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
+      "runway": "71.0m",
+      "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "IMMX",
+      "close": 6.300000190734863,
+      "pct": -2.021767357299431,
+      "pt": 23.58889,
+      "pt_upside": 274.42681406091316,
+      "mktcap": "$528.0M",
+      "ev": "$419.5M",
+      "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
+      "runway": "76.0m",
+      "next": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "MGTX",
+      "close": 8.300000190734863,
+      "pct": -1.542112808241558,
+      "pt": 27.625,
+      "pt_upside": 232.8313176527065,
+      "mktcap": "$811.2M",
+      "ev": "$640.3M",
+      "net_cash": "$170.9M (2025 Q3 (pro forma))",
+      "runway": "21.4m",
+      "next": "2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "PRAX",
+      "close": 355.3500061035156,
+      "pct": -8.56811741050435,
+      "pt": 671.9545,
+      "pt_upside": 89.09652130532272,
+      "mktcap": "$9.93B",
+      "ev": "$8.38B",
+      "net_cash": "$1.55B ((pro forma))",
+      "runway": "31.0m",
+      "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
+      "new_pr": 1,
+      "new_sec": 0,
+      "alert": "PRICE -8.6%; VOL 4.1x"
+    },
+    {
+      "ticker": "QTTB",
+      "close": 10.180000305175781,
+      "pct": -4.323308489699917,
+      "pt": 39.66667,
+      "pt_upside": 289.6529352738076,
+      "mktcap": "$304.6M",
+      "ev": "$264.4M",
+      "net_cash": "$40.2M ((pro forma est.))",
+      "runway": "13.2m",
+      "next": "mid-2026: SIGNAL-AA Part B topline (W36, open-label)",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "QURE",
+      "close": 19.530000686645508,
+      "pct": -2.496255531001368,
+      "pt": 56.613438,
+      "pt_upside": 189.87934464698674,
+      "mktcap": "$1.37B",
+      "ev": "$1.19B",
+      "net_cash": "$177.0M (2025-09-30)",
+      "runway": "15.9m",
+      "next": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
+      "new_pr": 1,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "AVBP",
+      "close": 10.5600004196167,
+      "pct": 0.7633671839197387,
+      "pt": 25.88889,
+      "pt_upside": 145.1599334400377,
+      "mktcap": "$546.2M",
+      "ev": "$240.8M",
+      "net_cash": "$305.4M (2025-09-30)",
+      "runway": "21.2m",
+      "next": "early-2026: FURVENT Phase 3 topline",
+      "new_pr": 8,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "CGEM",
+      "close": 8.949999809265137,
+      "pct": -2.7173913606849176,
+      "pt": 34.7,
+      "pt_upside": 287.70950546924246,
+      "mktcap": "$581.0M",
+      "ev": "$142.0M",
+      "net_cash": "$439.0M ((net cash as of latest filings))",
+      "runway": "-",
+      "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
+      "new_pr": 1,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "CMPS",
+      "close": 9.609999656677246,
+      "pct": 3.111587675416727,
+      "pt": 23.33333,
+      "pt_upside": 142.8026101310781,
+      "mktcap": "$1.36B",
+      "ev": "$1.10B",
+      "net_cash": "$259.0M ((pro forma))",
+      "runway": "19.5m",
+      "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
+      "new_pr": 1,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "CRNX",
+      "close": null,
+      "pct": null,
+      "pt": 85.0,
+      "pt_upside": null,
+      "mktcap": "$9.01B",
+      "ev": "$7.66B",
+      "net_cash": "$1.35B (2025-09-30)",
+      "runway": "43.0m",
+      "next": "2026: PALSONIFY quarterly sales / net product revenue updates",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "EQ",
+      "name": "Equillium",
+      "close": 1.100000023841858,
+      "pct": -2.6548647359614486,
+      "volume": 174300.0,
+      "volume_x": 0.3083907769395179,
+      "last_price_date": "2026-12-16",
+      "market_cap": 90557176,
+      "enterprise_value": 57457176.0,
+      "net_cash_m": 33.1,
+      "runway_months": 15.2,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
+      "checklist": [],
+      "price_target": {
+        "mean": 8.875,
+        "low": 4.0,
+        "high": 20.0,
+        "median": 7.0,
+        "analyst_count": 8,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 706.8181643308691
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 33.1,
+        "burn_m_per_month": 2.2,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 15.2,
+        "buyout_per_share": {
+          "bear": 0.52,
+          "base": 1.56,
+          "bull": 4.99
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "GPCR",
+      "name": "Structure Therapeutics",
+      "close": 20.84000015258789,
+      "pct": 1.8075273651426693,
+      "volume": 1626000.0,
+      "volume_x": 1.342331744164448,
+      "last_price_date": "2026-12-16",
+      "market_cap": 1491942912,
+      "enterprise_value": -18057088.0,
+      "net_cash_m": 1510.0,
+      "runway_months": null,
+      "alerts": [],
+      "new_pr_count": 8,
+      "new_sec_count": 0,
+      "new_press": [
+        {
+          "title": "Autonomix Medical Strengthens U.S. Intellectual Property Portfolio with New Neural Sensing and Feedback-Guided Denervation Patent",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423207/0/en/autonomix-medical-strengthens-u-s-intellectual-property-portfolio-with-new-neural-sensing-and-feedback-guided-denervation-patent.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Damora Therapeutics Announces Proposed Underwritten Public Offering of Ordinary Shares and Non-Voting Convertible Preferred Shares",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423116/0/en/damora-therapeutics-announces-proposed-underwritten-public-offering-of-ordinary-shares-and-non-voting-convertible-preferred-shares.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of CD38-Targeted Immunotherapies Report Maps R&D Programs by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422983/28124/en/pipeline-of-cd38-targeted-immunotherapies-report-maps-r-d-programs-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Amniotic Membrane Market Forecast to Grow from $3.11 Billion (2025) to $7.78 Billion by 2034, Profiling MiMedx, Smith & Nephew, Integra LifeSciences & 7 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422980/28124/en/amniotic-membrane-market-forecast-to-grow-from-3-11-billion-2025-to-7-78-billion-by-2034-profiling-mimedx-smith-nephew-integra-lifesciences-7-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "TL1A Inhibitors and DR3 Antagonists Report Maps R&D Programs by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422962/28124/en/tl1a-inhibitors-and-dr3-antagonists-report-maps-r-d-programs-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Digital Therapeutics Development Business Plan and Project Report 2026: Market Trends, Revenue Models, Profitability and Case Study Analysis",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422922/28124/en/digital-therapeutics-development-business-plan-and-project-report-2026-market-trends-revenue-models-profitability-and-case-study-analysis.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Digital Pathology Market Forecast to Grow from $1.58 Billion (2026) to $2.86 Billion by 2031, Profiling Danaher, Roche, Philips & 22 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422906/28124/en/digital-pathology-market-forecast-to-grow-from-1-58-billion-2026-to-2-86-billion-by-2031-profiling-danaher-roche-philips-22-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "AI in CRO Services - Market Size, Shares, Trends and Growth Forecasts 2026-2031 | Market to Reach $18.45 Billion as Asia-Pacific and NLP Adoption Accelerate",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422799/28124/en/ai-in-cro-services-market-size-shares-trends-and-growth-forecasts-2026-2031-market-to-reach-18-45-billion-as-asia-pacific-and-nlp-adoption-accelerate.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
+      "new_sec": [],
+      "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
+      "checklist": [],
+      "price_target": {
+        "mean": 102.0,
+        "low": 70.0,
+        "high": 140.0,
+        "median": 100.5,
+        "analyst_count": 14,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.375,
+        "upside_pct": 389.4433745353584
+      },
+      "anchors": {
+        "as_of": "2025-09-30 (pro forma incl. Dec-2025 offering)",
+        "net_cash_m": 1510.0,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": 53.0,
+        "burn_m_per_year": null,
+        "runway_months": null,
+        "buyout_per_share": {
+          "bear": 42.88,
+          "base": 106.51,
+          "bull": 336.75
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "IKT",
+      "name": "Inhibikase Therapeutics",
+      "close": 1.4700000286102295,
+      "pct": 1.379308984055716,
+      "volume": 775600.0,
+      "volume_x": 1.1702771335754563,
+      "last_price_date": "2026-12-16",
+      "market_cap": 206196368,
+      "enterprise_value": 46096368.0,
+      "net_cash_m": 160.1,
+      "runway_months": 71.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
+      "checklist": [],
+      "price_target": {
+        "mean": 5.55,
+        "low": 1.5,
+        "high": 8.0,
+        "median": 5.5,
+        "analyst_count": 10,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 277.5510130599856
+      },
+      "anchors": {
+        "as_of": "2025-09-30 + Nov-2025 offering (pro forma est.)",
+        "net_cash_m": 160.1,
+        "burn_m_per_month": 2.3,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 71.0,
+        "buyout_per_share": {
+          "bear": 1.7,
+          "base": 4.32,
+          "bull": 12.67
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "IMMX",
+      "name": "Immix Biopharma",
+      "close": 6.300000190734863,
+      "pct": -2.021767357299431,
+      "volume": 3564300.0,
+      "volume_x": 2.490624259741022,
+      "last_price_date": "2026-12-16",
+      "market_cap": 528018496,
+      "enterprise_value": 419518496.0,
+      "net_cash_m": 108.5,
+      "runway_months": 76.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
+      "checklist": [],
+      "price_target": {
+        "mean": 23.58889,
+        "low": 16.3,
+        "high": 30.0,
+        "median": 22.0,
+        "analyst_count": 9,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.5,
+        "upside_pct": 274.42681406091316
+      },
+      "anchors": {
+        "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
+        "net_cash_m": 108.5,
+        "burn_m_per_month": 1.4,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 76.0,
+        "buyout_per_share": {
+          "bear": 8.82,
+          "base": 32.69,
+          "bull": 67.43
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "MGTX",
+      "name": "MeiraGTx",
+      "close": 8.300000190734863,
+      "pct": -1.542112808241558,
+      "volume": 1110300.0,
+      "volume_x": 1.322877087883218,
+      "last_price_date": "2026-12-16",
+      "market_cap": 811163520,
+      "enterprise_value": 640263520.0,
+      "net_cash_m": 170.9,
+      "runway_months": 21.4,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates",
+      "checklist": [],
+      "price_target": {
+        "mean": 27.625,
+        "low": 16.0,
+        "high": 50.0,
+        "median": 23.5,
+        "analyst_count": 8,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.5,
+        "upside_pct": 232.8313176527065
+      },
+      "anchors": {
+        "as_of": "2025 Q3 (pro forma)",
+        "net_cash_m": 170.9,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": 34.5,
+        "burn_m_per_year": null,
+        "runway_months": 21.4,
+        "buyout_per_share": {
+          "bear": 6.4,
+          "base": 23.31,
+          "bull": 76.34
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "PRAX",
+      "name": "Praxis Precision Medicines",
+      "close": 355.3500061035156,
+      "pct": -8.56811741050435,
+      "volume": 2346100.0,
+      "volume_x": 4.137100414750444,
+      "last_price_date": "2026-12-16",
+      "market_cap": 9932583936,
+      "enterprise_value": 8382583936.0,
+      "net_cash_m": 1550.0,
+      "runway_months": 31.0,
+      "alerts": [
+        "PRICE -8.6%",
+        "VOL 4.1x"
+      ],
+      "new_pr_count": 1,
+      "new_sec_count": 0,
+      "new_press": [
+        {
+          "title": "Praxis Precision Medicines Provides Regulatory and Clinical Update",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
+      "new_sec": [],
+      "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
+      "checklist": [
+        "vormatrigine / elsunersen 등 주요 마일스톤 업데이트"
+      ],
+      "price_target": {
+        "mean": 671.9545,
+        "low": 189.0,
+        "high": 1201.0,
+        "median": 599.0,
+        "analyst_count": 22,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.34783,
+        "upside_pct": 89.09652130532272
+      },
+      "anchors": {
+        "as_of": "(pro forma)",
+        "net_cash_m": 1550.0,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": 600.0,
+        "runway_months": 31.0,
+        "buyout_per_share": {
+          "bear": 162,
+          "base": 471,
+          "bull": 1485
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "QTTB",
+      "name": "Q32 Bio",
+      "close": 10.180000305175781,
+      "pct": -4.323308489699917,
+      "volume": 545300.0,
+      "volume_x": 0.8246240951138035,
+      "last_price_date": "2026-12-16",
+      "market_cap": 304625120,
+      "enterprise_value": 264425120.0,
+      "net_cash_m": 40.2,
+      "runway_months": 13.2,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "mid-2026: SIGNAL-AA Part B topline (W36, open-label)",
+      "checklist": [
+        "SIGNAL-AA Phase 2 업데이트"
+      ],
+      "price_target": {
+        "mean": 39.66667,
+        "low": 29.0,
+        "high": 59.0,
+        "median": 38.0,
+        "analyst_count": 6,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 289.6529352738076
+      },
+      "anchors": {
+        "as_of": "(pro forma est.)",
+        "net_cash_m": 40.2,
+        "burn_m_per_month": 3.0,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 13.2,
+        "buyout_per_share": {
+          "bear": 4.26,
+          "base": 11.96,
+          "bull": 42.84
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "QURE",
+      "name": "uniQure",
+      "close": 19.530000686645508,
+      "pct": -2.496255531001368,
+      "volume": 1349200.0,
+      "volume_x": 0.599632718293509,
+      "last_price_date": "2026-12-16",
+      "market_cap": 1369812096,
+      "enterprise_value": 1192812096.0,
+      "net_cash_m": 177.0,
+      "runway_months": 15.9,
+      "alerts": [],
+      "new_pr_count": 1,
+      "new_sec_count": 0,
+      "new_press": [
+        {
+          "title": "uniQure Announces Publication of 36-Month Clinical Data for ifezuntirgene inilparvovec (AMT-130) in The Lancet Neurology",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421438/0/en/uniqure-announces-publication-of-36-month-clinical-data-for-ifezuntirgene-inilparvovec-amt-130-in-the-lancet-neurology.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
+      "new_sec": [],
+      "next_catalyst": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
+      "checklist": [
+        "AMT-130 / AMT-191 / AMT-260 업데이트"
+      ],
+      "price_target": {
+        "mean": 56.613438,
+        "low": 26.645666,
+        "high": 90.40475,
+        "median": 58.048912,
+        "analyst_count": 11,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 189.87934464698674
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 177.0,
+        "burn_m_per_month": 11.2,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 15.9,
+        "buyout_per_share": {
+          "bear": 8.2,
+          "base": 36.2,
+          "bull": 122.0
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "AVBP",
+      "name": "ArriVent BioPharma",
+      "close": 10.5600004196167,
+      "pct": 0.7633671839197387,
+      "volume": 1066000.0,
+      "volume_x": 0.6982019008644997,
+      "last_price_date": "2026-12-16",
+      "market_cap": 546195648,
+      "enterprise_value": 240795648.0,
+      "net_cash_m": 305.4,
+      "runway_months": 21.2,
+      "alerts": [],
+      "new_pr_count": 8,
+      "new_sec_count": 0,
+      "new_press": [
+        {
+          "title": "AustraliaMigrate Examines the New No Further Stay Rule for Visitor Visas",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423223/0/en/australiamigrate-examines-the-new-no-further-stay-rule-for-visitor-visas.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Dave’s Hot Chicken® Celebrates First Nashville Opening With Drone Show Honoring the Home of Hot Chicken",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423212/0/en/dave-s-hot-chicken-celebrates-first-nashville-opening-with-drone-show-honoring-the-home-of-hot-chicken.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Republic Claims Associates, a Public Adjuster Long Island NY Firm, Opens Free Thanksgiving Storm Claim Reviews Ahead of the January 25 Flood Proof of Loss Deadline",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423063/0/en/republic-claims-associates-a-public-adjuster-long-island-ny-firm-opens-free-thanksgiving-storm-claim-reviews-ahead-of-the-january-25-flood-proof-of-loss-deadline.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Soulloop Launches Astroforecast 2027, the Year-Ahead Guide You Can Read, Hear and Practice",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423041/0/en/soulloop-launches-astroforecast-2027-the-year-ahead-guide-you-can-read-hear-and-practice.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Murphy Automotive Partners Releases the MAPP 2026 Refresh: Product Valley Holds, Recovery Gets Crowded, and U.S. Heads for a Hybrid Majority",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422993/0/en/murphy-automotive-partners-releases-the-mapp-2026-refresh-product-valley-holds-recovery-gets-crowded-and-u-s-heads-for-a-hybrid-majority.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "BestChange Gives First-Time Users a Five-Point Checklist for Choosing an Exchange Service",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422990/0/en/bestchange-gives-first-time-users-a-five-point-checklist-for-choosing-an-exchange-service.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "ARGAN fait le point sur l’avancement de sa fusion avec WDP : droit de retrait, soutien de ses partenaires bancaires, prêt relais de 500 M€ et gouvernance",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422950/0/fr/argan-fait-le-point-sur-l-avancement-de-sa-fusion-avec-wdp-droit-de-retrait-soutien-de-ses-partenaires-bancaires-pr%c3%aat-relais-de-500-m-et-gouvernance.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "The Africa Solar Mini-Grids Market 2026-2036 | 15.8% CAGR Driven by Mission 300, Solar-Plus-Storage, and Productive Use Investment",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422930/28124/en/the-africa-solar-mini-grids-market-2026-2036-15-8-cagr-driven-by-mission-300-solar-plus-storage-and-productive-use-investment.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
+      "new_sec": [],
+      "next_catalyst": "early-2026: FURVENT Phase 3 topline",
+      "checklist": [
+        "FURVENT / ALPACCA 관련 업데이트"
+      ],
+      "price_target": {
+        "mean": 25.88889,
+        "low": 22.0,
+        "high": 29.0,
+        "median": 27.0,
+        "analyst_count": 9,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 145.1599334400377
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 305.4,
+        "burn_m_per_month": 14.4,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 21.2,
+        "buyout_per_share": {
+          "bear": 20.57,
+          "base": 56.74,
+          "bull": 130.82
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "CGEM",
+      "name": "Cullinan Therapeutics",
+      "close": 8.949999809265137,
+      "pct": -2.7173913606849176,
+      "volume": 829600.0,
+      "volume_x": 0.8169519499114706,
+      "last_price_date": "2026-12-16",
+      "market_cap": 581042240,
+      "enterprise_value": 142042240.0,
+      "net_cash_m": 439.0,
+      "runway_months": null,
+      "alerts": [],
+      "new_pr_count": 1,
+      "new_sec_count": 0,
+      "new_press": [
+        {
+          "title": "MoonLake Announces the PDUFA Goal Date for its Biologics License Application for Sonelokimab in Hidradenitis Suppurativa and Advances its U.S. Commercial Build and a New Phase 3 Trial in Palmoplantar Pustulosis",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-tri.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
+      "new_sec": [],
+      "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
+      "checklist": [
+        "CLN-978 / CLN-049 업데이트"
+      ],
+      "price_target": {
+        "mean": 34.7,
+        "low": 27.0,
+        "high": 44.0,
+        "median": 35.0,
+        "analyst_count": 10,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.08333,
+        "upside_pct": 287.70950546924246
+      },
+      "anchors": {
+        "as_of": "(net cash as of latest filings)",
+        "net_cash_m": 439.0,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": 36.5,
+        "burn_m_per_year": null,
+        "runway_months": null,
+        "buyout_per_share": {
+          "bear": 8.6,
+          "base": 17.9,
+          "bull": 45.9
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "CMPS",
+      "name": "Compass Pathways",
+      "close": 9.609999656677246,
+      "pct": 3.111587675416727,
+      "volume": 2161100.0,
+      "volume_x": 0.6736583410380155,
+      "last_price_date": "2026-12-16",
+      "market_cap": 1361836416,
+      "enterprise_value": 1102836416.0,
+      "net_cash_m": 259.0,
+      "runway_months": 19.5,
+      "alerts": [],
+      "new_pr_count": 1,
+      "new_sec_count": 0,
+      "new_press": [
+        {
+          "title": "HOME by Funnel donates $55K to nonprofits advancing housing opportunity and equity",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421573/0/en/home-by-funnel-donates-55k-to-nonprofits-advancing-housing-opportunity-and-equity.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
+      "new_sec": [],
+      "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
+      "checklist": [
+        "Phase 3 관련 데이터/일정 업데이트"
+      ],
+      "price_target": {
+        "mean": 23.33333,
+        "low": 10.0,
+        "high": 65.0,
+        "median": 21.0,
+        "analyst_count": 18,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.33333,
+        "upside_pct": 142.8026101310781
+      },
+      "anchors": {
+        "as_of": "(pro forma)",
+        "net_cash_m": 259.0,
+        "burn_m_per_month": 13.3,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 19.5,
+        "buyout_per_share": {
+          "bear": 4.51,
+          "base": 16.12,
+          "bull": 60.45
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "press_errors": [],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "CRNX",
+      "name": "Crinetics Pharmaceuticals",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
+      "market_cap": 9012787200,
+      "enterprise_value": 7662787200.0,
+      "net_cash_m": 1350.0,
+      "runway_months": 43.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026: PALSONIFY quarterly sales / net product revenue updates",
+      "checklist": [
+        "분기 실적/처방 지표 및 주요 임상 업데이트"
+      ],
+      "price_target": {
+        "mean": 85.0,
+        "low": 85.0,
+        "high": 85.0,
+        "median": 85.0,
+        "analyst_count": 8,
+        "recommendation_key": "hold",
+        "recommendation_mean": 2.77778,
+        "upside_pct": null
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 1350.0,
+        "burn_m_per_month": 31.7,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 43.0,
+        "buyout_per_share": {
+          "bear": 40.6,
+          "base": 78.5,
+          "bull": 139.2
+        }
+      },
+      "errors": {
+        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "press_errors": [],
+        "sec_error": null
+      }
+    }
+  ]
+}

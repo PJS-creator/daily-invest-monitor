@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-17 12:01:01 KST",
-    "generated_at_utc": "2026-12-17T03:01:33.321816+00:00",
+    "generated_at_local": "2026-12-17 12:25:06 KST",
+    "generated_at_utc": "2026-12-17T03:25:23.216199+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
-    "total_new_sec": 1,
+    "total_new_press": 20,
+    "total_new_sec": 0,
     "alert_tickers": [
       "PRAX"
     ],
@@ -41,7 +41,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -101,9 +101,9 @@
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 0,
-      "new_sec": 1,
-      "alert": "PRICE -8.6%; VOL 4.1x; PT 680.45→671.95"
+      "new_pr": 1,
+      "new_sec": 0,
+      "alert": "PRICE -8.6%; VOL 4.1x"
     },
     {
       "ticker": "QTTB",
@@ -124,14 +124,14 @@
       "ticker": "QURE",
       "close": 19.530000686645508,
       "pct": -2.496255531001368,
-      "pt": 56.625526,
-      "pt_upside": 189.94123916605994,
+      "pt": 56.613438,
+      "pt_upside": 189.87934464698674,
       "mktcap": "$1.37B",
       "ev": "$1.19B",
       "net_cash": "$177.0M (2025-09-30)",
       "runway": "15.9m",
       "next": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -146,7 +146,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -161,7 +161,7 @@
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -176,7 +176,7 @@
       "net_cash": "$259.0M ((pro forma))",
       "runway": "19.5m",
       "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -241,9 +241,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -260,9 +258,58 @@
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Autonomix Medical Strengthens U.S. Intellectual Property Portfolio with New Neural Sensing and Feedback-Guided Denervation Patent",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423207/0/en/autonomix-medical-strengthens-u-s-intellectual-property-portfolio-with-new-neural-sensing-and-feedback-guided-denervation-patent.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Damora Therapeutics Announces Proposed Underwritten Public Offering of Ordinary Shares and Non-Voting Convertible Preferred Shares",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423116/0/en/damora-therapeutics-announces-proposed-underwritten-public-offering-of-ordinary-shares-and-non-voting-convertible-preferred-shares.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Pipeline of CD38-Targeted Immunotherapies Report Maps R&D Programs by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422983/28124/en/pipeline-of-cd38-targeted-immunotherapies-report-maps-r-d-programs-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Amniotic Membrane Market Forecast to Grow from $3.11 Billion (2025) to $7.78 Billion by 2034, Profiling MiMedx, Smith & Nephew, Integra LifeSciences & 7 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422980/28124/en/amniotic-membrane-market-forecast-to-grow-from-3-11-billion-2025-to-7-78-billion-by-2034-profiling-mimedx-smith-nephew-integra-lifesciences-7-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "TL1A Inhibitors and DR3 Antagonists Report Maps R&D Programs by Development Phase and Drug Modality",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422962/28124/en/tl1a-inhibitors-and-dr3-antagonists-report-maps-r-d-programs-by-development-phase-and-drug-modality.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Digital Therapeutics Development Business Plan and Project Report 2026: Market Trends, Revenue Models, Profitability and Case Study Analysis",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422922/28124/en/digital-therapeutics-development-business-plan-and-project-report-2026-market-trends-revenue-models-profitability-and-case-study-analysis.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Digital Pathology Market Forecast to Grow from $1.58 Billion (2026) to $2.86 Billion by 2031, Profiling Danaher, Roche, Philips & 22 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422906/28124/en/digital-pathology-market-forecast-to-grow-from-1-58-billion-2026-to-2-86-billion-by-2031-profiling-danaher-roche-philips-22-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "AI in CRO Services - Market Size, Shares, Trends and Growth Forecasts 2026-2031 | Market to Reach $18.45 Billion as Asia-Pacific and NLP Adoption Accelerate",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422799/28124/en/ai-in-cro-services-market-size-shares-trends-and-growth-forecasts-2026-2031-market-to-reach-18-45-billion-as-asia-pacific-and-nlp-adoption-accelerate.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -291,9 +338,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -341,9 +386,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -391,9 +434,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -441,9 +482,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -461,20 +500,19 @@
       "runway_months": 31.0,
       "alerts": [
         "PRICE -8.6%",
-        "VOL 4.1x",
-        "PT 680.45→671.95"
+        "VOL 4.1x"
       ],
-      "new_pr_count": 0,
-      "new_sec_count": 1,
-      "new_press": [],
-      "new_sec": [
+      "new_pr_count": 1,
+      "new_sec_count": 0,
+      "new_press": [
         {
-          "title": "8-K  - Current report",
-          "url": "https://www.sec.gov/Archives/edgar/data/1689548/000168954826000099/0001689548-26-000099-index.htm",
-          "date_text": "",
-          "source": "SEC"
+          "title": "Praxis Precision Medicines Provides Regulatory and Clinical Update",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3422233/0/en/praxis-precision-medicines-provides-regulatory-and-clinical-update.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
         }
       ],
+      "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
         "vormatrigine / elsunersen 등 주요 마일스톤 업데이트"
@@ -504,9 +542,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -556,9 +592,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -575,23 +609,30 @@
       "net_cash_m": 177.0,
       "runway_months": 15.9,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "uniQure Announces Publication of 36-Month Clinical Data for ifezuntirgene inilparvovec (AMT-130) in The Lancet Neurology",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421438/0/en/uniqure-announces-publication-of-36-month-clinical-data-for-ifezuntirgene-inilparvovec-amt-130-in-the-lancet-neurology.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
       "checklist": [
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.625526,
-        "low": 26.651356,
-        "high": 90.42405,
-        "median": 58.061306,
+        "mean": 56.613438,
+        "low": 26.645666,
+        "high": 90.40475,
+        "median": 58.048912,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 189.94123916605994
+        "upside_pct": 189.87934464698674
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -608,9 +649,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -627,9 +666,58 @@
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "AustraliaMigrate Examines the New No Further Stay Rule for Visitor Visas",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423223/0/en/australiamigrate-examines-the-new-no-further-stay-rule-for-visitor-visas.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Dave’s Hot Chicken® Celebrates First Nashville Opening With Drone Show Honoring the Home of Hot Chicken",
+          "url": "https://www.globenewswire.com/news-release/2026/12/17/3423212/0/en/dave-s-hot-chicken-celebrates-first-nashville-opening-with-drone-show-honoring-the-home-of-hot-chicken.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Republic Claims Associates, a Public Adjuster Long Island NY Firm, Opens Free Thanksgiving Storm Claim Reviews Ahead of the January 25 Flood Proof of Loss Deadline",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423063/0/en/republic-claims-associates-a-public-adjuster-long-island-ny-firm-opens-free-thanksgiving-storm-claim-reviews-ahead-of-the-january-25-flood-proof-of-loss-deadline.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Soulloop Launches Astroforecast 2027, the Year-Ahead Guide You Can Read, Hear and Practice",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3423041/0/en/soulloop-launches-astroforecast-2027-the-year-ahead-guide-you-can-read-hear-and-practice.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Murphy Automotive Partners Releases the MAPP 2026 Refresh: Product Valley Holds, Recovery Gets Crowded, and U.S. Heads for a Hybrid Majority",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422993/0/en/murphy-automotive-partners-releases-the-mapp-2026-refresh-product-valley-holds-recovery-gets-crowded-and-u-s-heads-for-a-hybrid-majority.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "BestChange Gives First-Time Users a Five-Point Checklist for Choosing an Exchange Service",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422990/0/en/bestchange-gives-first-time-users-a-five-point-checklist-for-choosing-an-exchange-service.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "ARGAN fait le point sur l’avancement de sa fusion avec WDP : droit de retrait, soutien de ses partenaires bancaires, prêt relais de 500 M€ et gouvernance",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422950/0/fr/argan-fait-le-point-sur-l-avancement-de-sa-fusion-avec-wdp-droit-de-retrait-soutien-de-ses-partenaires-bancaires-pr%c3%aat-relais-de-500-m-et-gouvernance.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "The Africa Solar Mini-Grids Market 2026-2036 | 15.8% CAGR Driven by Mission 300, Solar-Plus-Storage, and Productive Use Investment",
+          "url": "https://www.globenewswire.com/news-release/2026/12/16/3422930/28124/en/the-africa-solar-mini-grids-market-2026-2036-15-8-cagr-driven-by-mission-300-solar-plus-storage-and-productive-use-investment.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -660,9 +748,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -679,9 +765,16 @@
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "MoonLake Announces the PDUFA Goal Date for its Biologics License Application for Sonelokimab in Hidradenitis Suppurativa and Advances its U.S. Commercial Build and a New Phase 3 Trial in Palmoplantar Pustulosis",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421481/0/en/moonlake-announces-the-pdufa-goal-date-for-its-biologics-license-application-for-sonelokimab-in-hidradenitis-suppurativa-and-advances-its-u-s-commercial-build-and-a-new-phase-3-tri.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
@@ -712,9 +805,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -731,9 +822,16 @@
       "net_cash_m": 259.0,
       "runway_months": 19.5,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "HOME by Funnel donates $55K to nonprofits advancing housing opportunity and equity",
+          "url": "https://www.globenewswire.com/news-release/2026/12/15/3421573/0/en/home-by-funnel-donates-55k-to-nonprofits-advancing-housing-opportunity-and-equity.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "checklist": [
@@ -764,9 +862,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -816,9 +912,7 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }
