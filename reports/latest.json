@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-18 11:35:49 KST",
-    "generated_at_utc": "2026-12-18T02:36:21.481281+00:00",
+    "generated_at_local": "2026-12-18 12:00:55 KST",
+    "generated_at_utc": "2026-12-18T03:01:21.704900+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -32,10 +32,10 @@
     },
     {
       "ticker": "GPCR",
-      "close": null,
-      "pct": null,
+      "close": 20.84000015258789,
+      "pct": 1.8075273651426693,
       "pt": 102.0,
-      "pt_upside": null,
+      "pt_upside": 389.4433745353584,
       "mktcap": "$1.57B",
       "ev": "$65.0M",
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 19.530000686645508,
       "pct": -2.496255531001368,
-      "pt": 56.923466,
-      "pt_upside": 191.4667895476517,
+      "pt": 56.905132,
+      "pt_upside": 191.37291346288262,
       "mktcap": "$1.45B",
       "ev": "$1.27B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -250,11 +250,11 @@
     {
       "ticker": "GPCR",
       "name": "Structure Therapeutics",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 20.84000015258789,
+      "pct": 1.8075273651426693,
+      "volume": 1626000.0,
+      "volume_x": 1.3345009532735899,
+      "last_price_date": "2026-12-16",
       "market_cap": 1574987776,
       "enterprise_value": 64987776.0,
       "net_cash_m": 1510.0,
@@ -274,7 +274,7 @@
         "analyst_count": 14,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.375,
-        "upside_pct": null
+        "upside_pct": 389.4433745353584
       },
       "anchors": {
         "as_of": "2025-09-30 (pro forma incl. Dec-2025 offering)",
@@ -290,7 +290,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -549,7 +549,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -576,14 +577,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.923466,
-        "low": 26.791584,
-        "high": 90.89982,
-        "median": 58.3668,
+        "mean": 56.905132,
+        "low": 26.782955,
+        "high": 90.870544,
+        "median": 58.348003,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 191.4667895476517
+        "upside_pct": 191.37291346288262
       },
       "anchors": {
         "as_of": "2025-09-30",
