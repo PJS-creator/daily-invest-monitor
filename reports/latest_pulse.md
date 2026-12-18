@@ -1,15 +1,15 @@
-# Pulse Input (2026-12-19 00:00:48 KST)
+# Pulse Input (2026-12-19 01:51:42 KST)
 
-- 전체 판단: **추가 확인 필요**
-- 요약: PR 0건 / SEC 1건 / Alert -
+- 전체 판단: **행동 고려**
+- 요약: PR 0건 / SEC 0건 / Alert PRAX
 
 ## Must Watch
-- **GPCR** (Structure Therapeutics) — SEC 1건 | 주가 -3.30%
-  - 변화: SEC: 4  - Statement of changes in beneficial ownership of securities
-  - 다음 촉매: 2026 Q1: ACCESS II 44-week results (company guidance)
+- **PRAX** (Praxis Precision Medicines) — PRICE -8.7% | 주가 -8.73%
+  - 다음 촉매: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline
+  - 체크포인트: vormatrigine / elsunersen 등 주요 마일스톤 업데이트
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
