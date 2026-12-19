@@ -1,29 +1,27 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-19 11:27:08 KST",
-    "generated_at_utc": "2026-12-19T02:27:33.577377+00:00",
+    "generated_at_local": "2026-12-19 12:01:00 KST",
+    "generated_at_utc": "2026-12-19T03:01:24.412458+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
     "total_new_press": 0,
-    "total_new_sec": 2,
+    "total_new_sec": 0,
     "alert_tickers": [
-      "EQ",
-      "QTTB",
-      "AVBP",
-      "CMPS"
+      "PRAX",
+      "CGEM"
     ],
     "overall_judgement": "행동 고려"
   },
   "dashboard": [
     {
       "ticker": "EQ",
-      "close": 1.2000000476837158,
-      "pct": 9.090911061310525,
+      "close": 1.1200000047683716,
+      "pct": -6.666669978035689,
       "pt": 8.875,
-      "pt_upside": 639.5833039449333,
+      "pt_upside": 692.4107109120458,
       "mktcap": "$92.2M",
       "ev": "$59.1M",
       "net_cash": "$33.1M (2025-09-30)",
@@ -31,14 +29,14 @@
       "next": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE +9.1%"
+      "alert": "-"
     },
     {
       "ticker": "GPCR",
-      "close": 22.0,
-      "pct": 5.566218037038073,
+      "close": 21.170000076293945,
+      "pct": -3.772726925936609,
       "pt": 102.0,
-      "pt_upside": 363.6363636363637,
+      "pt_upside": 381.81388584036455,
       "mktcap": "$1.52B",
       "ev": "$5.6M",
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
@@ -51,7 +49,7 @@
     {
       "ticker": "IKT",
       "close": 1.5,
-      "pct": 2.0408143405366452,
+      "pct": 0.0,
       "pt": 5.55,
       "pt_upside": 270.0,
       "mktcap": "$210.4M",
@@ -65,10 +63,10 @@
     },
     {
       "ticker": "IMMX",
-      "close": 6.5,
-      "pct": 3.1746000509534467,
+      "close": 6.130000114440918,
+      "pct": -5.692305931678188,
       "pt": 23.58889,
-      "pt_upside": 262.906,
+      "pt_upside": 284.8105964048812,
       "mktcap": "$513.8M",
       "ev": "$405.3M",
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
@@ -80,10 +78,10 @@
     },
     {
       "ticker": "MGTX",
-      "close": 8.710000038146973,
-      "pct": 4.93975708422012,
+      "close": 8.079999923706055,
+      "pct": -7.233066724244797,
       "pt": 27.625,
-      "pt_upside": 217.16417771540145,
+      "pt_upside": 241.89356758470407,
       "mktcap": "$789.7M",
       "ev": "$618.8M",
       "net_cash": "$170.9M (2025 Q3 (pro forma))",
@@ -95,10 +93,10 @@
     },
     {
       "ticker": "PRAX",
-      "close": 361.54998779296875,
-      "pct": 1.7447535058285668,
+      "close": 314.19000244140625,
+      "pct": -13.099152800603008,
       "pt": 671.9545,
-      "pt_upside": 85.85383008912603,
+      "pt_upside": 113.86883566586872,
       "mktcap": "$8.78B",
       "ev": "$7.23B",
       "net_cash": "$1.55B ((pro forma))",
@@ -106,14 +104,14 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "-"
+      "alert": "PRICE -13.1%; VOL 4.0x"
     },
     {
       "ticker": "QTTB",
-      "close": 11.489999771118164,
-      "pct": 12.868363719756903,
+      "close": 11.329999923706055,
+      "pct": -1.392513930368322,
       "pt": 39.66667,
-      "pt_upside": 245.2277701493791,
+      "pt_upside": 250.1030032401359,
       "mktcap": "$339.0M",
       "ev": "$298.8M",
       "net_cash": "$40.2M ((pro forma est.))",
@@ -121,14 +119,14 @@
       "next": "mid-2026: SIGNAL-AA Part B topline (W36, open-label)",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE +12.9%"
+      "alert": "-"
     },
     {
       "ticker": "QURE",
-      "close": 20.649999618530273,
-      "pct": 5.734761354363971,
+      "close": 20.190000534057617,
+      "pct": -2.2275985131732234,
       "pt": 56.571148,
-      "pt_upside": 173.9522956176517,
+      "pt_upside": 180.19389055771762,
       "mktcap": "$1.42B",
       "ev": "$1.24B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -140,10 +138,10 @@
     },
     {
       "ticker": "AVBP",
-      "close": 11.699999809265137,
-      "pct": 10.795448336637637,
+      "close": 11.479999542236328,
+      "pct": -1.8803441932929932,
       "pt": 25.88889,
-      "pt_upside": 121.27256770977719,
+      "pt_upside": 125.51298808638096,
       "mktcap": "$593.8M",
       "ev": "$288.4M",
       "net_cash": "$305.4M (2025-09-30)",
@@ -151,29 +149,29 @@
       "next": "early-2026: FURVENT Phase 3 topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE +10.8%"
+      "alert": "-"
     },
     {
       "ticker": "CGEM",
-      "close": 9.34000015258789,
-      "pct": 4.357545828314113,
+      "close": 8.880000114440918,
+      "pct": -4.925053861155638,
       "pt": 34.7,
-      "pt_upside": 271.52033654287965,
+      "pt_upside": 290.76576072977565,
       "mktcap": "$576.5M",
       "ev": "$137.5M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "new_pr": 0,
-      "new_sec": 2,
-      "alert": "-"
+      "new_sec": 0,
+      "alert": "VOL 2.7x"
     },
     {
       "ticker": "CMPS",
-      "close": 11.210000038146973,
-      "pct": 16.649328185542743,
+      "close": 11.199999809265137,
+      "pct": -0.0892081074737372,
       "pt": 23.33333,
-      "pt_upside": 108.14745691880505,
+      "pt_upside": 108.33330711932363,
       "mktcap": "$1.59B",
       "ev": "$1.33B",
       "net_cash": "$259.0M ((pro forma))",
@@ -181,7 +179,7 @@
       "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE +16.6%"
+      "alert": "-"
     },
     {
       "ticker": "CRNX",
@@ -203,18 +201,16 @@
     {
       "ticker": "EQ",
       "name": "Equillium",
-      "close": 1.2000000476837158,
-      "pct": 9.090911061310525,
-      "volume": 275400.0,
-      "volume_x": 0.5029732770334439,
-      "last_price_date": "2026-12-17",
+      "close": 1.1200000047683716,
+      "pct": -6.666669978035689,
+      "volume": 563700.0,
+      "volume_x": 1.0295063045161668,
+      "last_price_date": "2026-12-18",
       "market_cap": 92203672,
       "enterprise_value": 59103672.0,
       "net_cash_m": 33.1,
       "runway_months": 15.2,
-      "alerts": [
-        "PRICE +9.1%"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -229,7 +225,7 @@
         "analyst_count": 8,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 639.5833039449333
+        "upside_pct": 692.4107109120458
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -255,11 +251,11 @@
     {
       "ticker": "GPCR",
       "name": "Structure Therapeutics",
-      "close": 22.0,
-      "pct": 5.566218037038073,
-      "volume": 1672400.0,
-      "volume_x": 1.370342298789356,
-      "last_price_date": "2026-12-17",
+      "close": 21.170000076293945,
+      "pct": -3.772726925936609,
+      "volume": 1223200.0,
+      "volume_x": 1.0022737980621506,
+      "last_price_date": "2026-12-18",
       "market_cap": 1515567744,
       "enterprise_value": 5567744.0,
       "net_cash_m": 1510.0,
@@ -279,7 +275,7 @@
         "analyst_count": 14,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.375,
-        "upside_pct": 363.6363636363637
+        "upside_pct": 381.81388584036455
       },
       "anchors": {
         "as_of": "2025-09-30 (pro forma incl. Dec-2025 offering)",
@@ -306,10 +302,10 @@
       "ticker": "IKT",
       "name": "Inhibikase Therapeutics",
       "close": 1.5,
-      "pct": 2.0408143405366452,
-      "volume": 689400.0,
-      "volume_x": 1.0986331626579464,
-      "last_price_date": "2026-12-17",
+      "pct": 0.0,
+      "volume": 1309200.0,
+      "volume_x": 2.086351227954429,
+      "last_price_date": "2026-12-18",
       "market_cap": 210404448,
       "enterprise_value": 50304448.0,
       "net_cash_m": 160.1,
@@ -355,11 +351,11 @@
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "close": 6.5,
-      "pct": 3.1746000509534467,
-      "volume": 2540900.0,
-      "volume_x": 1.7611151811885257,
-      "last_price_date": "2026-12-17",
+      "close": 6.130000114440918,
+      "pct": -5.692305931678188,
+      "volume": 3318900.0,
+      "volume_x": 2.300352306209059,
+      "last_price_date": "2026-12-18",
       "market_cap": 513770368,
       "enterprise_value": 405270368.0,
       "net_cash_m": 108.5,
@@ -379,7 +375,7 @@
         "analyst_count": 9,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": 262.906
+        "upside_pct": 284.8105964048812
       },
       "anchors": {
         "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
@@ -405,11 +401,11 @@
     {
       "ticker": "MGTX",
       "name": "MeiraGTx",
-      "close": 8.710000038146973,
-      "pct": 4.93975708422012,
-      "volume": 1240100.0,
-      "volume_x": 1.4648886242851862,
-      "last_price_date": "2026-12-17",
+      "close": 8.079999923706055,
+      "pct": -7.233066724244797,
+      "volume": 1415200.0,
+      "volume_x": 1.67172839374921,
+      "last_price_date": "2026-12-18",
       "market_cap": 789662784,
       "enterprise_value": 618762784.0,
       "net_cash_m": 170.9,
@@ -429,7 +425,7 @@
         "analyst_count": 8,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": 217.16417771540145
+        "upside_pct": 241.89356758470407
       },
       "anchors": {
         "as_of": "2025 Q3 (pro forma)",
@@ -455,16 +451,19 @@
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "close": 361.54998779296875,
-      "pct": 1.7447535058285668,
-      "volume": 603600.0,
-      "volume_x": 1.0197427328970088,
-      "last_price_date": "2026-12-17",
+      "close": 314.19000244140625,
+      "pct": -13.099152800603008,
+      "volume": 2346000.0,
+      "volume_x": 3.9634136040032844,
+      "last_price_date": "2026-12-18",
       "market_cap": 8782098432,
       "enterprise_value": 7232098432.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
-      "alerts": [],
+      "alerts": [
+        "PRICE -13.1%",
+        "VOL 4.0x"
+      ],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -481,7 +480,7 @@
         "analyst_count": 22,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.34783,
-        "upside_pct": 85.85383008912603
+        "upside_pct": 113.86883566586872
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -507,18 +506,16 @@
     {
       "ticker": "QTTB",
       "name": "Q32 Bio",
-      "close": 11.489999771118164,
-      "pct": 12.868363719756903,
-      "volume": 869100.0,
-      "volume_x": 1.312457244338131,
-      "last_price_date": "2026-12-17",
+      "close": 11.329999923706055,
+      "pct": -1.392513930368322,
+      "volume": 616200.0,
+      "volume_x": 0.9305444183191305,
+      "last_price_date": "2026-12-18",
       "market_cap": 339037568,
       "enterprise_value": 298837568.0,
       "net_cash_m": 40.2,
       "runway_months": 13.2,
-      "alerts": [
-        "PRICE +12.9%"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -535,7 +532,7 @@
         "analyst_count": 6,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 245.2277701493791
+        "upside_pct": 250.1030032401359
       },
       "anchors": {
         "as_of": "(pro forma est.)",
@@ -553,7 +550,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -561,11 +559,11 @@
     {
       "ticker": "QURE",
       "name": "uniQure",
-      "close": 20.649999618530273,
-      "pct": 5.734761354363971,
-      "volume": 1078300.0,
-      "volume_x": 0.48082625597632744,
-      "last_price_date": "2026-12-17",
+      "close": 20.190000534057617,
+      "pct": -2.2275985131732234,
+      "volume": 1534700.0,
+      "volume_x": 0.6843402161243344,
+      "last_price_date": "2026-12-18",
       "market_cap": 1416103680,
       "enterprise_value": 1239103680.0,
       "net_cash_m": 177.0,
@@ -587,7 +585,7 @@
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 173.9522956176517
+        "upside_pct": 180.19389055771762
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -613,18 +611,16 @@
     {
       "ticker": "AVBP",
       "name": "ArriVent BioPharma",
-      "close": 11.699999809265137,
-      "pct": 10.795448336637637,
-      "volume": 851300.0,
-      "volume_x": 0.5562928794119357,
-      "last_price_date": "2026-12-17",
+      "close": 11.479999542236328,
+      "pct": -1.8803441932929932,
+      "volume": 2404400.0,
+      "volume_x": 1.571185950027086,
+      "last_price_date": "2026-12-18",
       "market_cap": 593780864,
       "enterprise_value": 288380864.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
-      "alerts": [
-        "PRICE +10.8%"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -641,7 +637,7 @@
         "analyst_count": 9,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 121.27256770977719
+        "upside_pct": 125.51298808638096
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -667,33 +663,22 @@
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": 9.34000015258789,
-      "pct": 4.357545828314113,
-      "volume": 1316800.0,
-      "volume_x": 1.33558093916656,
-      "last_price_date": "2026-12-17",
+      "close": 8.880000114440918,
+      "pct": -4.925053861155638,
+      "volume": 2613400.0,
+      "volume_x": 2.650673774618688,
+      "last_price_date": "2026-12-18",
       "market_cap": 576497792,
       "enterprise_value": 137497792.0,
       "net_cash_m": 439.0,
       "runway_months": null,
-      "alerts": [],
-      "new_pr_count": 0,
-      "new_sec_count": 2,
-      "new_press": [],
-      "new_sec": [
-        {
-          "title": "144  - Report of proposed sale of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000191464726000001/0001914647-26-000001-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        },
-        {
-          "title": "144  - Report of proposed sale of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000183806126000001/0001838061-26-000001-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        }
+      "alerts": [
+        "VOL 2.7x"
       ],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
         "CLN-978 / CLN-049 업데이트"
@@ -706,7 +691,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": 271.52033654287965
+        "upside_pct": 290.76576072977565
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -732,18 +717,16 @@
     {
       "ticker": "CMPS",
       "name": "Compass Pathways",
-      "close": 11.210000038146973,
-      "pct": 16.649328185542743,
-      "volume": 5524100.0,
-      "volume_x": 1.729276681451652,
-      "last_price_date": "2026-12-17",
+      "close": 11.199999809265137,
+      "pct": -0.0892081074737372,
+      "volume": 3802500.0,
+      "volume_x": 1.1903431475208464,
+      "last_price_date": "2026-12-18",
       "market_cap": 1587155968,
       "enterprise_value": 1328155968.0,
       "net_cash_m": 259.0,
       "runway_months": 19.5,
-      "alerts": [
-        "PRICE +16.6%"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -760,7 +743,7 @@
         "analyst_count": 18,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.33333,
-        "upside_pct": 108.14745691880505
+        "upside_pct": 108.33330711932363
       },
       "anchors": {
         "as_of": "(pro forma)",
