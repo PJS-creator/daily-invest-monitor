@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-19 18:00:56 KST",
-    "generated_at_utc": "2026-12-19T09:01:19.355071+00:00",
+    "generated_at_local": "2026-12-20 00:00:53 KST",
+    "generated_at_utc": "2026-12-19T15:01:09.554289+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -104,7 +104,7 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE -13.1%; VOL 4.0x"
+      "alert": "PRICE -13.1%; VOL 3.8x"
     },
     {
       "ticker": "QTTB",
@@ -164,7 +164,7 @@
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "VOL 2.7x"
+      "alert": "VOL 2.6x"
     },
     {
       "ticker": "CMPS",
@@ -204,7 +204,7 @@
       "close": 1.1200000047683716,
       "pct": -6.666669978035689,
       "volume": 563700.0,
-      "volume_x": 1.0295063045161668,
+      "volume_x": 1.0290327056057365,
       "last_price_date": "2026-12-18",
       "market_cap": 92203672,
       "enterprise_value": 59103672.0,
@@ -254,7 +254,7 @@
       "close": 21.170000076293945,
       "pct": -3.772726925936609,
       "volume": 1223200.0,
-      "volume_x": 1.0022737980621506,
+      "volume_x": 1.0022384855645539,
       "last_price_date": "2026-12-18",
       "market_cap": 1515567744,
       "enterprise_value": 5567744.0,
@@ -304,7 +304,7 @@
       "close": 1.5,
       "pct": 0.0,
       "volume": 1309200.0,
-      "volume_x": 2.086351227954429,
+      "volume_x": 2.051526343748188,
       "last_price_date": "2026-12-18",
       "market_cap": 210404448,
       "enterprise_value": 50304448.0,
@@ -354,7 +354,7 @@
       "close": 6.130000114440918,
       "pct": -5.692305931678188,
       "volume": 3318900.0,
-      "volume_x": 2.300352306209059,
+      "volume_x": 2.254545059313508,
       "last_price_date": "2026-12-18",
       "market_cap": 513770368,
       "enterprise_value": 405270368.0,
@@ -404,7 +404,7 @@
       "close": 8.079999923706055,
       "pct": -7.233066724244797,
       "volume": 1415200.0,
-      "volume_x": 1.67172839374921,
+      "volume_x": 1.6543649188599003,
       "last_price_date": "2026-12-18",
       "market_cap": 789662784,
       "enterprise_value": 618762784.0,
@@ -454,7 +454,7 @@
       "close": 314.19000244140625,
       "pct": -13.099152800603008,
       "volume": 2346000.0,
-      "volume_x": 3.9634136040032844,
+      "volume_x": 3.7880194600215398,
       "last_price_date": "2026-12-18",
       "market_cap": 8782098432,
       "enterprise_value": 7232098432.0,
@@ -462,7 +462,7 @@
       "runway_months": 31.0,
       "alerts": [
         "PRICE -13.1%",
-        "VOL 4.0x"
+        "VOL 3.8x"
       ],
       "new_pr_count": 0,
       "new_sec_count": 0,
@@ -509,7 +509,7 @@
       "close": 11.329999923706055,
       "pct": -1.392513930368322,
       "volume": 616200.0,
-      "volume_x": 0.9305444183191305,
+      "volume_x": 0.9315544805170264,
       "last_price_date": "2026-12-18",
       "market_cap": 339037568,
       "enterprise_value": 298837568.0,
@@ -562,7 +562,7 @@
       "close": 20.190000534057617,
       "pct": -2.2275985131732234,
       "volume": 1534700.0,
-      "volume_x": 0.6843402161243344,
+      "volume_x": 0.6877322670428498,
       "last_price_date": "2026-12-18",
       "market_cap": 1416103680,
       "enterprise_value": 1239103680.0,
@@ -614,7 +614,7 @@
       "close": 11.479999542236328,
       "pct": -1.8803441932929932,
       "volume": 2404400.0,
-      "volume_x": 1.571185950027086,
+      "volume_x": 1.5572871699978044,
       "last_price_date": "2026-12-18",
       "market_cap": 593780864,
       "enterprise_value": 288380864.0,
@@ -666,14 +666,14 @@
       "close": 8.880000114440918,
       "pct": -4.925053861155638,
       "volume": 2613400.0,
-      "volume_x": 2.650673774618688,
+      "volume_x": 2.5840273609876534,
       "last_price_date": "2026-12-18",
       "market_cap": 576497792,
       "enterprise_value": 137497792.0,
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [
-        "VOL 2.7x"
+        "VOL 2.6x"
       ],
       "new_pr_count": 0,
       "new_sec_count": 0,
@@ -720,7 +720,7 @@
       "close": 11.199999809265137,
       "pct": -0.0892081074737372,
       "volume": 3802500.0,
-      "volume_x": 1.1903431475208464,
+      "volume_x": 1.1868136807079497,
       "last_price_date": "2026-12-18",
       "market_cap": 1587155968,
       "enterprise_value": 1328155968.0,

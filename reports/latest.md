@@ -1,4 +1,4 @@
-## Daily Report (2026-12-19 18:00:56 KST)
+## Daily Report (2026-12-20 00:00:53 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** PRAX, CGEM
 
@@ -10,11 +10,11 @@
 | IKT | 1.50 | +0.00% | 5.55 | +270.00% | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 6.13 | -5.69% | 23.59 | +284.81% | $513.8M | $405.3M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 8.08 | -7.23% | 27.62 | +241.89% | $789.7M | $618.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 314.19 | -13.10% | 671.95 | +113.87% | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE -13.1%; VOL 4.0x |
+| PRAX | 314.19 | -13.10% | 671.95 | +113.87% | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE -13.1%; VOL 3.8x |
 | QTTB | 11.33 | -1.39% | 39.67 | +250.10% | $339.0M | $298.8M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
 | QURE | 20.19 | -2.23% | 56.56 | +180.13% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.48 | -1.88% | 25.89 | +125.51% | $593.8M | $288.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
-| CGEM | 8.88 | -4.93% | 34.70 | +290.77% | $576.5M | $137.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | VOL 2.7x |
+| CGEM | 8.88 | -4.93% | 34.70 | +290.77% | $576.5M | $137.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | VOL 2.6x |
 | CMPS | 11.20 | -0.09% | 23.33 | +108.33% | $1.59B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
@@ -100,7 +100,7 @@
 
 #### Key Metrics
 - **Close (2026-12-18)**: `1.50` (+0.00%)
-- **Volume**: `1,309,200` (≈ `2.09x` avg)
+- **Volume**: `1,309,200` (≈ `2.05x` avg)
 - **Market Cap**: $210.4M
 - **EV**: $50.3M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
@@ -137,7 +137,7 @@
 
 #### Key Metrics
 - **Close (2026-12-18)**: `6.13` (-5.69%)
-- **Volume**: `3,318,900` (≈ `2.30x` avg)
+- **Volume**: `3,318,900` (≈ `2.25x` avg)
 - **Market Cap**: $513.8M
 - **EV**: $405.3M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
@@ -175,7 +175,7 @@
 
 #### Key Metrics
 - **Close (2026-12-18)**: `8.08` (-7.23%)
-- **Volume**: `1,415,200` (≈ `1.67x` avg)
+- **Volume**: `1,415,200` (≈ `1.65x` avg)
 - **Market Cap**: $789.7M
 - **EV**: $618.8M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.62` (low `16.00` / high `50.00`; n=8)
@@ -208,12 +208,12 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 314.19 (-13.10%) | ⚠️ PRICE -13.1%, VOL 4.0x | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 314.19 (-13.10%) | ⚠️ PRICE -13.1%, VOL 3.8x | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
 - **Close (2026-12-18)**: `314.19` (-13.10%)
-- **Volume**: `2,346,000` (≈ `3.96x` avg)
+- **Volume**: `2,346,000` (≈ `3.79x` avg)
 - **Market Cap**: $8.78B
 - **EV**: $7.23B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `671.95` (low `189.00` / high `1201.00`; n=22)
@@ -266,7 +266,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+205 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+206 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -290,7 +290,7 @@
 
 #### Key Metrics
 - **Close (2026-12-18)**: `20.19` (-2.23%)
-- **Volume**: `1,534,700` (≈ `0.68x` avg)
+- **Volume**: `1,534,700` (≈ `0.69x` avg)
 - **Market Cap**: $1.42B
 - **EV**: $1.24B (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `56.56` (low `26.62` / high `90.32`; n=11)
@@ -328,7 +328,7 @@
 
 #### Key Metrics
 - **Close (2026-12-18)**: `11.48` (-1.88%)
-- **Volume**: `2,404,400` (≈ `1.57x` avg)
+- **Volume**: `2,404,400` (≈ `1.56x` avg)
 - **Market Cap**: $593.8M
 - **EV**: $288.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -361,12 +361,12 @@
 
 </details>
 <details>
-<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 8.88 (-4.93%) | ⚠️ VOL 2.7x | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
+<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 8.88 (-4.93%) | ⚠️ VOL 2.6x | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
 
 
 #### Key Metrics
 - **Close (2026-12-18)**: `8.88` (-4.93%)
-- **Volume**: `2,613,400` (≈ `2.65x` avg)
+- **Volume**: `2,613,400` (≈ `2.58x` avg)
 - **Market Cap**: $576.5M
 - **EV**: $137.5M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `34.70` (low `27.00` / high `44.00`; n=10)
