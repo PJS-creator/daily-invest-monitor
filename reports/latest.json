@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-20 11:07:22 KST",
-    "generated_at_utc": "2026-12-20T02:07:39.375136+00:00",
+    "generated_at_local": "2026-12-20 12:00:58 KST",
+    "generated_at_utc": "2026-12-20T03:01:15.738036+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -48,10 +48,10 @@
     },
     {
       "ticker": "IKT",
-      "close": 1.5,
-      "pct": 0.0,
+      "close": null,
+      "pct": null,
       "pt": 5.55,
-      "pt_upside": 270.0,
+      "pt_upside": null,
       "mktcap": "$210.4M",
       "ev": "$50.3M",
       "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
@@ -301,11 +301,11 @@
     {
       "ticker": "IKT",
       "name": "Inhibikase Therapeutics",
-      "close": 1.5,
-      "pct": 0.0,
-      "volume": 1309200.0,
-      "volume_x": 2.051526343748188,
-      "last_price_date": "2026-12-18",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 210404448,
       "enterprise_value": 50304448.0,
       "net_cash_m": 160.1,
@@ -325,7 +325,7 @@
         "analyst_count": 10,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 270.0
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "2025-09-30 + Nov-2025 offering (pro forma est.)",
@@ -341,7 +341,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
