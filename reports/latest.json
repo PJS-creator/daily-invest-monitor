@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-20 12:00:58 KST",
-    "generated_at_utc": "2026-12-20T03:01:15.738036+00:00",
+    "generated_at_local": "2026-12-20 18:00:49 KST",
+    "generated_at_utc": "2026-12-20T09:01:03.777301+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
+    "total_new_press": 2,
     "total_new_sec": 0,
     "alert_tickers": [
       "PRAX",
@@ -48,10 +48,10 @@
     },
     {
       "ticker": "IKT",
-      "close": null,
-      "pct": null,
+      "close": 1.5,
+      "pct": 0.0,
       "pt": 5.55,
-      "pt_upside": null,
+      "pt_upside": 270.0,
       "mktcap": "$210.4M",
       "ev": "$50.3M",
       "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
@@ -192,7 +192,7 @@
       "net_cash": "$1.35B (2025-09-30)",
       "runway": "43.0m",
       "next": "2026: PALSONIFY quarterly sales / net product revenue updates",
-      "new_pr": 0,
+      "new_pr": 2,
       "new_sec": 0,
       "alert": "-"
     }
@@ -301,11 +301,11 @@
     {
       "ticker": "IKT",
       "name": "Inhibikase Therapeutics",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 1.5,
+      "pct": 0.0,
+      "volume": 1309200.0,
+      "volume_x": 2.051526343748188,
+      "last_price_date": "2026-12-18",
       "market_cap": 210404448,
       "enterprise_value": 50304448.0,
       "net_cash_m": 160.1,
@@ -325,7 +325,7 @@
         "analyst_count": 10,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": null
+        "upside_pct": 270.0
       },
       "anchors": {
         "as_of": "2025-09-30 + Nov-2025 offering (pro forma est.)",
@@ -341,7 +341,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -779,9 +779,22 @@
       "net_cash_m": 1350.0,
       "runway_months": 43.0,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 2,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Vertex Completes Acquisition of Crinetics Pharmaceuticals and Announces Expansion of Executive Leadership Team | CRNX Stock News",
+          "url": "https://www.stocktitan.net/news/VRTX/vertex-completes-acquisition-of-crinetics-pharmaceuticals-and-7ojrdmubkxcb.html",
+          "date_text": "Tue, 01 Sep 2026 13:03:00 GMT",
+          "source": "RSS"
+        },
+        {
+          "title": "Vertex to Acquire Crinetics Pharmaceuticals | CRNX Stock News",
+          "url": "https://www.stocktitan.net/news/VRTX/vertex-to-acquire-crinetics-8m7dd1990oet.html",
+          "date_text": "Mon, 06 Jul 2026 20:04:00 GMT",
+          "source": "RSS"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026: PALSONIFY quarterly sales / net product revenue updates",
       "checklist": [

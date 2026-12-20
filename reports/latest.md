@@ -1,13 +1,13 @@
-## Daily Report (2026-12-20 12:00:58 KST)
+## Daily Report (2026-12-20 18:00:49 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** PRAX, CGEM
+**Summary:** 2 new PR / 0 new SEC | **Alerts:** PRAX, CGEM
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 1.12 | -6.67% | 8.88 | +692.41% | $92.2M | $59.1M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
 | GPCR | 21.17 | -3.77% | 102.00 | +381.81% | $1.52B | $5.6M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
-| IKT | - | - | 5.55 | - | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
+| IKT | 1.50 | +0.00% | 5.55 | +270.00% | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 6.13 | -5.69% | 23.59 | +284.81% | $513.8M | $405.3M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 8.08 | -7.23% | 27.62 | +241.89% | $789.7M | $618.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 314.19 | -13.10% | 671.95 | +113.87% | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE -13.1%; VOL 3.8x |
@@ -16,7 +16,7 @@
 | AVBP | 11.48 | -1.88% | 25.89 | +125.51% | $593.8M | $288.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 8.88 | -4.93% | 34.70 | +290.77% | $576.5M | $137.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | VOL 2.6x |
 | CMPS | 11.20 | -0.09% | 23.33 | +108.33% | $1.59B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
-| CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
+| CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 2 | 0 | - |
 
 ### Details
 
@@ -95,18 +95,21 @@
 
 </details>
 <details>
-<summary><strong>IKT — Inhibikase Therapeutics</strong> — Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
+<summary><strong>IKT — Inhibikase Therapeutics</strong> — Close 1.50 (+0.00%) | Next: 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed</summary>
 
 
 #### Key Metrics
-- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
+- **Close (2026-12-18)**: `1.50` (+0.00%)
+- **Volume**: `1,309,200` (≈ `2.05x` avg)
 - **Market Cap**: $210.4M
 - **EV**: $50.3M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
+  - Upside to PT (mean): `+270.0%`
 - **Net Cash (anchor)**: $160.1M (as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Burn (anchor)**: ~$2.3M / month
 - **Runway (anchor)**: ~71.0 months
 - **Buyout/SOTP (anchor)**: Bear `1.7` / Base `4.32` / Bull `12.67` (USD/share)
+  - Upside to Base (simple): `+188.0%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -433,7 +436,7 @@
 
 </details>
 <details>
-<summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
+<summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — PR 2 / SEC 0 | Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
 
 
 #### Key Metrics
@@ -457,7 +460,8 @@
 - 분기 실적/처방 지표 및 주요 임상 업데이트
 
 #### New Press Releases
-- (신규 없음)
+- [Vertex Completes Acquisition of Crinetics Pharmaceuticals and Announces Expansion of Executive Leadership Team | CRNX Stock News](https://www.stocktitan.net/news/VRTX/vertex-completes-acquisition-of-crinetics-pharmaceuticals-and-7ojrdmubkxcb.html) — _RSS_, Tue, 01 Sep 2026 13:03:00 GMT
+- [Vertex to Acquire Crinetics Pharmaceuticals | CRNX Stock News](https://www.stocktitan.net/news/VRTX/vertex-to-acquire-crinetics-8m7dd1990oet.html) — _RSS_, Mon, 06 Jul 2026 20:04:00 GMT
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
