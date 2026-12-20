@@ -1,6 +1,6 @@
-## Daily Report (2026-12-20 18:00:49 KST)
+## Daily Report (2026-12-21 00:00:54 KST)
 
-**Summary:** 2 new PR / 0 new SEC | **Alerts:** PRAX, CGEM
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** CGEM
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
@@ -10,13 +10,13 @@
 | IKT | 1.50 | +0.00% | 5.55 | +270.00% | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 6.13 | -5.69% | 23.59 | +284.81% | $513.8M | $405.3M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 8.08 | -7.23% | 27.62 | +241.89% | $789.7M | $618.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 314.19 | -13.10% | 671.95 | +113.87% | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE -13.1%; VOL 3.8x |
+| PRAX | - | - | 671.95 | - | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 11.33 | -1.39% | 39.67 | +250.10% | $339.0M | $298.8M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
 | QURE | 20.19 | -2.23% | 56.56 | +180.13% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.48 | -1.88% | 25.89 | +125.51% | $593.8M | $288.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 8.88 | -4.93% | 34.70 | +290.77% | $576.5M | $137.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | VOL 2.6x |
 | CMPS | 11.20 | -0.09% | 23.33 | +108.33% | $1.59B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
-| CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 2 | 0 | - |
+| CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
 ### Details
 
@@ -208,21 +208,18 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 314.19 (-13.10%) | ⚠️ PRICE -13.1%, VOL 3.8x | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-18)**: `314.19` (-13.10%)
-- **Volume**: `2,346,000` (≈ `3.79x` avg)
+- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
 - **Market Cap**: $8.78B
 - **EV**: $7.23B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `671.95` (low `189.00` / high `1201.00`; n=22)
-  - Upside to PT (mean): `+113.9%`
 - **Net Cash (anchor)**: $1.55B (as-of (pro forma))
 - **Burn (anchor)**: ~$600M / year
 - **Runway (anchor)**: ~31.0 months
 - **Buyout/SOTP (anchor)**: Bear `162` / Base `471` / Bull `1485` (USD/share)
-  - Upside to Base (simple): `+49.9%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -266,7 +263,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+206 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+207 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -436,7 +433,7 @@
 
 </details>
 <details>
-<summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — PR 2 / SEC 0 | Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
+<summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
 
 
 #### Key Metrics
@@ -460,8 +457,7 @@
 - 분기 실적/처방 지표 및 주요 임상 업데이트
 
 #### New Press Releases
-- [Vertex Completes Acquisition of Crinetics Pharmaceuticals and Announces Expansion of Executive Leadership Team | CRNX Stock News](https://www.stocktitan.net/news/VRTX/vertex-completes-acquisition-of-crinetics-pharmaceuticals-and-7ojrdmubkxcb.html) — _RSS_, Tue, 01 Sep 2026 13:03:00 GMT
-- [Vertex to Acquire Crinetics Pharmaceuticals | CRNX Stock News](https://www.stocktitan.net/news/VRTX/vertex-to-acquire-crinetics-8m7dd1990oet.html) — _RSS_, Mon, 06 Jul 2026 20:04:00 GMT
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)

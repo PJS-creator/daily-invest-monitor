@@ -1,16 +1,15 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-20 18:00:49 KST",
-    "generated_at_utc": "2026-12-20T09:01:03.777301+00:00",
+    "generated_at_local": "2026-12-21 00:00:54 KST",
+    "generated_at_utc": "2026-12-20T15:01:09.419609+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 2,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
-      "PRAX",
       "CGEM"
     ],
     "overall_judgement": "행동 고려"
@@ -93,10 +92,10 @@
     },
     {
       "ticker": "PRAX",
-      "close": 314.19000244140625,
-      "pct": -13.099152800603008,
+      "close": null,
+      "pct": null,
       "pt": 671.9545,
-      "pt_upside": 113.86883566586872,
+      "pt_upside": null,
       "mktcap": "$8.78B",
       "ev": "$7.23B",
       "net_cash": "$1.55B ((pro forma))",
@@ -104,7 +103,7 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PRICE -13.1%; VOL 3.8x"
+      "alert": "-"
     },
     {
       "ticker": "QTTB",
@@ -192,7 +191,7 @@
       "net_cash": "$1.35B (2025-09-30)",
       "runway": "43.0m",
       "next": "2026: PALSONIFY quarterly sales / net product revenue updates",
-      "new_pr": 2,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     }
@@ -451,19 +450,16 @@
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "close": 314.19000244140625,
-      "pct": -13.099152800603008,
-      "volume": 2346000.0,
-      "volume_x": 3.7880194600215398,
-      "last_price_date": "2026-12-18",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 8782098432,
       "enterprise_value": 7232098432.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
-      "alerts": [
-        "PRICE -13.1%",
-        "VOL 3.8x"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -480,7 +476,7 @@
         "analyst_count": 22,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.34783,
-        "upside_pct": 113.86883566586872
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -496,7 +492,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -779,22 +775,9 @@
       "net_cash_m": 1350.0,
       "runway_months": 43.0,
       "alerts": [],
-      "new_pr_count": 2,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Vertex Completes Acquisition of Crinetics Pharmaceuticals and Announces Expansion of Executive Leadership Team | CRNX Stock News",
-          "url": "https://www.stocktitan.net/news/VRTX/vertex-completes-acquisition-of-crinetics-pharmaceuticals-and-7ojrdmubkxcb.html",
-          "date_text": "Tue, 01 Sep 2026 13:03:00 GMT",
-          "source": "RSS"
-        },
-        {
-          "title": "Vertex to Acquire Crinetics Pharmaceuticals | CRNX Stock News",
-          "url": "https://www.stocktitan.net/news/VRTX/vertex-to-acquire-crinetics-8m7dd1990oet.html",
-          "date_text": "Mon, 06 Jul 2026 20:04:00 GMT",
-          "source": "RSS"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026: PALSONIFY quarterly sales / net product revenue updates",
       "checklist": [
