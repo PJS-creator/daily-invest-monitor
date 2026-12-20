@@ -1,6 +1,6 @@
-## Daily Report (2026-12-21 00:00:54 KST)
+## Daily Report (2026-12-21 01:16:01 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** CGEM
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** PRAX, CGEM
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
@@ -10,7 +10,7 @@
 | IKT | 1.50 | +0.00% | 5.55 | +270.00% | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 6.13 | -5.69% | 23.59 | +284.81% | $513.8M | $405.3M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 8.08 | -7.23% | 27.62 | +241.89% | $789.7M | $618.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | - | - | 671.95 | - | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
+| PRAX | 314.19 | -13.10% | 671.95 | +113.87% | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE -13.1%; VOL 3.8x |
 | QTTB | 11.33 | -1.39% | 39.67 | +250.10% | $339.0M | $298.8M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
 | QURE | 20.19 | -2.23% | 56.56 | +180.13% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.48 | -1.88% | 25.89 | +125.51% | $593.8M | $288.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
@@ -208,18 +208,21 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 314.19 (-13.10%) | ⚠️ PRICE -13.1%, VOL 3.8x | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
-- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
+- **Close (2026-12-18)**: `314.19` (-13.10%)
+- **Volume**: `2,346,000` (≈ `3.79x` avg)
 - **Market Cap**: $8.78B
 - **EV**: $7.23B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `671.95` (low `189.00` / high `1201.00`; n=22)
+  - Upside to PT (mean): `+113.9%`
 - **Net Cash (anchor)**: $1.55B (as-of (pro forma))
 - **Burn (anchor)**: ~$600M / year
 - **Runway (anchor)**: ~31.0 months
 - **Buyout/SOTP (anchor)**: Bear `162` / Base `471` / Bull `1485` (USD/share)
+  - Upside to Base (simple): `+49.9%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-21 00:00:54 KST",
-    "generated_at_utc": "2026-12-20T15:01:09.419609+00:00",
+    "generated_at_local": "2026-12-21 01:16:01 KST",
+    "generated_at_utc": "2026-12-20T16:16:19.524928+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -10,6 +10,7 @@
     "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
+      "PRAX",
       "CGEM"
     ],
     "overall_judgement": "행동 고려"
@@ -92,10 +93,10 @@
     },
     {
       "ticker": "PRAX",
-      "close": null,
-      "pct": null,
+      "close": 314.19000244140625,
+      "pct": -13.099152800603008,
       "pt": 671.9545,
-      "pt_upside": null,
+      "pt_upside": 113.86883566586872,
       "mktcap": "$8.78B",
       "ev": "$7.23B",
       "net_cash": "$1.55B ((pro forma))",
@@ -103,7 +104,7 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "-"
+      "alert": "PRICE -13.1%; VOL 3.8x"
     },
     {
       "ticker": "QTTB",
@@ -450,16 +451,19 @@
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
+      "close": 314.19000244140625,
+      "pct": -13.099152800603008,
+      "volume": 2346000.0,
+      "volume_x": 3.7880194600215398,
+      "last_price_date": "2026-12-18",
       "market_cap": 8782098432,
       "enterprise_value": 7232098432.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
-      "alerts": [],
+      "alerts": [
+        "PRICE -13.1%",
+        "VOL 3.8x"
+      ],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -476,7 +480,7 @@
         "analyst_count": 22,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.34783,
-        "upside_pct": null
+        "upside_pct": 113.86883566586872
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -492,7 +496,7 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "price_error": null,
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
