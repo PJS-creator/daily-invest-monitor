@@ -1,4 +1,4 @@
-## Daily Report (2026-12-21 06:00:51 KST)
+## Daily Report (2026-12-21 11:27:07 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** PRAX, CGEM
 
@@ -12,7 +12,7 @@
 | MGTX | 8.08 | -7.23% | 27.62 | +241.89% | $789.7M | $618.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 314.19 | -13.10% | 671.95 | +113.87% | $8.78B | $7.23B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE -13.1%; VOL 3.8x |
 | QTTB | 11.33 | -1.39% | 39.67 | +250.10% | $339.0M | $298.8M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 20.19 | -2.23% | 56.56 | +180.13% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 20.19 | -2.23% | 56.66 | +180.64% | $1.42B | $1.24B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.48 | -1.88% | 25.89 | +125.51% | $593.8M | $288.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 8.88 | -4.93% | 34.70 | +290.77% | $576.5M | $137.5M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | VOL 2.6x |
 | CMPS | 11.20 | -0.09% | 23.33 | +108.33% | $1.59B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -293,8 +293,8 @@
 - **Volume**: `1,534,700` (≈ `0.69x` avg)
 - **Market Cap**: $1.42B
 - **EV**: $1.24B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.56` (low `26.62` / high `90.32`; n=11)
-  - Upside to PT (mean): `+180.1%`
+- **Price Target (consensus)**: mean `56.66` (low `26.67` / high `90.48`; n=11)
+  - Upside to PT (mean): `+180.6%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
