@@ -1,20 +1,20 @@
-## Daily Report (2026-12-22 12:01:10 KST)
+## Daily Report (2026-12-22 13:02:47 KST)
 
-**Summary:** 19 new PR / 0 new SEC | **Alerts:** PRAX
+**Summary:** 1 new PR / 0 new SEC | **Alerts:** PRAX
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 1.12 | +0.00% | 8.88 | +692.41% | $92.2M | $59.1M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 19.83 | -6.33% | 102.00 | +414.37% | $1.42B | -$90.4M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 8 | 0 | - |
+| GPCR | 19.83 | -6.33% | 102.00 | +414.37% | $1.42B | -$90.4M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
 | IKT | 1.58 | +5.00% | 5.55 | +252.38% | $220.9M | $60.8M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 6.06 | -1.14% | 23.59 | +289.26% | $507.9M | $399.4M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 7.92 | -1.98% | 27.62 | +248.80% | $774.0M | $603.1M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 339.62 | +8.09% | 677.24 | +99.41% | $9.49B | $7.94B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 1 | 0 | PRICE +8.1%; PT 671.95→677.24 |
+| PRAX | 339.62 | +8.09% | 677.24 | +99.41% | $9.49B | $7.94B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE +8.1% |
 | QTTB | 10.93 | -3.53% | 39.67 | +262.92% | $327.1M | $286.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 19.68 | -2.53% | 56.67 | +187.98% | $1.38B | $1.20B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | - | - | 25.89 | - | $596.9M | $291.5M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 8 | 0 | - |
-| CGEM | 8.86 | -0.23% | 34.70 | +291.65% | $575.2M | $136.2M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 2 | 0 | - |
+| QURE | 19.68 | -2.53% | 56.68 | +188.01% | $1.38B | $1.20B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 11.54 | +0.52% | 25.89 | +124.34% | $596.9M | $291.5M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
+| CGEM | 8.86 | -0.23% | 34.70 | +291.65% | $575.2M | $136.2M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 1 | 0 | - |
 | CMPS | 11.14 | -0.54% | 23.33 | +109.46% | $1.58B | $1.32B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
@@ -52,9 +52,13 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
-<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.83 (-6.33%) | PR 8 / SEC 0 | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
+<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.83 (-6.33%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
 
 
 #### Key Metrics
@@ -80,17 +84,14 @@
 - (없음)
 
 #### New Press Releases
-- [Custom Peptide Synthesis Service Market to Reach USD 8.79 Billion by 2033, Growing at 8.1% CAGR as Peptide Therapeutics Pipelines and Biopharma Outsourcing Accelerate – Verified Market Research](https://www.globenewswire.com/news-release/2026/12/21/3425702/0/en/custom-peptide-synthesis-service-market-to-reach-usd-8-79-billion-by-2033-growing-at-8-1-cagr-as-peptide-therapeutics-pipelines-and-biopharma-outsourcing-accelerate-verified-market.html) — _GlobeNewswire_
-- [RushDATA™ Delivers Wet-Lab Validation for AI-Designed Antibodies from Molence Bio’s Mol-1](https://www.globenewswire.com/news-release/2026/12/21/3425675/0/en/rushdata-delivers-wet-lab-validation-for-ai-designed-antibodies-from-molence-bio-s-mol-1.html) — _GlobeNewswire_
-- [Cell Penetrating Peptide-PMO Conjugate Market Forecast to Grow from $18.77 Million (2026) to $34.01 Million by 2032, Profiling Sarepta Therapeutics, PepGen, Avidity Biosciences & Other Key Players](https://www.globenewswire.com/news-release/2026/12/21/3425621/28124/en/cell-penetrating-peptide-pmo-conjugate-market-forecast-to-grow-from-18-77-million-2026-to-34-01-million-by-2032-profiling-sarepta-therapeutics-pepgen-avidity-biosciences-other-key-.html) — _GlobeNewswire_
-- [Small Molecules CDMO Services Market Forecast to Grow from $10.15 Billion (2026) to $21.25 Billion by 2032, Profiling Lonza, WuXi AppTec, Siegfried & 21 Other Key Players](https://www.globenewswire.com/news-release/2026/12/21/3425615/28124/en/small-molecules-cdmo-services-market-forecast-to-grow-from-10-15-billion-2026-to-21-25-billion-by-2032-profiling-lonza-wuxi-apptec-siegfried-21-other-key-players.html) — _GlobeNewswire_
-- [Oligonucleotide Therapeutics - Global Strategic Business Report 2026-2032: Capitalize on 21.3% CAGR as Alnylam, Arrowhead, Avidity and Biogen Battle for US$27 Billion Share by 2032](https://www.globenewswire.com/news-release/2026/12/21/3425521/28124/en/oligonucleotide-therapeutics-global-strategic-business-report-2026-2032-capitalize-on-21-3-cagr-as-alnylam-arrowhead-avidity-and-biogen-battle-for-us-27-billion-share-by-2032.html) — _GlobeNewswire_
-- [Exosomes - Global Strategic Business Report 2026-2032: Capitalize on 27.5% CAGR and US$1.6 Billion in Revenue](https://www.globenewswire.com/news-release/2026/12/21/3425520/28124/en/exosomes-global-strategic-business-report-2026-2032-capitalize-on-27-5-cagr-and-us-1-6-billion-in-revenue.html) — _GlobeNewswire_
-- [Fiber Optic Beam Expanders - Global Strategic Business Report 2026-2032: Secure Share of a $2.3 Billion Market](https://www.globenewswire.com/news-release/2026/12/21/3425518/28124/en/fiber-optic-beam-expanders-global-strategic-business-report-2026-2032-secure-share-of-a-2-3-billion-market.html) — _GlobeNewswire_
-- [MicroRNA (miRNA) Market Forecast to Grow from $396.2 Million (2024) to $829.1 Million by 2030, Profiling Agilent Technologies, Bio-Rad Laboratories, Abcam & 61 Other Key Players](https://www.globenewswire.com/news-release/2026/12/21/3425357/28124/en/microrna-mirna-market-forecast-to-grow-from-396-2-million-2024-to-829-1-million-by-2030-profiling-agilent-technologies-bio-rad-laboratories-abcam-61-other-key-players.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -124,6 +125,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -159,6 +164,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>MGTX — MeiraGTx</strong> — Close 7.92 (-1.98%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
@@ -193,9 +202,13 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 339.62 (+8.09%) | ⚠️ PRICE +8.1%, PT 671.95→677.24 | PR 1 / SEC 0 | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 339.62 (+8.09%) | ⚠️ PRICE +8.1% | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
@@ -222,10 +235,14 @@
 - vormatrigine / elsunersen 등 주요 마일스톤 업데이트
 
 #### New Press Releases
-- [PRAXIS PRECISION MEDICINES, INC. INVESTIGATION: PRAX Securities Investors Encouraged to Contact Kirby McInerney LLP About Their Rights](https://www.globenewswire.com/news-release/2026/12/21/3425592/937/en/praxis-precision-medicines-inc-investigation-prax-securities-investors-encouraged-to-contact-kirby-mcinerney-llp-about-their-rights.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -261,6 +278,11 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
+- rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429
+</details>
+
 </details>
 <details>
 <summary><strong>QURE — uniQure</strong> — Close 19.68 (-2.53%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
@@ -271,7 +293,7 @@
 - **Volume**: `1,023,700` (≈ `0.45x` avg)
 - **Market Cap**: $1.38B
 - **EV**: $1.20B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.67` (low `26.67` / high `90.50`; n=11)
+- **Price Target (consensus)**: mean `56.68` (low `26.68` / high `90.51`; n=11)
   - Upside to PT (mean): `+188.0%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
@@ -295,20 +317,27 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — PR 8 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 11.54 (+0.52%) | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
-- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
+- **Close (2026-12-21)**: `11.54` (+0.52%)
+- **Volume**: `656,900` (≈ `0.42x` avg)
 - **Market Cap**: $596.9M
 - **EV**: $291.5M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
+  - Upside to PT (mean): `+124.3%`
 - **Net Cash (anchor)**: $305.4M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$14.4M / month
 - **Runway (anchor)**: ~21.2 months
 - **Buyout/SOTP (anchor)**: Bear `20.57` / Base `56.74` / Bull `130.82` (USD/share)
+  - Upside to Base (simple): `+391.7%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -321,21 +350,18 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- [The King of Trash, the Award-Winning Documentary About David Duong and His Family, Begins Streaming Worldwide on YouTube](https://www.globenewswire.com/news-release/2026/12/22/3425714/0/en/the-king-of-trash-the-award-winning-documentary-about-david-duong-and-his-family-begins-streaming-worldwide-on-youtube.html) — _GlobeNewswire_
-- [Taco John's Lands at Minneapolis-St. Paul Airport December 21](https://www.globenewswire.com/news-release/2026/12/22/3425711/0/en/taco-john-s-lands-at-minneapolis-st-paul-airport-december-21.html) — _GlobeNewswire_
-- [Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths](https://www.globenewswire.com/news-release/2026/12/21/3425695/0/en/tenable-demonstrates-the-power-of-anthropic-s-claude-opus-5-6-to-prioritize-critical-cyber-attack-paths.html) — _GlobeNewswire_
-- [El Pollo Loco Doubles Down on Deliciousness with New Double Pollo Crunch Salads](https://www.globenewswire.com/news-release/2026/12/21/3425567/31831/en/el-pollo-loco-doubles-down-on-deliciousness-with-new-double-pollo-crunch-salads.html) — _GlobeNewswire_
-- [Rare Disease Consulting Services: Turning Thin Data and Small Patient Pools into Confident Go/No-Go Decisions | DelveInsight](https://www.globenewswire.com/news-release/2026/12/21/3425546/0/en/rare-disease-consulting-services-turning-thin-data-and-small-patient-pools-into-confident-go-no-go-decisions-delveinsight.html) — _GlobeNewswire_
-- [Planning a Backyard Renovation in 2027? Pittsburgh Contractor Explains Why Preparation Should Begin This Winter](https://www.globenewswire.com/news-release/2026/12/21/3425427/0/en/planning-a-backyard-renovation-in-2027-pittsburgh-contractor-explains-why-preparation-should-begin-this-winter.html) — _GlobeNewswire_
-- [Biotech Stocks in Focus: NeOnc’s FDA Milestone, Champions Oncology’s $880 Million Deal, Sana Biotechnology IND, and Calidi Biotherapeutics Reports New Funding Deal](https://www.globenewswire.com/news-release/2026/12/21/3425422/0/en/biotech-stocks-in-focus-neonc-s-fda-milestone-champions-oncology-s-880-million-deal-sana-biotechnology-ind-and-calidi-biotherapeutics-reports-new-funding-deal.html) — _GlobeNewswire_
-- [INTC Investor Alert: Intel Corporation Securities Class Action Notice - Contact Levi & Korsinsky](https://www.globenewswire.com/news-release/2026/12/21/3425372/3080/en/intc-investor-alert-intel-corporation-securities-class-action-notice-contact-levi-korsinsky.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
-<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 8.86 (-0.23%) | PR 2 / SEC 0 | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
+<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 8.86 (-0.23%) | PR 1 / SEC 0 | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
 
 
 #### Key Metrics
@@ -361,11 +387,14 @@
 - CLN-978 / CLN-049 업데이트
 
 #### New Press Releases
-- [Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease](https://www.globenewswire.com/news-release/2026/12/21/3425649/0/en/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-results-for-cln-978-a-cd19-t-cell-engager-in-systemic-lupus-erythematosus-rheumatoid-arthritis-and-sj%c3%b6grens-diseas.html) — _GlobeNewswire_
-- [US Orphan Cancer Drug Market Opportunity Exceeds $100 Billion as More Than 400 Pipeline Candidates Advance, Profiling Bristol-Myers Squibb, Novartis, Pfizer & 37 Other Key Players](https://www.globenewswire.com/news-release/2026/12/21/3425270/28124/en/us-orphan-cancer-drug-market-opportunity-exceeds-100-billion-as-more-than-400-pipeline-candidates-advance-profiling-bristol-myers-squibb-novartis-pfizer-37-other-key-players.html) — _GlobeNewswire_
+- [Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease | CGEM Stock News](https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-vy7u0j39u0jy.html) — _RSS_, Mon, 21 Dec 2026 21:01:00 GMT
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
 <details>
@@ -401,6 +430,10 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
+
 </details>
 <details>
 <summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
@@ -431,5 +464,9 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
+</details>
 
 </details>
