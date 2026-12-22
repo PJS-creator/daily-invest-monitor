@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-22 06:00:56 KST",
-    "generated_at_utc": "2026-12-21T21:01:31.481810+00:00",
+    "generated_at_local": "2026-12-22 12:01:10 KST",
+    "generated_at_utc": "2026-12-22T03:01:28.012813+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
+    "total_new_press": 19,
     "total_new_sec": 0,
     "alert_tickers": [
       "PRAX"
@@ -41,7 +41,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -94,16 +94,16 @@
       "ticker": "PRAX",
       "close": 339.6199951171875,
       "pct": 8.093826181029984,
-      "pt": 671.9545,
-      "pt_upside": 97.8548111597902,
+      "pt": 677.2381,
+      "pt_upside": 99.41054994901457,
       "mktcap": "$9.49B",
       "ev": "$7.94B",
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
-      "alert": "PRICE +8.1%"
+      "alert": "PRICE +8.1%; PT 671.95→677.24"
     },
     {
       "ticker": "QTTB",
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 19.68000030517578,
       "pct": -2.5260040385909788,
-      "pt": 56.72247,
-      "pt_upside": 188.22392845736982,
+      "pt": 56.67396,
+      "pt_upside": 187.97743455875315,
       "mktcap": "$1.38B",
       "ev": "$1.20B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -137,16 +137,16 @@
     },
     {
       "ticker": "AVBP",
-      "close": 11.539999961853027,
-      "pct": 0.5226517596621072,
+      "close": null,
+      "pct": null,
       "pt": 25.88889,
-      "pt_upside": 124.34046867919494,
+      "pt_upside": null,
       "mktcap": "$596.9M",
       "ev": "$291.5M",
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
@@ -161,7 +161,7 @@
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
-      "new_pr": 0,
+      "new_pr": 2,
       "new_sec": 0,
       "alert": "-"
     },
@@ -202,8 +202,8 @@
       "name": "Equillium",
       "close": 1.1200000047683716,
       "pct": 0.0,
-      "volume": 354326.0,
-      "volume_x": 0.6415915663065108,
+      "volume": 402000.0,
+      "volume_x": 0.7279166915643147,
       "last_price_date": "2026-12-21",
       "market_cap": 92203672,
       "enterprise_value": 59103672.0,
@@ -241,9 +241,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -252,17 +250,66 @@
       "name": "Structure Therapeutics",
       "close": 19.829999923706055,
       "pct": -6.329712554363265,
-      "volume": 918729.0,
-      "volume_x": 0.7508250069874292,
+      "volume": 1025300.0,
+      "volume_x": 0.8379194296296417,
       "last_price_date": "2026-12-21",
       "market_cap": 1419636736,
       "enterprise_value": -90363264.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Custom Peptide Synthesis Service Market to Reach USD 8.79 Billion by 2033, Growing at 8.1% CAGR as Peptide Therapeutics Pipelines and Biopharma Outsourcing Accelerate – Verified Market Research",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425702/0/en/custom-peptide-synthesis-service-market-to-reach-usd-8-79-billion-by-2033-growing-at-8-1-cagr-as-peptide-therapeutics-pipelines-and-biopharma-outsourcing-accelerate-verified-market.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "RushDATA™ Delivers Wet-Lab Validation for AI-Designed Antibodies from Molence Bio’s Mol-1",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425675/0/en/rushdata-delivers-wet-lab-validation-for-ai-designed-antibodies-from-molence-bio-s-mol-1.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Cell Penetrating Peptide-PMO Conjugate Market Forecast to Grow from $18.77 Million (2026) to $34.01 Million by 2032, Profiling Sarepta Therapeutics, PepGen, Avidity Biosciences & Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425621/28124/en/cell-penetrating-peptide-pmo-conjugate-market-forecast-to-grow-from-18-77-million-2026-to-34-01-million-by-2032-profiling-sarepta-therapeutics-pepgen-avidity-biosciences-other-key-.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Small Molecules CDMO Services Market Forecast to Grow from $10.15 Billion (2026) to $21.25 Billion by 2032, Profiling Lonza, WuXi AppTec, Siegfried & 21 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425615/28124/en/small-molecules-cdmo-services-market-forecast-to-grow-from-10-15-billion-2026-to-21-25-billion-by-2032-profiling-lonza-wuxi-apptec-siegfried-21-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Oligonucleotide Therapeutics - Global Strategic Business Report 2026-2032: Capitalize on 21.3% CAGR as Alnylam, Arrowhead, Avidity and Biogen Battle for US$27 Billion Share by 2032",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425521/28124/en/oligonucleotide-therapeutics-global-strategic-business-report-2026-2032-capitalize-on-21-3-cagr-as-alnylam-arrowhead-avidity-and-biogen-battle-for-us-27-billion-share-by-2032.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Exosomes - Global Strategic Business Report 2026-2032: Capitalize on 27.5% CAGR and US$1.6 Billion in Revenue",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425520/28124/en/exosomes-global-strategic-business-report-2026-2032-capitalize-on-27-5-cagr-and-us-1-6-billion-in-revenue.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Fiber Optic Beam Expanders - Global Strategic Business Report 2026-2032: Secure Share of a $2.3 Billion Market",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425518/28124/en/fiber-optic-beam-expanders-global-strategic-business-report-2026-2032-secure-share-of-a-2-3-billion-market.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "MicroRNA (miRNA) Market Forecast to Grow from $396.2 Million (2024) to $829.1 Million by 2030, Profiling Agilent Technologies, Bio-Rad Laboratories, Abcam & 61 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425357/28124/en/microrna-mirna-market-forecast-to-grow-from-396-2-million-2024-to-829-1-million-by-2030-profiling-agilent-technologies-bio-rad-laboratories-abcam-61-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -291,9 +338,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -302,8 +347,8 @@
       "name": "Inhibikase Therapeutics",
       "close": 1.5750000476837158,
       "pct": 5.000003178914381,
-      "volume": 325580.0,
-      "volume_x": 0.5067558628375403,
+      "volume": 395300.0,
+      "volume_x": 0.6152730283791377,
       "last_price_date": "2026-12-21",
       "market_cap": 220924672,
       "enterprise_value": 60824672.0,
@@ -341,9 +386,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -352,8 +395,8 @@
       "name": "Immix Biopharma",
       "close": 6.059999942779541,
       "pct": -1.1419277382470505,
-      "volume": 2252138.0,
-      "volume_x": 1.5275391238350007,
+      "volume": 2269500.0,
+      "volume_x": 1.5393151048219664,
       "last_price_date": "2026-12-21",
       "market_cap": 507903488,
       "enterprise_value": 399403488.0,
@@ -391,9 +434,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -402,8 +443,8 @@
       "name": "MeiraGTx",
       "close": 7.920000076293945,
       "pct": -1.980196150035629,
-      "volume": 896393.0,
-      "volume_x": 1.0563248000226255,
+      "volume": 898000.0,
+      "volume_x": 1.0582185162315165,
       "last_price_date": "2026-12-21",
       "market_cap": 774025920,
       "enterprise_value": 603125920.0,
@@ -441,9 +482,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -452,33 +491,41 @@
       "name": "Praxis Precision Medicines",
       "close": 339.6199951171875,
       "pct": 8.093826181029984,
-      "volume": 958121.0,
-      "volume_x": 1.5440614323470638,
+      "volume": 961000.0,
+      "volume_x": 1.5487010894088828,
       "last_price_date": "2026-12-21",
       "market_cap": 9492905984,
       "enterprise_value": 7942905984.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
       "alerts": [
-        "PRICE +8.1%"
+        "PRICE +8.1%",
+        "PT 671.95→677.24"
       ],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "PRAXIS PRECISION MEDICINES, INC. INVESTIGATION: PRAX Securities Investors Encouraged to Contact Kirby McInerney LLP About Their Rights",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425592/937/en/praxis-precision-medicines-inc-investigation-prax-securities-investors-encouraged-to-contact-kirby-mcinerney-llp-about-their-rights.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
         "vormatrigine / elsunersen 등 주요 마일스톤 업데이트"
       ],
       "price_target": {
-        "mean": 671.9545,
-        "low": 189.0,
+        "mean": 677.2381,
+        "low": 178.0,
         "high": 1201.0,
-        "median": 599.0,
-        "analyst_count": 22,
+        "median": 616.0,
+        "analyst_count": 21,
         "recommendation_key": "strong_buy",
-        "recommendation_mean": 1.34783,
-        "upside_pct": 97.8548111597902
+        "recommendation_mean": 1.36364,
+        "upside_pct": 99.41054994901457
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -495,9 +542,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -506,8 +551,8 @@
       "name": "Q32 Bio",
       "close": 10.930000305175781,
       "pct": -3.5304467892655844,
-      "volume": 248541.0,
-      "volume_x": 0.3730300956360427,
+      "volume": 249500.0,
+      "volume_x": 0.37446943909130753,
       "last_price_date": "2026-12-21",
       "market_cap": 327068032,
       "enterprise_value": 286868032.0,
@@ -547,9 +592,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -558,8 +601,8 @@
       "name": "uniQure",
       "close": 19.68000030517578,
       "pct": -2.5260040385909788,
-      "volume": 1022410.0,
-      "volume_x": 0.4535495539296819,
+      "volume": 1023700.0,
+      "volume_x": 0.4541218086264956,
       "last_price_date": "2026-12-21",
       "market_cap": 1380332928,
       "enterprise_value": 1203332928.0,
@@ -575,14 +618,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.72247,
-        "low": 26.696983,
-        "high": 90.57886,
-        "median": 58.16071,
+        "mean": 56.67396,
+        "low": 26.67415,
+        "high": 90.50139,
+        "median": 58.11097,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 188.22392845736982
+        "upside_pct": 187.97743455875315
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -599,29 +642,75 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QURE -> HTTP 429"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "AVBP",
       "name": "ArriVent BioPharma",
-      "close": 11.539999961853027,
-      "pct": 0.5226517596621072,
-      "volume": 655069.0,
-      "volume_x": 0.421645583389815,
-      "last_price_date": "2026-12-21",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 596884224,
       "enterprise_value": 291484224.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "The King of Trash, the Award-Winning Documentary About David Duong and His Family, Begins Streaming Worldwide on YouTube",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425714/0/en/the-king-of-trash-the-award-winning-documentary-about-david-duong-and-his-family-begins-streaming-worldwide-on-youtube.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Taco John's Lands at Minneapolis-St. Paul Airport December 21",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425711/0/en/taco-john-s-lands-at-minneapolis-st-paul-airport-december-21.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Tenable Demonstrates the Power of Anthropic’s Claude Opus 5.6 to Prioritize Critical Cyber Attack Paths",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425695/0/en/tenable-demonstrates-the-power-of-anthropic-s-claude-opus-5-6-to-prioritize-critical-cyber-attack-paths.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "El Pollo Loco Doubles Down on Deliciousness with New Double Pollo Crunch Salads",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425567/31831/en/el-pollo-loco-doubles-down-on-deliciousness-with-new-double-pollo-crunch-salads.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Rare Disease Consulting Services: Turning Thin Data and Small Patient Pools into Confident Go/No-Go Decisions | DelveInsight",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425546/0/en/rare-disease-consulting-services-turning-thin-data-and-small-patient-pools-into-confident-go-no-go-decisions-delveinsight.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Planning a Backyard Renovation in 2027? Pittsburgh Contractor Explains Why Preparation Should Begin This Winter",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425427/0/en/planning-a-backyard-renovation-in-2027-pittsburgh-contractor-explains-why-preparation-should-begin-this-winter.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Biotech Stocks in Focus: NeOnc’s FDA Milestone, Champions Oncology’s $880 Million Deal, Sana Biotechnology IND, and Calidi Biotherapeutics Reports New Funding Deal",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425422/0/en/biotech-stocks-in-focus-neonc-s-fda-milestone-champions-oncology-s-880-million-deal-sana-biotechnology-ind-and-calidi-biotherapeutics-reports-new-funding-deal.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "INTC Investor Alert: Intel Corporation Securities Class Action Notice - Contact Levi & Korsinsky",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425372/3080/en/intc-investor-alert-intel-corporation-securities-class-action-notice-contact-levi-korsinsky.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -635,7 +724,7 @@
         "analyst_count": 9,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 124.34046867919494
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -651,10 +740,8 @@
         }
       },
       "errors": {
-        "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "price_error": "Not enough price rows (need >= 2 trading days).",
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -663,17 +750,30 @@
       "name": "Cullinan Therapeutics",
       "close": 8.859999656677246,
       "pct": -0.22523037731887463,
-      "volume": 620084.0,
-      "volume_x": 0.6107426905480673,
+      "volume": 739200.0,
+      "volume_x": 0.728064257186335,
       "last_price_date": "2026-12-21",
       "market_cap": 575199360,
       "enterprise_value": 136199360.0,
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 2,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425649/0/en/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-results-for-cln-978-a-cd19-t-cell-engager-in-systemic-lupus-erythematosus-rheumatoid-arthritis-and-sj%c3%b6grens-diseas.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "US Orphan Cancer Drug Market Opportunity Exceeds $100 Billion as More Than 400 Pipeline Candidates Advance, Profiling Bristol-Myers Squibb, Novartis, Pfizer & 37 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/21/3425270/28124/en/us-orphan-cancer-drug-market-opportunity-exceeds-100-billion-as-more-than-400-pipeline-candidates-advance-profiling-bristol-myers-squibb-novartis-pfizer-37-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
@@ -704,9 +804,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -715,8 +813,8 @@
       "name": "Compass Pathways",
       "close": 11.140000343322754,
       "pct": -0.5357095264657774,
-      "volume": 3536403.0,
-      "volume_x": 1.1050927847164584,
+      "volume": 4197500.0,
+      "volume_x": 1.3116793996180114,
       "last_price_date": "2026-12-21",
       "market_cap": 1578653312,
       "enterprise_value": 1319653312.0,
@@ -756,9 +854,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -808,9 +904,7 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }
