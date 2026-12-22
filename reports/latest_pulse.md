@@ -1,15 +1,19 @@
-# Pulse Input (2026-12-22 18:00:55 KST)
+# Pulse Input (2026-12-23 00:01:00 KST)
 
 - 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert PRAX
+- 요약: PR 2건 / SEC 1건 / Alert CGEM
 
 ## Must Watch
-- **PRAX** (Praxis Precision Medicines) — PRICE +8.1% | 주가 +8.09%
-  - 다음 촉매: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline
-  - 체크포인트: vormatrigine / elsunersen 등 주요 마일스톤 업데이트
+- **CGEM** (Cullinan Therapeutics) — PRICE -14.7% | SEC 1건 | PR 1건 | 주가 -14.73%
+  - 변화: SEC: 8-K  - Current report / PR: Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978 | CGEM Stock News
+  - 다음 촉매: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)
+  - 체크포인트: CLN-978 / CLN-049 업데이트
+- **EQ** (Equillium) — PR 1건 | 주가 -1.79%
+  - 변화: PR: VivoSim Labs and Equillium Collaborate to Evaluate EQ504, a Colon-Targeted AhR Modulator in Patient-Derived 3D Human Ulcerative Colitis Models | EQ Stock News
+  - 다음 촉매: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
