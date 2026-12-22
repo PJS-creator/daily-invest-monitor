@@ -1,6 +1,6 @@
-## Daily Report (2026-12-22 13:02:47 KST)
+## Daily Report (2026-12-22 18:00:55 KST)
 
-**Summary:** 1 new PR / 0 new SEC | **Alerts:** PRAX
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** PRAX
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
@@ -11,10 +11,10 @@
 | IMMX | 6.06 | -1.14% | 23.59 | +289.26% | $507.9M | $399.4M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 7.92 | -1.98% | 27.62 | +248.80% | $774.0M | $603.1M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 339.62 | +8.09% | 677.24 | +99.41% | $9.49B | $7.94B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PRICE +8.1% |
-| QTTB | 10.93 | -3.53% | 39.67 | +262.92% | $327.1M | $286.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 19.68 | -2.53% | 56.68 | +188.01% | $1.38B | $1.20B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QTTB | - | - | 39.67 | - | $327.1M | $286.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
+| QURE | 19.68 | -2.53% | 56.80 | +188.59% | $1.38B | $1.20B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 11.54 | +0.52% | 25.89 | +124.34% | $596.9M | $291.5M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
-| CGEM | 8.86 | -0.23% | 34.70 | +291.65% | $575.2M | $136.2M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 1 | 0 | - |
+| CGEM | 8.86 | -0.23% | 34.70 | +291.65% | $575.2M | $136.2M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 11.14 | -0.54% | 23.33 | +109.46% | $1.58B | $1.32B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
@@ -246,21 +246,18 @@
 
 </details>
 <details>
-<summary><strong>QTTB — Q32 Bio</strong> — Close 10.93 (-3.53%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
+<summary><strong>QTTB — Q32 Bio</strong> — Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
 
 
 #### Key Metrics
-- **Close (2026-12-21)**: `10.93` (-3.53%)
-- **Volume**: `249,500` (≈ `0.37x` avg)
+- ⚠️ **가격 데이터 오류:** Not enough price rows (need >= 2 trading days).
 - **Market Cap**: $327.1M
 - **EV**: $286.9M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
-  - Upside to PT (mean): `+262.9%`
 - **Net Cash (anchor)**: $40.2M (as-of (pro forma est.))
 - **Burn (anchor)**: ~$3.0M / month
 - **Runway (anchor)**: ~13.2 months
 - **Buyout/SOTP (anchor)**: Bear `4.26` / Base `11.96` / Bull `42.84` (USD/share)
-  - Upside to Base (simple): `+9.4%`
 
 #### Catalyst Calendar
 | When | D-day | Event | Importance |
@@ -293,8 +290,8 @@
 - **Volume**: `1,023,700` (≈ `0.45x` avg)
 - **Market Cap**: $1.38B
 - **EV**: $1.20B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.68` (low `26.68` / high `90.51`; n=11)
-  - Upside to PT (mean): `+188.0%`
+- **Price Target (consensus)**: mean `56.80` (low `26.73` / high `90.70`; n=11)
+  - Upside to PT (mean): `+188.6%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -361,7 +358,7 @@
 
 </details>
 <details>
-<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 8.86 (-0.23%) | PR 1 / SEC 0 | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
+<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 8.86 (-0.23%) | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
 
 
 #### Key Metrics
@@ -387,7 +384,7 @@
 - CLN-978 / CLN-049 업데이트
 
 #### New Press Releases
-- [Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease | CGEM Stock News](https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-vy7u0j39u0jy.html) — _RSS_, Mon, 21 Dec 2026 21:01:00 GMT
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)

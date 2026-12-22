@@ -1,13 +1,13 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-22 13:02:47 KST",
-    "generated_at_utc": "2026-12-22T04:03:02.595269+00:00",
+    "generated_at_local": "2026-12-22 18:00:55 KST",
+    "generated_at_utc": "2026-12-22T09:01:12.924118+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 1,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
       "PRAX"
@@ -107,10 +107,10 @@
     },
     {
       "ticker": "QTTB",
-      "close": 10.930000305175781,
-      "pct": -3.5304467892655844,
+      "close": null,
+      "pct": null,
       "pt": 39.66667,
-      "pt_upside": 262.9155433894754,
+      "pt_upside": null,
       "mktcap": "$327.1M",
       "ev": "$286.9M",
       "net_cash": "$40.2M ((pro forma est.))",
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 19.68000030517578,
       "pct": -2.5260040385909788,
-      "pt": 56.68002,
-      "pt_upside": 188.00822724120243,
+      "pt": 56.7954,
+      "pt_upside": 188.59450771991595,
       "mktcap": "$1.38B",
       "ev": "$1.20B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -161,7 +161,7 @@
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -504,11 +504,11 @@
     {
       "ticker": "QTTB",
       "name": "Q32 Bio",
-      "close": 10.930000305175781,
-      "pct": -3.5304467892655844,
-      "volume": 249500.0,
-      "volume_x": 0.37446943909130753,
-      "last_price_date": "2026-12-21",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 327068032,
       "enterprise_value": 286868032.0,
       "net_cash_m": 40.2,
@@ -530,7 +530,7 @@
         "analyst_count": 6,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 262.9155433894754
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "(pro forma est.)",
@@ -546,7 +546,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
           "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
@@ -576,14 +576,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.68002,
-        "low": 26.677004,
-        "high": 90.51107,
-        "median": 58.117184,
+        "mean": 56.7954,
+        "low": 26.731308,
+        "high": 90.69531,
+        "median": 58.235485,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 188.00822724120243
+        "upside_pct": 188.59450771991595
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -671,16 +671,9 @@
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Cullinan Therapeutics to Host Webcast to Present Updated Clinical Results for CLN-978, a CD19 T Cell Engager, in Systemic Lupus Erythematosus, Rheumatoid Arthritis and Sjögrens Disease | CGEM Stock News",
-          "url": "https://www.stocktitan.net/news/CGEM/cullinan-therapeutics-to-host-webcast-to-present-updated-clinical-vy7u0j39u0jy.html",
-          "date_text": "Mon, 21 Dec 2026 21:01:00 GMT",
-          "source": "RSS"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
