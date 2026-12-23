@@ -1,20 +1,19 @@
-# Pulse Input (2026-12-23 06:00:59 KST)
+# Pulse Input (2026-12-23 12:00:50 KST)
 
 - 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert GPCR, AVBP, CGEM
+- 요약: PR 0건 / SEC 3건 / Alert PRAX
 
 ## Must Watch
-- **CGEM** (Cullinan Therapeutics) — PRICE -15.7%, VOL 4.8x | 주가 -15.69%
+- **PRAX** (Praxis Precision Medicines) — PRICE +8.1% | 주가 +8.09%
+  - 다음 촉매: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline
+  - 체크포인트: vormatrigine / elsunersen 등 주요 마일스톤 업데이트
+- **CGEM** (Cullinan Therapeutics) — SEC 3건 | 주가 -0.23%
+  - 변화: SEC: 4  - Statement of changes in beneficial ownership of securities; 4  - Statement of changes in beneficial ownership of securities
   - 다음 촉매: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)
   - 체크포인트: CLN-978 / CLN-049 업데이트
-- **AVBP** (ArriVent BioPharma) — PRICE -8.3% | 주가 -8.32%
-  - 다음 촉매: early-2026: FURVENT Phase 3 topline
-  - 체크포인트: FURVENT / ALPACCA 관련 업데이트
-- **GPCR** (Structure Therapeutics) — PT 102.00→102.69 | 주가 +0.86%
-  - 다음 촉매: 2026 Q1: ACCESS II 44-week results (company guidance)
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, IKT, IMMX, MGTX, PRAX, QTTB, QURE, CMPS, CRNX
+- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, QTTB, QURE, AVBP, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
