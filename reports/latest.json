@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-23 12:30:00 KST",
-    "generated_at_utc": "2026-12-23T03:30:25.671420+00:00",
+    "generated_at_local": "2026-12-23 18:00:55 KST",
+    "generated_at_utc": "2026-12-23T09:01:48.173864+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -548,8 +548,7 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
-          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
         "sec_error": null
       }
