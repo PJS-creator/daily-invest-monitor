@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-23 12:00:50 KST",
-    "generated_at_utc": "2026-12-23T03:01:37.283847+00:00",
+    "generated_at_local": "2026-12-23 12:30:00 KST",
+    "generated_at_utc": "2026-12-23T03:30:25.671420+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
     "total_new_press": 0,
-    "total_new_sec": 3,
+    "total_new_sec": 0,
     "alert_tickers": [
       "PRAX"
     ],
@@ -124,8 +124,8 @@
       "ticker": "QURE",
       "close": 19.68000030517578,
       "pct": -2.5260040385909788,
-      "pt": 56.698204,
-      "pt_upside": 188.10062561375335,
+      "pt": 56.692142,
+      "pt_upside": 188.06982276870255,
       "mktcap": "$1.35B",
       "ev": "$1.17B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -162,7 +162,7 @@
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "new_pr": 0,
-      "new_sec": 3,
+      "new_sec": 0,
       "alert": "-"
     },
     {
@@ -548,7 +548,8 @@
       "errors": {
         "price_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403",
+          "rss https://www.stocktitan.net/rss/news/QTTB -> HTTP 429"
         ],
         "sec_error": null
       }
@@ -575,14 +576,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.698204,
-        "low": 26.68556,
-        "high": 90.5401,
-        "median": 58.135826,
+        "mean": 56.692142,
+        "low": 26.682709,
+        "high": 90.530426,
+        "median": 58.129612,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 188.10062561375335
+        "upside_pct": 188.06982276870255
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -671,28 +672,9 @@
       "runway_months": null,
       "alerts": [],
       "new_pr_count": 0,
-      "new_sec_count": 3,
+      "new_sec_count": 0,
       "new_press": [],
-      "new_sec": [
-        {
-          "title": "4  - Statement of changes in beneficial ownership of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526507007/0001193125-26-507007-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        },
-        {
-          "title": "4  - Statement of changes in beneficial ownership of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526507006/0001193125-26-507006-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        },
-        {
-          "title": "4  - Statement of changes in beneficial ownership of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526507001/0001193125-26-507001-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        }
-      ],
+      "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
         "CLN-978 / CLN-049 업데이트"
