@@ -1,15 +1,16 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-24 00:01:06 KST",
-    "generated_at_utc": "2026-12-23T15:01:39.599659+00:00",
+    "generated_at_local": "2026-12-24 03:01:32 KST",
+    "generated_at_utc": "2026-12-23T18:03:09.430832+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 1,
+    "total_new_press": 19,
     "total_new_sec": 0,
     "alert_tickers": [
+      "AVBP",
       "CGEM"
     ],
     "overall_judgement": "행동 고려"
@@ -17,42 +18,42 @@
   "dashboard": [
     {
       "ticker": "EQ",
-      "close": 1.090000033378601,
-      "pct": -2.6785688626827175,
+      "close": 1.031499981880188,
+      "pct": -7.901787724231879,
       "pt": 8.875,
-      "pt_upside": 714.220158552725,
-      "mktcap": "$89.7M",
-      "ev": "$56.6M",
+      "pt_upside": 760.3974945130789,
+      "mktcap": "$84.9M",
+      "ev": "$51.8M",
       "net_cash": "$33.1M (2025-09-30)",
       "runway": "15.2m",
       "next": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
     {
       "ticker": "GPCR",
-      "close": null,
-      "pct": null,
+      "close": 20.03499984741211,
+      "pct": 1.0337868103619252,
       "pt": 102.69231,
-      "pt_upside": null,
-      "mktcap": "$1.46B",
-      "ev": "-$46.0M",
+      "pt_upside": 412.56456592019697,
+      "mktcap": "$1.44B",
+      "ev": "-$74.6M",
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
       "alert": "-"
     },
     {
       "ticker": "IKT",
-      "close": 1.524999976158142,
-      "pct": -3.1746076197970097,
+      "close": 1.5049999952316284,
+      "pct": -4.4444476401783835,
       "pt": 5.55,
-      "pt_upside": 263.934431919261,
-      "mktcap": "$213.9M",
-      "ev": "$53.8M",
+      "pt_upside": 268.7707652879974,
+      "mktcap": "$211.1M",
+      "ev": "$51.0M",
       "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
       "runway": "71.0m",
       "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
@@ -62,12 +63,12 @@
     },
     {
       "ticker": "IMMX",
-      "close": 5.96999979019165,
-      "pct": -1.4851510468267493,
+      "close": 6.019999980926514,
+      "pct": -0.6600653833452097,
       "pt": 23.58889,
-      "pt_upside": 295.1237994807826,
-      "mktcap": "$500.4M",
-      "ev": "$391.9M",
+      "pt_upside": 291.842027819567,
+      "mktcap": "$503.7M",
+      "ev": "$395.2M",
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
       "runway": "76.0m",
       "next": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
@@ -77,12 +78,12 @@
     },
     {
       "ticker": "MGTX",
-      "close": 7.840000152587891,
-      "pct": -1.0101000370632551,
+      "close": 7.710000038146973,
+      "pct": -2.6515156076265978,
       "pt": 27.625,
-      "pt_upside": 252.35968701966564,
-      "mktcap": "$766.2M",
-      "ev": "$595.3M",
+      "pt_upside": 258.3009061390279,
+      "mktcap": "$753.5M",
+      "ev": "$582.6M",
       "net_cash": "$170.9M (2025 Q3 (pro forma))",
       "runway": "21.4m",
       "next": "2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates",
@@ -92,27 +93,27 @@
     },
     {
       "ticker": "PRAX",
-      "close": 329.3999938964844,
-      "pct": -3.0092460301628154,
+      "close": 331.42999267578125,
+      "pct": -2.4115195097921927,
       "pt": 671.4545,
-      "pt_upside": 103.8416856228018,
-      "mktcap": "$9.21B",
-      "ev": "$7.66B",
+      "pt_upside": 102.59316140312174,
+      "mktcap": "$9.26B",
+      "ev": "$7.71B",
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
     {
       "ticker": "QTTB",
-      "close": 10.510000228881836,
-      "pct": -3.8426355404131085,
+      "close": 10.319999694824219,
+      "pct": -5.580975236228525,
       "pt": 39.66667,
-      "pt_upside": 277.41835524412886,
-      "mktcap": "$314.5M",
-      "ev": "$274.3M",
+      "pt_upside": 284.36696873057076,
+      "mktcap": "$309.1M",
+      "ev": "$268.9M",
       "net_cash": "$40.2M ((pro forma est.))",
       "runway": "13.2m",
       "next": "mid-2026: SIGNAL-AA Part B topline (W36, open-label)",
@@ -122,12 +123,12 @@
     },
     {
       "ticker": "QURE",
-      "close": 19.260000228881836,
-      "pct": -2.1341466960419053,
-      "pt": 56.55304,
-      "pt_upside": 193.62948768398462,
+      "close": 19.30699920654297,
+      "pct": -1.8953307563451371,
+      "pt": 56.613438,
+      "pt_upside": 193.2275357467991,
       "mktcap": "$1.35B",
-      "ev": "$1.17B",
+      "ev": "$1.18B",
       "net_cash": "$177.0M (2025-09-30)",
       "runway": "15.9m",
       "next": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
@@ -137,46 +138,46 @@
     },
     {
       "ticker": "AVBP",
-      "close": 10.694999694824219,
-      "pct": -7.322359357210284,
+      "close": 10.520000457763672,
+      "pct": -8.838817222366524,
       "pt": 25.88889,
-      "pt_upside": 142.06536455095713,
-      "mktcap": "$553.2M",
-      "ev": "$247.8M",
+      "pt_upside": 146.09209955779247,
+      "mktcap": "$544.6M",
+      "ev": "$239.2M",
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
+      "new_pr": 8,
       "new_sec": 0,
-      "alert": "-"
+      "alert": "PRICE -8.8%"
     },
     {
       "ticker": "CGEM",
-      "close": 7.389999866485596,
-      "pct": -16.59142039676943,
+      "close": 7.433499813079834,
+      "pct": -16.10045032589076,
       "pt": 31.9,
-      "pt_upside": 331.6644191655504,
-      "mktcap": "$478.5M",
-      "ev": "$39.5M",
+      "pt_upside": 329.13837091741647,
+      "mktcap": "$482.0M",
+      "ev": "$43.0M",
       "net_cash": "$439.0M ((net cash as of latest filings))",
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
-      "alert": "PRICE -16.6%"
+      "alert": "PRICE -16.1%"
     },
     {
       "ticker": "CMPS",
-      "close": 11.239999771118164,
-      "pct": 0.8976609040712402,
+      "close": 10.96500015258789,
+      "pct": -1.5709172831377627,
       "pt": 23.33333,
-      "pt_upside": 107.59190814181645,
-      "mktcap": "$1.60B",
-      "ev": "$1.34B",
+      "pt_upside": 112.79826425258199,
+      "mktcap": "$1.56B",
+      "ev": "$1.30B",
       "net_cash": "$259.0M ((pro forma))",
       "runway": "19.5m",
       "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -200,19 +201,26 @@
     {
       "ticker": "EQ",
       "name": "Equillium",
-      "close": 1.090000033378601,
-      "pct": -2.6785688626827175,
-      "volume": 74481.0,
-      "volume_x": 0.1460491948577569,
+      "close": 1.031499981880188,
+      "pct": -7.901787724231879,
+      "volume": 166010.0,
+      "volume_x": 0.3255276760292722,
       "last_price_date": "2026-12-23",
-      "market_cap": 89733928,
-      "enterprise_value": 56633928.0,
+      "market_cap": 84917928,
+      "enterprise_value": 51817928.0,
       "net_cash_m": 33.1,
       "runway_months": 15.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "VivoSim Labs and Equillium Collaborate to Evaluate EQ504, a Colon-Targeted AhR Modulator in Patient-Derived 3D Human Ulcerative Colitis Models",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425918/37000/en/vivosim-labs-and-equillium-collaborate-to-evaluate-eq504-a-colon-targeted-ahr-modulator-in-patient-derived-3d-human-ulcerative-colitis-models.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
       "checklist": [],
@@ -224,7 +232,7 @@
         "analyst_count": 8,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 714.220158552725
+        "upside_pct": 760.3974945130789
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -241,28 +249,75 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "GPCR",
       "name": "Structure Therapeutics",
-      "close": null,
-      "pct": null,
-      "volume": null,
-      "volume_x": null,
-      "last_price_date": null,
-      "market_cap": 1464022784,
-      "enterprise_value": -45977216.0,
+      "close": 20.03499984741211,
+      "pct": 1.0337868103619252,
+      "volume": 415762.0,
+      "volume_x": 0.33871928293792103,
+      "last_price_date": "2026-12-23",
+      "market_cap": 1435386496,
+      "enterprise_value": -74613504.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Global Peptide Market Strategic Intelligence Suite 2026-2031: Therapy, API, and Cosmetic Peptides | Market to Exceed $206 Billion as GLP-1 Demand Drives API Expansion",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426958/28124/en/global-peptide-market-strategic-intelligence-suite-2026-2031-therapy-api-and-cosmetic-peptides-market-to-exceed-206-billion-as-glp-1-demand-drives-api-expansion.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Global Peptide Active Pharmaceutical Ingredient (API) Market Strategic Report 2026-2031 | GLP-1 Demand Fuels 15.24% CAGR and CDMO Expansion Towards $12.1 Billion by 2031",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426955/28124/en/global-peptide-active-pharmaceutical-ingredient-api-market-strategic-report-2026-2031-glp-1-demand-fuels-15-24-cagr-and-cdmo-expansion-towards-12-1-billion-by-2031.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Mexico Wearable Medical Devices Market Forecast to Grow from $476.3 Million (2025) to $2.20 Billion by 2034, Covering Diagnostic and Therapeutic Devices, Smartwatches, Patches and Hearing Aids",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426927/28124/en/mexico-wearable-medical-devices-market-forecast-to-grow-from-476-3-million-2025-to-2-20-billion-by-2034-covering-diagnostic-and-therapeutic-devices-smartwatches-patches-and-hearing.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Electroconvulsive Therapy - Global Strategic Business Report 2026: Secure Share in the $19.6M Market by 2032 as MECTA, Ectron, SigmaStim, and Abbott Drive Next-Generation ECT",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426850/28124/en/electroconvulsive-therapy-global-strategic-business-report-2026-secure-share-in-the-19-6m-market-by-2032-as-mecta-ectron-sigmastim-and-abbott-drive-next-generation-ect.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Medication Adherence - Global Strategic Business Report 2026: Secure Share as Market Surges 155% to $7.9 Billion by 2032; Track AdhereTech, Amazon Pharmacy, Cardinal Health and Omnicell",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426849/28124/en/medication-adherence-global-strategic-business-report-2026-secure-share-as-market-surges-155-to-7-9-billion-by-2032-track-adheretech-amazon-pharmacy-cardinal-health-and-omnicell.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Medical Foods for Orphan Diseases - Capture $400 Million in Growth by 2032 as Abbott, Danone, Nestlé Health Science and BioMarin Reshape Rare-Disease Nutrition",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426846/28124/en/medical-foods-for-orphan-diseases-capture-400-million-in-growth-by-2032-as-abbott-danone-nestl%c3%a9-health-science-and-biomarin-reshape-rare-disease-nutrition.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Augmented Reality and Virtual Reality Market to Reach US$ 1,658.71 Billion by 2034 at 36.9% CAGR as Enterprise Immersive Technology Adoption Accelerates | Exclusive Report by The Insight Partners",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426792/0/en/augmented-reality-and-virtual-reality-market-to-reach-us-1-658-71-billion-by-2034-at-36-9-cagr-as-enterprise-immersive-technology-adoption-accelerates-exclusive-report-by-the-insig.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Kylo Peptides Canada Launches Dedicated Research Peptide Catalogue for Canadian Market",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426680/0/en/kylo-peptides-canada-launches-dedicated-research-peptide-catalogue-for-canadian-market.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -274,7 +329,7 @@
         "analyst_count": 13,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.33333,
-        "upside_pct": null
+        "upside_pct": 412.56456592019697
       },
       "anchors": {
         "as_of": "2025-09-30 (pro forma incl. Dec-2025 offering)",
@@ -290,23 +345,21 @@
         }
       },
       "errors": {
-        "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "price_error": null,
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "IKT",
       "name": "Inhibikase Therapeutics",
-      "close": 1.524999976158142,
-      "pct": -3.1746076197970097,
-      "volume": 9622.0,
-      "volume_x": 0.014917644432317119,
+      "close": 1.5049999952316284,
+      "pct": -4.4444476401783835,
+      "volume": 73354.0,
+      "volume_x": 0.11372572123136457,
       "last_price_date": "2026-12-23",
-      "market_cap": 213911184,
-      "enterprise_value": 53811184.0,
+      "market_cap": 211105792,
+      "enterprise_value": 51005792.0,
       "net_cash_m": 160.1,
       "runway_months": 71.0,
       "alerts": [],
@@ -324,7 +377,7 @@
         "analyst_count": 10,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 263.934431919261
+        "upside_pct": 268.7707652879974
       },
       "anchors": {
         "as_of": "2025-09-30 + Nov-2025 offering (pro forma est.)",
@@ -341,22 +394,20 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "close": 5.96999979019165,
-      "pct": -1.4851510468267493,
-      "volume": 71336.0,
-      "volume_x": 0.04753806457116049,
+      "close": 6.019999980926514,
+      "pct": -0.6600653833452097,
+      "volume": 609783.0,
+      "volume_x": 0.40635728984518277,
       "last_price_date": "2026-12-23",
-      "market_cap": 500360352,
-      "enterprise_value": 391860352.0,
+      "market_cap": 503721248,
+      "enterprise_value": 395221248.0,
       "net_cash_m": 108.5,
       "runway_months": 76.0,
       "alerts": [],
@@ -374,7 +425,7 @@
         "analyst_count": 9,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": 295.1237994807826
+        "upside_pct": 291.842027819567
       },
       "anchors": {
         "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
@@ -391,22 +442,20 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "MGTX",
       "name": "MeiraGTx",
-      "close": 7.840000152587891,
-      "pct": -1.0101000370632551,
-      "volume": 29446.0,
-      "volume_x": 0.03544883478478611,
+      "close": 7.710000038146973,
+      "pct": -2.6515156076265978,
+      "volume": 203544.0,
+      "volume_x": 0.2450382947576752,
       "last_price_date": "2026-12-23",
-      "market_cap": 766207488,
-      "enterprise_value": 595307488.0,
+      "market_cap": 753502528,
+      "enterprise_value": 582602528.0,
       "net_cash_m": 170.9,
       "runway_months": 21.4,
       "alerts": [],
@@ -424,7 +473,7 @@
         "analyst_count": 8,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": 252.35968701966564
+        "upside_pct": 258.3009061390279
       },
       "anchors": {
         "as_of": "2025 Q3 (pro forma)",
@@ -441,28 +490,33 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "PRAX",
       "name": "Praxis Precision Medicines",
-      "close": 329.3999938964844,
-      "pct": -3.0092460301628154,
-      "volume": 9352.0,
-      "volume_x": 0.015068875006646611,
+      "close": 331.42999267578125,
+      "pct": -2.4115195097921927,
+      "volume": 117230.0,
+      "volume_x": 0.1888926664915721,
       "last_price_date": "2026-12-23",
-      "market_cap": 9207240704,
-      "enterprise_value": 7657240704.0,
+      "market_cap": 9263982592,
+      "enterprise_value": 7713982592.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Praxis Precision Medicines, Inc. - PRAX",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3426392/1087/en/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-praxis-precision-medicines-inc-prax.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
@@ -476,7 +530,7 @@
         "analyst_count": 22,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.36364,
-        "upside_pct": 103.8416856228018
+        "upside_pct": 102.59316140312174
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -493,22 +547,20 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "QTTB",
       "name": "Q32 Bio",
-      "close": 10.510000228881836,
-      "pct": -3.8426355404131085,
-      "volume": 7462.0,
-      "volume_x": 0.011281446540880502,
+      "close": 10.319999694824219,
+      "pct": -5.580975236228525,
+      "volume": 64513.0,
+      "volume_x": 0.097534167876149,
       "last_price_date": "2026-12-23",
-      "market_cap": 314500000,
-      "enterprise_value": 274300000.0,
+      "market_cap": 309113696,
+      "enterprise_value": 268913696.0,
       "net_cash_m": 40.2,
       "runway_months": 13.2,
       "alerts": [],
@@ -528,7 +580,7 @@
         "analyst_count": 6,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 277.41835524412886
+        "upside_pct": 284.36696873057076
       },
       "anchors": {
         "as_of": "(pro forma est.)",
@@ -545,22 +597,20 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "QURE",
       "name": "uniQure",
-      "close": 19.260000228881836,
-      "pct": -2.1341466960419053,
-      "volume": 97697.0,
-      "volume_x": 0.04304369223123412,
+      "close": 19.30699920654297,
+      "pct": -1.8953307563451371,
+      "volume": 378741.0,
+      "volume_x": 0.16686705875666438,
       "last_price_date": "2026-12-23",
-      "market_cap": 1350874496,
-      "enterprise_value": 1173874496.0,
+      "market_cap": 1354030848,
+      "enterprise_value": 1177030848.0,
       "net_cash_m": 177.0,
       "runway_months": 15.9,
       "alerts": [],
@@ -573,14 +623,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.55304,
-        "low": 26.617239,
-        "high": 90.3083,
-        "median": 57.986984,
+        "mean": 56.613438,
+        "low": 26.645666,
+        "high": 90.40475,
+        "median": 58.048912,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 193.62948768398462
+        "upside_pct": 193.2275357467991
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -597,28 +647,77 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "AVBP",
       "name": "ArriVent BioPharma",
-      "close": 10.694999694824219,
-      "pct": -7.322359357210284,
-      "volume": 9366.0,
-      "volume_x": 0.005990302693845389,
+      "close": 10.520000457763672,
+      "pct": -8.838817222366524,
+      "volume": 127601.0,
+      "volume_x": 0.08161099872275951,
       "last_price_date": "2026-12-23",
-      "market_cap": 553178240,
-      "enterprise_value": 247778240.0,
+      "market_cap": 544643904,
+      "enterprise_value": 239243904.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
-      "alerts": [],
-      "new_pr_count": 0,
+      "alerts": [
+        "PRICE -8.8%"
+      ],
+      "new_pr_count": 8,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Frank Water Systems Announces Business and Website Launch in Charlotte, North Carolina",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3427053/0/en/frank-water-systems-announces-business-and-website-launch-in-charlotte-north-carolina.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Online Food Delivery Market Forecast to Grow from $284.73 Billion (2026) to $468.51 Billion by 2031, Profiling DoorDash, Uber, Meituan & 17 Other Key Players",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426974/28124/en/online-food-delivery-market-forecast-to-grow-from-284-73-billion-2026-to-468-51-billion-by-2031-profiling-doordash-uber-meituan-17-other-key-players.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Osher Partners Closes 2026 With a Focus on Collaborative Philanthropy and Founders Growing Together",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426871/0/en/osher-partners-closes-2026-with-a-focus-on-collaborative-philanthropy-and-founders-growing-together.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Online On-Demand Food Delivery Services Market to Grow Fivefold Reaching $1.3 Trillion by 2032 - Analysis of Major Trends, Strategies and Opportunities",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426864/28124/en/online-on-demand-food-delivery-services-market-to-grow-fivefold-reaching-1-3-trillion-by-2032-analysis-of-major-trends-strategies-and-opportunities.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "NeOnc’s FDA Momentum Builds as NEO100 is Next to Move Toward Potential Phase 3 Pathway",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426841/0/en/neonc-s-fda-momentum-builds-as-neo100-is-next-to-move-toward-potential-phase-3-pathway.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Barmeter Technologies Highlights Pavankumar Koneru’s Research on Efficient LLM Infrastructure and Kubernetes Security Compliance",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426824/0/en/barmeter-technologies-highlights-pavankumar-koneru-s-research-on-efficient-llm-infrastructure-and-kubernetes-security-compliance.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Convocation of Extraordinary General Meeting of Shareholders of AB Kauno Energija",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426811/0/en/convocation-of-extraordinary-general-meeting-of-shareholders-of-ab-kauno-energija.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Race for Reliable Power Is Accelerating: A $200 Billion+ Opportunity Emerges in Mobile Energy Storage",
+          "url": "https://www.globenewswire.com/news-release/2026/12/23/3426806/0/en/race-for-reliable-power-is-accelerating-a-200-billion-opportunity-emerges-in-mobile-energy-storage.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -632,7 +731,7 @@
         "analyst_count": 9,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 142.06536455095713
+        "upside_pct": 146.09209955779247
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -649,30 +748,35 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "CGEM",
       "name": "Cullinan Therapeutics",
-      "close": 7.389999866485596,
-      "pct": -16.59142039676943,
-      "volume": 162846.0,
-      "volume_x": 0.16461778117882772,
+      "close": 7.433499813079834,
+      "pct": -16.10045032589076,
+      "volume": 962930.0,
+      "volume_x": 0.9734067771423834,
       "last_price_date": "2026-12-23",
-      "market_cap": 478467200,
-      "enterprise_value": 39467200.0,
+      "market_cap": 481992416,
+      "enterprise_value": 42992416.0,
       "net_cash_m": 439.0,
       "runway_months": null,
       "alerts": [
-        "PRICE -16.6%"
+        "PRICE -16.1%"
       ],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Cullinan Therapeutics Showcases Deep and Durable Clinical Responses Across Three Autoimmune Diseases with CD19 T Cell Engager CLN-978",
+          "url": "https://www.globenewswire.com/news-release/2026/12/22/3425857/0/en/cullinan-therapeutics-showcases-deep-and-durable-clinical-responses-across-three-autoimmune-diseases-with-cd19-t-cell-engager-cln-978.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
@@ -686,7 +790,7 @@
         "analyst_count": 10,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.08333,
-        "upside_pct": 331.6644191655504
+        "upside_pct": 329.13837091741647
       },
       "anchors": {
         "as_of": "(net cash as of latest filings)",
@@ -703,35 +807,26 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
     {
       "ticker": "CMPS",
       "name": "Compass Pathways",
-      "close": 11.239999771118164,
-      "pct": 0.8976609040712402,
-      "volume": 2236123.0,
-      "volume_x": 0.6900436437854897,
+      "close": 10.96500015258789,
+      "pct": -1.5709172831377627,
+      "volume": 4584693.0,
+      "volume_x": 1.4147872292167416,
       "last_price_date": "2026-12-23",
-      "market_cap": 1596367104,
-      "enterprise_value": 1337367104.0,
+      "market_cap": 1556688128,
+      "enterprise_value": 1297688128.0,
       "net_cash_m": 259.0,
       "runway_months": 19.5,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression | CMPS Stock News",
-          "url": "https://www.stocktitan.net/news/CMPS/compass-pathways-announces-fda-acceptance-of-comp360-new-drug-ueiuwedq06bm.html",
-          "date_text": "Wed, 23 Dec 2026 11:30:00 GMT",
-          "source": "RSS"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "checklist": [
@@ -745,7 +840,7 @@
         "analyst_count": 18,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.33333,
-        "upside_pct": 107.59190814181645
+        "upside_pct": 112.79826425258199
       },
       "anchors": {
         "as_of": "(pro forma)",
@@ -762,9 +857,7 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -814,9 +907,7 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }
