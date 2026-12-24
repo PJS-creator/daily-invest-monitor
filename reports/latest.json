@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-24 12:00:55 KST",
-    "generated_at_utc": "2026-12-24T03:01:19.751264+00:00",
+    "generated_at_local": "2026-12-24 12:34:25 KST",
+    "generated_at_utc": "2026-12-24T03:34:49.249292+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
     "total_new_press": 0,
-    "total_new_sec": 1,
+    "total_new_sec": 0,
     "alert_tickers": [
       "EQ",
       "AVBP",
@@ -126,8 +126,8 @@
       "ticker": "QURE",
       "close": 19.18000030517578,
       "pct": -2.540650367106456,
-      "pt": 56.68608,
-      "pt_upside": 195.54785765411634,
+      "pt": 56.6679,
+      "pt_upside": 195.45307141996238,
       "mktcap": "$1.35B",
       "ev": "$1.18B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -164,7 +164,7 @@
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "new_pr": 0,
-      "new_sec": 1,
+      "new_sec": 0,
       "alert": "PRICE -15.7%; VOL 4.6x"
     },
     {
@@ -577,14 +577,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.68608,
-        "low": 26.679855,
-        "high": 90.520744,
-        "median": 58.123398,
+        "mean": 56.6679,
+        "low": 26.671299,
+        "high": 90.491714,
+        "median": 58.104755,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 195.54785765411634
+        "upside_pct": 195.45307141996238
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -678,16 +678,9 @@
         "VOL 4.6x"
       ],
       "new_pr_count": 0,
-      "new_sec_count": 1,
+      "new_sec_count": 0,
       "new_press": [],
-      "new_sec": [
-        {
-          "title": "144  - Report of proposed sale of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000173119326000002/0001731193-26-000002-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        }
-      ],
+      "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
         "CLN-978 / CLN-049 업데이트"

@@ -1,6 +1,6 @@
-## Daily Report (2026-12-24 12:00:55 KST)
+## Daily Report (2026-12-24 12:34:25 KST)
 
-**Summary:** 0 new PR / 1 new SEC | **Alerts:** EQ, AVBP, CGEM
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ, AVBP, CGEM
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
@@ -12,9 +12,9 @@
 | MGTX | 7.81 | -1.39% | 27.62 | +253.71% | $764.3M | $593.4M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 333.27 | -1.87% | 671.45 | +101.47% | $9.45B | $7.90B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.56 | -3.39% | 39.67 | +275.63% | $311.8M | $271.6M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 19.18 | -2.54% | 56.69 | +195.55% | $1.35B | $1.18B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 19.18 | -2.54% | 56.67 | +195.45% | $1.35B | $1.18B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 10.58 | -8.32% | 25.89 | +144.70% | $542.1M | $236.7M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | PRICE -8.3% |
-| CGEM | 7.47 | -15.69% | 31.90 | +327.04% | $481.7M | $42.7M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 1 | PRICE -15.7%; VOL 4.6x |
+| CGEM | 7.47 | -15.69% | 31.90 | +327.04% | $481.7M | $42.7M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | PRICE -15.7%; VOL 4.6x |
 | CMPS | 11.17 | +0.27% | 23.33 | +108.89% | $1.58B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
@@ -292,7 +292,7 @@
 - **Volume**: `735,000` (≈ `0.33x` avg)
 - **Market Cap**: $1.35B
 - **EV**: $1.18B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.69` (low `26.68` / high `90.52`; n=11)
+- **Price Target (consensus)**: mean `56.67` (low `26.67` / high `90.49`; n=11)
   - Upside to PT (mean): `+195.5%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
@@ -360,7 +360,7 @@
 
 </details>
 <details>
-<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 7.47 (-15.69%) | ⚠️ PRICE -15.7%, VOL 4.6x | PR 0 / SEC 1 | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
+<summary><strong>CGEM — Cullinan Therapeutics</strong> — Close 7.47 (-15.69%) | ⚠️ PRICE -15.7%, VOL 4.6x | Next: 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)</summary>
 
 
 #### Key Metrics
@@ -389,7 +389,7 @@
 - (신규 없음)
 
 #### New SEC Filings (EDGAR)
-- [144  - Report of proposed sale of securities](https://www.sec.gov/Archives/edgar/data/1789972/000173119326000002/0001731193-26-000002-index.htm)
+- (신규 없음)
 
 <details><summary>DEBUG(Press source errors)</summary>
 - globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
