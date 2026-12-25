@@ -1,4 +1,4 @@
-## Daily Report (2026-12-25 12:00:59 KST)
+## Daily Report (2026-12-25 12:17:43 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -12,7 +12,7 @@
 | MGTX | 7.78 | -0.51% | 27.62 | +255.08% | $760.3M | $589.4M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 336.00 | -0.59% | 671.45 | +99.84% | $9.39B | $7.84B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.83 | +3.93% | 39.67 | +266.27% | $324.1M | $283.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 19.09 | -1.04% | 56.75 | +197.26% | $1.34B | $1.16B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 19.09 | -1.04% | 56.73 | +197.20% | $1.34B | $1.16B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 10.44 | -0.38% | 25.89 | +147.98% | $540.0M | $234.6M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 7.58 | +2.16% | 31.90 | +320.84% | $492.1M | $53.1M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 11.51 | +2.95% | 23.44 | +103.69% | $1.63B | $1.37B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -292,8 +292,8 @@
 - **Volume**: `281,800` (≈ `0.13x` avg)
 - **Market Cap**: $1.34B
 - **EV**: $1.16B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.75` (low `26.71` / high `90.62`; n=11)
-  - Upside to PT (mean): `+197.3%`
+- **Price Target (consensus)**: mean `56.73` (low `26.70` / high `90.60`; n=11)
+  - Upside to PT (mean): `+197.2%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
