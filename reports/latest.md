@@ -1,4 +1,4 @@
-## Daily Report (2026-12-25 18:00:53 KST)
+## Daily Report (2026-12-26 00:00:53 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -63,7 +63,7 @@
 
 #### Key Metrics
 - **Close (2026-12-24)**: `19.72` (-1.60%)
-- **Volume**: `431,200` (≈ `0.36x` avg)
+- **Volume**: `431,200` (≈ `0.37x` avg)
 - **Market Cap**: $1.41B
 - **EV**: -$98.2M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `102.69` (low `70.00` / high `140.00`; n=13)
@@ -251,7 +251,7 @@
 
 #### Key Metrics
 - **Close (2026-12-24)**: `10.83` (+3.93%)
-- **Volume**: `175,300` (≈ `0.27x` avg)
+- **Volume**: `175,300` (≈ `0.28x` avg)
 - **Market Cap**: $324.1M
 - **EV**: $283.9M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -266,7 +266,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+211 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+212 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -365,7 +365,7 @@
 
 #### Key Metrics
 - **Close (2026-12-24)**: `7.58` (+2.16%)
-- **Volume**: `798,700` (≈ `0.77x` avg)
+- **Volume**: `798,700` (≈ `0.78x` avg)
 - **Market Cap**: $492.1M
 - **EV**: $53.1M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `31.90` (low `18.00` / high `44.00`; n=10)
