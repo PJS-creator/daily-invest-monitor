@@ -1,19 +1,19 @@
-## Daily Report (2026-12-26 06:01:08 KST)
+## Daily Report (2026-12-26 12:01:03 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** -
+**Summary:** 12 new PR / 0 new SEC | **Alerts:** -
 
 ### Dashboard
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 0.94 | -7.84% | 8.88 | +844.15% | $77.5M | $44.4M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 19.72 | -1.60% | 102.69 | +420.75% | $1.41B | -$98.2M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
+| GPCR | 19.72 | -1.60% | 102.69 | +420.75% | $1.41B | -$98.2M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 4 | 0 | - |
 | IKT | 1.50 | +0.00% | 5.55 | +270.00% | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 6.17 | +0.00% | 23.59 | +282.32% | $517.1M | $408.6M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 7.78 | -0.51% | 27.62 | +255.08% | $760.3M | $589.4M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 336.00 | -0.59% | 671.45 | +99.84% | $9.39B | $7.84B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.83 | +3.93% | 39.67 | +266.27% | $324.1M | $283.9M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 19.09 | -1.04% | 56.81 | +197.58% | $1.34B | $1.16B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 10.44 | -0.38% | 25.89 | +147.98% | $540.0M | $234.6M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
+| QURE | 19.09 | -1.04% | 56.75 | +197.26% | $1.34B | $1.16B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 10.44 | -0.38% | 25.89 | +147.98% | $540.0M | $234.6M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 8 | 0 | - |
 | CGEM | 7.58 | +2.16% | 31.90 | +320.84% | $492.1M | $53.1M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 11.51 | +2.95% | 23.44 | +103.69% | $1.63B | $1.37B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | 85.00 | - | $9.01B | $7.66B | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
@@ -52,13 +52,9 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
-<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.72 (-1.60%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
+<summary><strong>GPCR — Structure Therapeutics</strong> — Close 19.72 (-1.60%) | PR 4 / SEC 0 | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
 
 
 #### Key Metrics
@@ -84,14 +80,13 @@
 - (없음)
 
 #### New Press Releases
-- (신규 없음)
+- [Olicept Introduces Olicept Capsules, a Multi-Ingredient Dietary Supplement Featuring Beta-Hydroxybutyrate Salts](https://www.globenewswire.com/news-release/2026/12/25/3427418/0/en/olicept-introduces-olicept-capsules-a-multi-ingredient-dietary-supplement-featuring-beta-hydroxybutyrate-salts.html) — _GlobeNewswire_
+- [Junshi Biosciences Announces Publication of Six-Year JUPITER-02 Follow-Up Results in the Journal of Clinical Oncology](https://www.globenewswire.com/news-release/2026/12/25/3427417/0/en/junshi-biosciences-announces-publication-of-six-year-jupiter-02-follow-up-results-in-the-journal-of-clinical-oncology.html) — _GlobeNewswire_
+- [Global Coagulation Factor Market is Expected to Showcase Significant Growth at a CAGR of ~8% by 2034 | DelveInsight](https://www.globenewswire.com/news-release/2026/12/24/3427328/0/en/global-coagulation-factor-market-is-expected-to-showcase-significant-growth-at-a-cagr-of-8-by-2034-delveinsight.html) — _GlobeNewswire_
+- [Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia](https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -125,10 +120,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -164,10 +155,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
 <summary><strong>MGTX — MeiraGTx</strong> — Close 7.78 (-0.51%) | Next: 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates</summary>
@@ -201,10 +188,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -240,10 +223,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
 <summary><strong>QTTB — Q32 Bio</strong> — Close 10.83 (+3.93%) | Next: mid-2026: SIGNAL-AA Part B topline (W36, open-label)</summary>
@@ -278,10 +257,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
 <summary><strong>QURE — uniQure</strong> — Close 19.09 (-1.04%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
@@ -292,8 +267,8 @@
 - **Volume**: `281,800` (≈ `0.13x` avg)
 - **Market Cap**: $1.34B
 - **EV**: $1.16B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.81` (low `26.74` / high `90.71`; n=11)
-  - Upside to PT (mean): `+197.6%`
+- **Price Target (consensus)**: mean `56.75` (low `26.71` / high `90.62`; n=11)
+  - Upside to PT (mean): `+197.3%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -316,13 +291,9 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 10.44 (-0.38%) | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 10.44 (-0.38%) | PR 8 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
@@ -349,14 +320,17 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- (신규 없음)
+- [Financial Analytics Market Size to Reach USD 32.13 Billion by 2033 at 11.5% CAGR, Driven by Stricter Financial Reporting, Governance and Auditability Requirements - Verified Market Research®](https://www.globenewswire.com/news-release/2026/12/25/3427454/0/en/financial-analytics-market-size-to-reach-usd-32-13-billion-by-2033-at-11-5-cagr-driven-by-stricter-financial-reporting-governance-and-auditability-requirements-verified-market-rese.html) — _GlobeNewswire_
+- [PNEURA Introduces Arc, a Personal Soft Robotic EV Charging System Set to Debut at CES 2027](https://www.globenewswire.com/news-release/2026/12/25/3427394/0/en/pneura-introduces-arc-a-personal-soft-robotic-ev-charging-system-set-to-debut-at-ces-2027.html) — _GlobeNewswire_
+- [Come to Yancheng, China, for Date with Milu](https://www.globenewswire.com/news-release/2026/12/25/3427386/0/en/come-to-yancheng-china-for-date-with-milu.html) — _GlobeNewswire_
+- [OlloBot Celebrates Christmas Ahead of January 4 Global Pre-Order Deposits for OlloNi SS1 and CES 2027 Showcase](https://www.globenewswire.com/news-release/2026/12/25/3427385/0/en/ollobot-celebrates-christmas-ahead-of-january-4-global-pre-order-deposits-for-olloni-ss1-and-ces-2027-showcase.html) — _GlobeNewswire_
+- [Safety Is the Best Christmas Gift: LEPAS Protects Every Journey with Comprehensive Safety](https://www.globenewswire.com/news-release/2026/12/25/3427371/0/en/safety-is-the-best-christmas-gift-lepas-protects-every-journey-with-comprehensive-safety.html) — _GlobeNewswire_
+- [Throat Pastilles and Cough Drops Market Size to Reach USD 6.97 Billion by 2033 at a 5.78% CAGR, Driven by Rising Use of OTC Throat Care Products – Verified Market Research](https://www.globenewswire.com/news-release/2026/12/25/3427366/0/en/throat-pastilles-and-cough-drops-market-size-to-reach-usd-6-97-billion-by-2033-at-a-5-78-cagr-driven-by-rising-use-of-otc-throat-care-products-verified-market-research.html) — _GlobeNewswire_
+- [Enterprise SSD Market Size to Reach USD 37.1 Billion by 2033 at a 10.4% CAGR, Driven by AI and Cloud Data Center Demand - Verified Market Research®](https://www.globenewswire.com/news-release/2026/12/24/3427358/0/en/enterprise-ssd-market-size-to-reach-usd-37-1-billion-by-2033-at-a-10-4-cagr-driven-by-ai-and-cloud-data-center-demand-verified-market-research.html) — _GlobeNewswire_
+- [Beverly Hills Content Studio Launches Mahj in the Wild, a Talk Show Around the Mahjong Table](https://www.globenewswire.com/news-release/2026/12/24/3427347/0/en/beverly-hills-content-studio-launches-mahj-in-the-wild-a-talk-show-around-the-mahjong-table.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -390,10 +364,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
 <details>
@@ -429,10 +399,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
-
 </details>
 <details>
 <summary><strong>CRNX — Crinetics Pharmaceuticals</strong> — Next: 2026: PALSONIFY quarterly sales / net product revenue updates</summary>
@@ -463,9 +429,5 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403
-</details>
 
 </details>
