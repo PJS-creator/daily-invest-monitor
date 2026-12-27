@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-28 02:27:33 KST",
-    "generated_at_utc": "2026-12-27T17:27:43.229066+00:00",
+    "generated_at_local": "2026-12-28 06:03:15 KST",
+    "generated_at_utc": "2026-12-27T21:03:24.310668+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -60,10 +60,10 @@
     },
     {
       "ticker": "IMMX",
-      "close": 6.170000076293945,
-      "pct": 0.0,
+      "close": null,
+      "pct": null,
       "pt": 23.58889,
-      "pt_upside": 282.3158785788676,
+      "pt_upside": null,
       "mktcap": "$517.1M",
       "ev": "$408.6M",
       "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
@@ -122,8 +122,8 @@
       "ticker": "QURE",
       "close": 19.09000015258789,
       "pct": -1.036810541457589,
-      "pt": 56.746758,
-      "pt_upside": 197.2590756753203,
+      "pt": 56.70427,
+      "pt_upside": 197.0365088882046,
       "mktcap": "$1.34B",
       "ev": "$1.16B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -348,11 +348,11 @@
     {
       "ticker": "IMMX",
       "name": "Immix Biopharma",
-      "close": 6.170000076293945,
-      "pct": 0.0,
-      "volume": 564800.0,
-      "volume_x": 0.38104516208249817,
-      "last_price_date": "2026-12-24",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
       "market_cap": 517122848,
       "enterprise_value": 408622848.0,
       "net_cash_m": 108.5,
@@ -372,7 +372,7 @@
         "analyst_count": 9,
         "recommendation_key": "strong_buy",
         "recommendation_mean": 1.5,
-        "upside_pct": 282.3158785788676
+        "upside_pct": null
       },
       "anchors": {
         "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
@@ -388,7 +388,7 @@
         }
       },
       "errors": {
-        "price_error": null,
+        "price_error": "Not enough price rows (need >= 2 trading days).",
         "press_errors": [
           "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
         ],
@@ -571,14 +571,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.746758,
-        "low": 26.708414,
-        "high": 90.61764,
-        "median": 58.18561,
+        "mean": 56.70427,
+        "low": 26.688416,
+        "high": 90.54979,
+        "median": 58.142048,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 197.2590756753203
+        "upside_pct": 197.0365088882046
       },
       "anchors": {
         "as_of": "2025-09-30",
