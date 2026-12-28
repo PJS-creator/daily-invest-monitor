@@ -1,16 +1,16 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-29 06:01:05 KST",
-    "generated_at_utc": "2026-12-28T21:01:38.851792+00:00",
+    "generated_at_local": "2026-12-29 06:37:11 KST",
+    "generated_at_utc": "2026-12-28T21:37:34.179014+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 8,
-    "total_new_sec": 1,
+    "total_new_press": 0,
+    "total_new_sec": 0,
     "alert_tickers": [],
-    "overall_judgement": "추가 확인 필요"
+    "overall_judgement": "감시만"
   },
   "dashboard": [
     {
@@ -122,8 +122,8 @@
       "ticker": "QURE",
       "close": 18.729999542236328,
       "pct": -1.8858072680673077,
-      "pt": 56.55908,
-      "pt_upside": 201.97053594400117,
+      "pt": 56.577183,
+      "pt_upside": 202.06718837562119,
       "mktcap": "$1.31B",
       "ev": "$1.14B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -144,7 +144,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 8,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -160,7 +160,7 @@
       "runway": "-",
       "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "new_pr": 0,
-      "new_sec": 1,
+      "new_sec": 0,
       "alert": "-"
     },
     {
@@ -200,8 +200,8 @@
       "name": "Equillium",
       "close": 0.9300000071525574,
       "pct": -1.063828775385156,
-      "volume": 798054.0,
-      "volume_x": 1.438303133414315,
+      "volume": 800319.0,
+      "volume_x": 1.442385258931114,
       "last_price_date": "2026-12-28",
       "market_cap": 76561976,
       "enterprise_value": 43461976.0,
@@ -239,7 +239,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -248,8 +250,8 @@
       "name": "Structure Therapeutics",
       "close": 19.489999771118164,
       "pct": -1.1663263197000728,
-      "volume": 1277997.0,
-      "volume_x": 1.0846154825404504,
+      "volume": 1320668.0,
+      "volume_x": 1.1208296733839997,
       "last_price_date": "2026-12-28",
       "market_cap": 1395296000,
       "enterprise_value": -114704000.0,
@@ -287,7 +289,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -296,8 +300,8 @@
       "name": "Inhibikase Therapeutics",
       "close": 1.5099999904632568,
       "pct": 0.6666660308837891,
-      "volume": 396745.0,
-      "volume_x": 0.6266406583166174,
+      "volume": 398711.0,
+      "volume_x": 0.6297458657779603,
       "last_price_date": "2026-12-28",
       "market_cap": 211807136,
       "enterprise_value": 51707136.0,
@@ -335,7 +339,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -344,8 +350,8 @@
       "name": "Immix Biopharma",
       "close": 6.179999828338623,
       "pct": 0.16207053356609435,
-      "volume": 781291.0,
-      "volume_x": 0.5243254089691347,
+      "volume": 782282.0,
+      "volume_x": 0.524990470361482,
       "last_price_date": "2026-12-28",
       "market_cap": 517960960,
       "enterprise_value": 409460960.0,
@@ -383,7 +389,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -392,8 +400,8 @@
       "name": "MeiraGTx",
       "close": 7.739999771118164,
       "pct": -0.5141444423067854,
-      "volume": 646354.0,
-      "volume_x": 0.8175207778130522,
+      "volume": 654341.0,
+      "volume_x": 0.8276228866456622,
       "last_price_date": "2026-12-28",
       "market_cap": 756434368,
       "enterprise_value": 585534368.0,
@@ -431,7 +439,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -440,8 +450,8 @@
       "name": "Praxis Precision Medicines",
       "close": 330.3500061035156,
       "pct": -1.6815458025251084,
-      "volume": 306397.0,
-      "volume_x": 0.4997137708046221,
+      "volume": 306581.0,
+      "volume_x": 0.5000138629524827,
       "last_price_date": "2026-12-28",
       "market_cap": 9233795072,
       "enterprise_value": 7683795072.0,
@@ -481,7 +491,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -490,8 +502,8 @@
       "name": "Q32 Bio",
       "close": 10.859999656677246,
       "pct": 0.27700584656076277,
-      "volume": 221260.0,
-      "volume_x": 0.35179826374534934,
+      "volume": 221420.0,
+      "volume_x": 0.35205266003116353,
       "last_price_date": "2026-12-28",
       "market_cap": 324973344,
       "enterprise_value": 284773344.0,
@@ -531,7 +543,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -540,8 +554,8 @@
       "name": "uniQure",
       "close": 18.729999542236328,
       "pct": -1.8858072680673077,
-      "volume": 956630.0,
-      "volume_x": 0.43855293987667177,
+      "volume": 958631.0,
+      "volume_x": 0.4394702688677061,
       "last_price_date": "2026-12-28",
       "market_cap": 1313700864,
       "enterprise_value": 1136700864.0,
@@ -557,14 +571,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.55908,
-        "low": 26.620079,
-        "high": 90.31793,
-        "median": 57.99317,
+        "mean": 56.577183,
+        "low": 26.628601,
+        "high": 90.34685,
+        "median": 58.011738,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 201.97053594400117
+        "upside_pct": 202.06718837562119
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -581,7 +595,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -590,66 +606,17 @@
       "name": "ArriVent BioPharma",
       "close": 10.34000015258789,
       "pct": -0.9578489637423804,
-      "volume": 1399001.0,
-      "volume_x": 0.8960074857240939,
+      "volume": 1490256.0,
+      "volume_x": 0.9544528786221349,
       "last_price_date": "2026-12-28",
       "market_cap": 534816576,
       "enterprise_value": 229416576.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 8,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Press Ranger Ranks #1 in G2's Results Index for Press Release Distribution for Winter 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427837/0/en/press-ranger-ranks-1-in-g2-s-results-index-for-press-release-distribution-for-winter-2027.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "2027 Birth Set Available on January 4",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427788/0/en/2027-birth-set-available-on-january-4.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Renewal by Andersen of Eastern Washington, a Spokane Window Replacement Company, Shares the Brand's Ranking as #1 Window and Patio Door Manufacturer and Retailer for Customer Satisfaction in J.D. Power 2026 Study",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427779/0/en/renewal-by-andersen-of-eastern-washington-a-spokane-window-replacement-company-shares-the-brand-s-ranking-as-1-window-and-patio-door-manufacturer-and-retailer-for-customer-satisfac.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Renewal by Andersen of Western Washington, a Bellevue Window Replacement Company, Shares 30-Year Field Test Showing Fibrex Material Still Twice as Strong as Vinyl",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427776/0/en/renewal-by-andersen-of-western-washington-a-bellevue-window-replacement-company-shares-30-year-field-test-showing-fibrex-material-still-twice-as-strong-as-vinyl.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "RCAT Shareholder Alert: February 5, 2027 Lead Plaintiff Deadline in Red Cat Holdings, Inc. Securities Class Action - Contact Levi & Korsinsky",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427768/3080/en/rcat-shareholder-alert-february-5-2027-lead-plaintiff-deadline-in-red-cat-holdings-inc-securities-class-action-contact-levi-korsinsky.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Run Finance launches the first dedicated finance operations platform for e-commerce and retail brands, without replacing their existing ERP",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427761/0/en/run-finance-launches-the-first-dedicated-finance-operations-platform-for-e-commerce-and-retail-brands-without-replacing-their-existing-erp.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "ABR DEADLINE: Levi & Korsinsky Reminds Arbor Realty Trust, Inc. Investors of Upcoming Securities Class Action Deadline",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427760/3080/en/abr-deadline-levi-korsinsky-reminds-arbor-realty-trust-inc-investors-of-upcoming-securities-class-action-deadline.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Clinical Trials Market to Reach USD 174.18 Billion by 2035 as 11 Trials Across Cancer, Gene Editing, Obesity and Outbreak Care Set the Agenda for 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/28/3427743/0/en/clinical-trials-market-to-reach-usd-174-18-billion-by-2035-as-11-trials-across-cancer-gene-editing-obesity-and-outbreak-care-set-the-agenda-for-2027.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -680,7 +647,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -689,8 +658,8 @@
       "name": "Cullinan Therapeutics",
       "close": 7.260000228881836,
       "pct": -4.2216319003307134,
-      "volume": 1268547.0,
-      "volume_x": 1.2372748774718978,
+      "volume": 1270742.0,
+      "volume_x": 1.2394157665016703,
       "last_price_date": "2026-12-28",
       "market_cap": 471325920,
       "enterprise_value": 32325920.0,
@@ -698,16 +667,9 @@
       "runway_months": null,
       "alerts": [],
       "new_pr_count": 0,
-      "new_sec_count": 1,
+      "new_sec_count": 0,
       "new_press": [],
-      "new_sec": [
-        {
-          "title": "4  - Statement of changes in beneficial ownership of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1789972/000119312526509188/0001193125-26-509188-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        }
-      ],
+      "new_sec": [],
       "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
       "checklist": [
         "CLN-978 / CLN-049 업데이트"
@@ -737,7 +699,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -746,8 +710,8 @@
       "name": "Compass Pathways",
       "close": 11.4399995803833,
       "pct": -0.6081724335928684,
-      "volume": 2625401.0,
-      "volume_x": 0.7995980387409275,
+      "volume": 2629570.0,
+      "volume_x": 0.8008677587659868,
       "last_price_date": "2026-12-28",
       "market_cap": 1621166336,
       "enterprise_value": 1362166336.0,
@@ -787,7 +751,9 @@
       },
       "errors": {
         "price_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     },
@@ -837,7 +803,9 @@
       },
       "errors": {
         "price_error": "Not enough price rows (need >= 2 trading days).",
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
+        ],
         "sec_error": null
       }
     }
