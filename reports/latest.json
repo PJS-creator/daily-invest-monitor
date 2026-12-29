@@ -1,7 +1,11 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-29 20:09:27 KST",
-    "generated_at_utc": "2026-12-29T11:09:49.368940+00:00",
+    "generated_at_local": "2026-12-29 21:11:25 KST",
+    "expected_sessions": [
+      "2026-12-24",
+      "2026-12-28"
+    ],
+    "generated_at_utc": "2026-12-29T12:12:02.411787+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -122,8 +126,8 @@
       "ticker": "QURE",
       "close": 18.729999542236328,
       "pct": -1.8858072680673077,
-      "pt": 56.655785,
-      "pt_upside": 202.48684668806672,
+      "pt": 56.625526,
+      "pt_upside": 202.32529302688397,
       "mktcap": "$1.31B",
       "ev": "$1.14B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -201,15 +205,31 @@
       "close": 0.9300000071525574,
       "pct": -1.063828775385156,
       "volume": 800400.0,
-      "volume_x": 1.4425312422277412,
+      "volume_x": 1.4225059493236698,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 1.0,
+          "high": 1.0299999713897705,
+          "low": 0.9100000262260437,
+          "close": 0.9399999976158142,
+          "volume": 250900.0
+        },
+        "2026-12-28": {
+          "open": 0.9200000166893005,
+          "high": 0.9399999976158142,
+          "low": 0.7799999713897705,
+          "close": 0.9300000071525574,
+          "volume": 800400.0
+        }
+      },
       "market_cap": 76561976,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 43461976.0,
       "net_cash_m": 33.1,
@@ -259,15 +279,31 @@
       "close": 19.489999771118164,
       "pct": -1.1663263197000728,
       "volume": 1887100.0,
-      "volume_x": 1.6015513941754824,
+      "volume_x": 1.5980360525604906,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 20.0,
+          "high": 20.209999084472656,
+          "low": 19.5310001373291,
+          "close": 19.719999313354492,
+          "volume": 431200.0
+        },
+        "2026-12-28": {
+          "open": 19.65999984741211,
+          "high": 19.799999237060547,
+          "low": 18.770000457763672,
+          "close": 19.489999771118164,
+          "volume": 1887100.0
+        }
+      },
       "market_cap": 1395296000,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 15,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -114704000.0,
       "net_cash_m": 1510.0,
@@ -317,15 +353,31 @@
       "close": 1.5099999904632568,
       "pct": 0.6666660308837891,
       "volume": 398700.0,
-      "volume_x": 0.6297284917789395,
+      "volume_x": 0.6297543531552477,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 1.5199999809265137,
+          "high": 1.5449999570846558,
+          "low": 1.4850000143051147,
+          "close": 1.5,
+          "volume": 81300.0
+        },
+        "2026-12-28": {
+          "open": 1.4900000095367432,
+          "high": 1.5299999713897705,
+          "low": 1.4600000381469727,
+          "close": 1.5099999904632568,
+          "volume": 398700.0
+        }
+      },
       "market_cap": 211807136,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 14,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 51707136.0,
       "net_cash_m": 160.1,
@@ -375,15 +427,31 @@
       "close": 6.179999828338623,
       "pct": 0.16207053356609435,
       "volume": 784200.0,
-      "volume_x": 0.5262776426627153,
+      "volume_x": 0.556232936905651,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 6.139999866485596,
+          "high": 6.289999961853027,
+          "low": 6.085000038146973,
+          "close": 6.170000076293945,
+          "volume": 564800.0
+        },
+        "2026-12-28": {
+          "open": 6.079999923706055,
+          "high": 6.239999771118164,
+          "low": 6.050000190734863,
+          "close": 6.179999828338623,
+          "volume": 784200.0
+        }
+      },
       "market_cap": 517960960,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 409460960.0,
       "net_cash_m": 108.5,
@@ -433,15 +501,31 @@
       "close": 7.739999771118164,
       "pct": -0.5141444423067854,
       "volume": 1024100.0,
-      "volume_x": 1.295301071175156,
+      "volume_x": 1.2913972840430912,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 7.849999904632568,
+          "high": 7.925000190734863,
+          "low": 7.710000038146973,
+          "close": 7.78000020980835,
+          "volume": 192700.0
+        },
+        "2026-12-28": {
+          "open": 7.75,
+          "high": 7.960000038146973,
+          "low": 7.625,
+          "close": 7.739999771118164,
+          "volume": 1024100.0
+        }
+      },
       "market_cap": 756434368,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 585534368.0,
       "net_cash_m": 170.9,
@@ -491,15 +575,31 @@
       "close": 330.3500061035156,
       "pct": -1.6815458025251084,
       "volume": 306900.0,
-      "volume_x": 0.5005341314044802,
+      "volume_x": 0.5010972216779654,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 336.3999938964844,
+          "high": 341.0199890136719,
+          "low": 332.6600036621094,
+          "close": 336.0,
+          "volume": 185900.0
+        },
+        "2026-12-28": {
+          "open": 335.1199951171875,
+          "high": 339.24700927734375,
+          "low": 328.7439880371094,
+          "close": 330.3500061035156,
+          "volume": 306900.0
+        }
+      },
       "market_cap": 9233795072,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 13,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7683795072.0,
       "net_cash_m": 1550.0,
@@ -551,15 +651,31 @@
       "close": 10.859999656677246,
       "pct": 0.27700584656076277,
       "volume": 221500.0,
-      "volume_x": 0.35217985817407066,
+      "volume_x": 0.35855464437530554,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 10.510000228881836,
+          "high": 11.010000228881836,
+          "low": 10.369999885559082,
+          "close": 10.829999923706055,
+          "volume": 175300.0
+        },
+        "2026-12-28": {
+          "open": 10.760000228881836,
+          "high": 11.100000381469727,
+          "low": 10.630000114440918,
+          "close": 10.859999656677246,
+          "volume": 221500.0
+        }
+      },
       "market_cap": 324973344,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 284773344.0,
       "net_cash_m": 40.2,
@@ -611,15 +727,31 @@
       "close": 18.729999542236328,
       "pct": -1.8858072680673077,
       "volume": 959800.0,
-      "volume_x": 0.4400061797075458,
+      "volume_x": 0.5593425888855282,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 19.299999237060547,
+          "high": 19.450000762939453,
+          "low": 18.979999542236328,
+          "close": 19.09000015258789,
+          "volume": 281800.0
+        },
+        "2026-12-28": {
+          "open": 18.959999084472656,
+          "high": 19.030000686645508,
+          "low": 18.479999542236328,
+          "close": 18.729999542236328,
+          "volume": 959800.0
+        }
+      },
       "market_cap": 1313700864,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1136700864.0,
       "net_cash_m": 177.0,
@@ -634,14 +766,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.655785,
-        "low": 26.665596,
-        "high": 90.47237,
-        "median": 58.09233,
+        "mean": 56.625526,
+        "low": 26.651356,
+        "high": 90.42405,
+        "median": 58.061306,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 202.48684668806672
+        "upside_pct": 202.32529302688397
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -671,15 +803,31 @@
       "close": 10.34000015258789,
       "pct": -0.9578489637423804,
       "volume": 1490800.0,
-      "volume_x": 0.9548012901473832,
+      "volume_x": 0.9478413847080149,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 10.579999923706055,
+          "high": 10.859999656677246,
+          "low": 10.300000190734863,
+          "close": 10.4399995803833,
+          "volume": 964800.0
+        },
+        "2026-12-28": {
+          "open": 10.34000015258789,
+          "high": 10.454999923706055,
+          "low": 10.029999732971191,
+          "close": 10.34000015258789,
+          "volume": 1490800.0
+        }
+      },
       "market_cap": 534816576,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 229416576.0,
       "net_cash_m": 305.4,
@@ -731,15 +879,31 @@
       "close": 7.260000228881836,
       "pct": -4.2216319003307134,
       "volume": 1271500.0,
-      "volume_x": 1.2401550803442978,
+      "volume_x": 1.239626717831126,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 7.429999828338623,
+          "high": 7.909999847412109,
+          "low": 7.35099983215332,
+          "close": 7.579999923706055,
+          "volume": 798700.0
+        },
+        "2026-12-28": {
+          "open": 7.510000228881836,
+          "high": 7.610000133514404,
+          "low": 7.119999885559082,
+          "close": 7.260000228881836,
+          "volume": 1271500.0
+        }
+      },
       "market_cap": 471325920,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 32325920.0,
       "net_cash_m": 439.0,
@@ -791,15 +955,31 @@
       "close": 11.4399995803833,
       "pct": -0.6081724335928684,
       "volume": 2630700.0,
-      "volume_x": 0.8012119141097904,
+      "volume_x": 0.8006868856819885,
       "last_price_date": "2026-12-28",
+      "daily_bars": {
+        "2026-12-24": {
+          "open": 11.180000305175781,
+          "high": 11.970000267028809,
+          "low": 11.180000305175781,
+          "close": 11.510000228881836,
+          "volume": 2379200.0
+        },
+        "2026-12-28": {
+          "open": 11.59000015258789,
+          "high": 11.755000114440918,
+          "low": 11.305000305175781,
+          "close": 11.4399995803833,
+          "volume": 2630700.0
+        }
+      },
       "market_cap": 1621166336,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
+      "market_cap_input_as_of": "2026-12-29T12:11:24.774780+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1362166336.0,
       "net_cash_m": 259.0,
@@ -853,6 +1033,7 @@
       "volume": null,
       "volume_x": null,
       "last_price_date": null,
+      "daily_bars": {},
       "market_cap": null,
       "listing_status": "trading_ended",
       "market_cap_source": "trading_ended",
