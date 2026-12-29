@@ -1,6 +1,7 @@
 import os
 import re
 import json
+import math
 import time
 from dataclasses import dataclass
 from datetime import datetime, timezone, date
@@ -439,10 +440,18 @@ def fetch_press_items(company: dict, limit: int) -> Tuple[List[NewsItem], List[s
     return deduped[:limit], errors
 
 
+# SEC Form 8-K, accession 0001140361-26-035195, items 2.01 and 3.01.
+# Keep the issuer in the news and SEC watch list after trading ends.
+TRADING_ENDED = {"CRNX": "2026-09-01"}
+FINANCIAL_CACHE = Path("reports/quote_facts.json")
+
+
 def fetch_prices(tickers: List[str]) -> Dict[str, dict]:
     """yfinance로 최근 2개 거래일 종가/거래량을 받아서 일간 변동을 계산."""
     result: Dict[str, dict] = {}
 
+    if not tickers:
+        return result
     df = yf.download(
         tickers=" ".join(tickers),
         period="10d",
@@ -460,7 +469,7 @@ def fetch_prices(tickers: List[str]) -> Dict[str, dict]:
 
     for t in tickers:
         try:
-            f = _one_ticker_frame(t).dropna()
+            f = _one_ticker_frame(t).dropna(subset=["Close", "Volume"])
             if len(f) < 2:
                 raise RuntimeError("Not enough price rows (need >= 2 trading days).")
             last = f.iloc[-1]
@@ -468,6 +477,8 @@ def fetch_prices(tickers: List[str]) -> Dict[str, dict]:
             close = float(last["Close"])
             prev_close = float(prev["Close"])
             vol = float(last.get("Volume", float("nan")))
+            if not all(math.isfinite(v) and v > 0 for v in (close, prev_close)) or vol < 0:
+                raise ValueError("Invalid trading data")
             chg = close - prev_close
             pct = (close / prev_close - 1.0) * 100.0 if prev_close else float("nan")
 
@@ -510,8 +521,52 @@ def fetch_fundamentals(ticker: str) -> dict:
         out["recommendation_key"] = info.get("recommendationKey")
         out["recommendation_mean"] = info.get("recommendationMean")
     except Exception as e:
-        out["fund_error"] = str(e)
+        out["fund_error"] = type(e).__name__
     return out
+
+
+def valid_positive(value):
+    return type(value) in (int, float) and math.isfinite(value) and value > 0
+
+
+def quote_facts(ticker, price, cache, now):
+    """Never advance a snapshot date on a failed provider request."""
+    live = fetch_fundamentals(ticker)
+    if valid_positive(live.get("market_cap")):
+        observed = now.isoformat()
+        if valid_positive(live.get("shares_outstanding")):
+            fields = ("shares_outstanding", "avg_volume", "pt_mean", "pt_low", "pt_high",
+                      "pt_median", "pt_analysts", "recommendation_mean")
+            cache[ticker] = {"observed": observed, **{k: live[k] for k in fields if valid_positive(live.get(k))}}
+        return {**live, "source": "yahoo_info", "observed": observed}
+    snap = cache.get(ticker) or {}
+    try:
+        age = (now - datetime.fromisoformat(snap["observed"])).total_seconds()
+    except (KeyError, TypeError, ValueError):
+        age = -1
+    price_ok = valid_positive(price.get("close"))
+    # The share series is a separate Yahoo endpoint from quoteSummary.
+    try:
+        series = yf.Ticker(ticker).get_shares_full()
+        series = series.dropna().sort_index()
+        age_days = (now.date() - series.index[-1].date()).days
+        shares = int(series.iloc[-1])
+        if not (0 <= age_days <= 45 and shares > 0):
+            shares = None
+    except Exception:
+        shares = None
+    prior = snap if 0 <= age <= 7 * 86400 else {}
+    if shares:
+        source = "shares_series"
+        observed = series.index[-1].date().isoformat()
+    else:
+        source = "shares_snapshot"
+        observed = prior.get("observed")
+        shares = prior.get("shares_outstanding")
+    if not (valid_positive(shares) and price_ok):
+        return {"source": "unavailable", "fund_error": "market_cap_unavailable"}
+    return {**prior, "source": source, "observed": observed, "shares_outstanding": shares,
+            "prior_observed": prior.get("observed"), "market_cap": round(price["close"] * shares)}
 
 
 def _sec_load_ticker_cik_map() -> Dict[str, str]:
@@ -962,7 +1017,11 @@ def main() -> None:
     state.setdefault("pt_last", {})
 
     # 1) price data
-    price_map = fetch_prices(tickers)
+    now = datetime.now(timezone.utc)
+    ended = {t for t in tickers if t in TRADING_ENDED and now.date().isoformat() >= TRADING_ENDED[t]}
+    price_map = fetch_prices([t for t in tickers if t not in ended])
+    facts = json.loads(FINANCIAL_CACHE.read_text(encoding="utf-8")) if FINANCIAL_CACHE.is_file() else {}
+    latest_session = max((v.get("last_date", "") for v in price_map.values()), default="")
 
     now_kst = kst_now_str(tz_name)
     today = today_in_tz(tz_name)
@@ -997,7 +1056,13 @@ def main() -> None:
             last_dt = p.get("last_date")
 
         # --- Fundamentals ---
-        fund = fetch_fundamentals(t)
+        if t not in ended and not price_error and (
+            not last_dt or last_dt != latest_session or not 0 <= (now.date() - date.fromisoformat(last_dt)).days <= 5
+        ):
+            price_error = "Missing or stale session"
+            close = pct = vol = None
+        fund = ({"source": "trading_ended"} if t in ended else
+                quote_facts(t, {} if price_error else p, facts, now))
         mktcap = fund.get("market_cap")
         avg_vol = fund.get("avg_volume")
 
@@ -1151,7 +1216,9 @@ def main() -> None:
 
         # Key metrics
         block.append("\n#### Key Metrics")
-        if price_error:
+        if t in ended:
+            block.append(f"- **합병으로 거래 종료** ({TRADING_ENDED[t]}) · 가격 및 시가총액 산출 제외")
+        elif price_error:
             block.append(f"- ⚠️ **가격 데이터 오류:** {price_error}")
         else:
             dt_str = f" ({last_dt})" if last_dt else ""
@@ -1162,6 +1229,12 @@ def main() -> None:
                     v_line += f" (≈ `{vol_x:.2f}x` avg)"
                 block.append(v_line)
 
+        if fund["source"].startswith("shares_"):
+            block.append(f"- 시가총액은 종가와 주식 수로 계산한 추정치입니다. 주식 수 기준 {fund['observed'][:10]}")
+            if fund.get("prior_observed"):
+                block.append(f"- 목표주가와 평균 거래량은 {fund['prior_observed'][:10]} 조회 자료입니다.")
+        elif fund.get("fund_error"):
+            block.append("- ⚠️ 시가총액을 검증할 수 없습니다.")
         block.append(f"- **Market Cap**: {format_money_usd(mktcap)}")
         if ev_calc is not None:
             note = f" (calc; net cash as-of {asof})" if asof else " (calc)"
@@ -1269,6 +1342,10 @@ def main() -> None:
                 "volume_x": vol_x,
                 "last_price_date": last_dt,
                 "market_cap": mktcap,
+                "listing_status": "trading_ended" if t in ended else "active",
+                "market_cap_source": fund["source"],
+                "market_cap_input_as_of": fund.get("observed"),
+                "consensus_snapshot_as_of": fund.get("prior_observed"),
                 "enterprise_value": ev_calc if ev_calc is not None else fund.get("enterprise_value"),
                 "net_cash_m": net_cash_m,
                 "runway_months": anchors.get("runway_months"),
@@ -1306,6 +1383,7 @@ def main() -> None:
                 },
                 "errors": {
                     "price_error": price_error,
+                    "fund_error": fund.get("fund_error"),
                     "press_errors": press_errors,
                     "sec_error": sec_error,
                 },
@@ -1325,7 +1403,7 @@ def main() -> None:
         # --- Store last-known price target snapshot ---
         try:
             state.setdefault("pt_last", {})
-            if any(x is not None for x in [pt_mean, pt_high, pt_low, pt_median, pt_n]):
+            if fund["source"] == "yahoo_info" and any(x is not None for x in [pt_mean, pt_high, pt_low, pt_median, pt_n]):
                 state["pt_last"][t] = {
                     "mean": pt_mean,
                     "high": pt_high,
@@ -1350,6 +1428,12 @@ def main() -> None:
 
     # Dashboard table
     lines.append("### Dashboard")
+    estimated = sum(c["market_cap_source"].startswith("shares_") for c in company_payloads)
+    if estimated:
+        lines.append(f"시총 추정 {estimated}건 · 주식 수 및 컨센서스 기준일은 종목별 상세 참조")
+    if ended:
+        lines.append("거래 종료로 시세 제외 · " + ", ".join(sorted(ended)))
+    lines.append("")
     if pt_show_dashboard:
         lines.append("| Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |")
         lines.append("|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|")
@@ -1401,6 +1485,7 @@ def main() -> None:
 
     written = {}
     if save_repo_outputs:
+        atomic_write_text(FINANCIAL_CACHE, json.dumps(facts, indent=2, sort_keys=True, allow_nan=False) + "\n")
         written = write_repo_outputs(payload, report_md, pulse_md, tz_name, storage_cfg)
         payload.setdefault("meta", {})["written_files"] = written
         state["last_written_files"] = written
@@ -1411,14 +1496,19 @@ def main() -> None:
             post_report_to_discussions(state, report_md)
             discussion_status = "posted"
         except Exception as e:
-            discussion_status = f"failed: {e}"
-            print(f"WARNING: discussion posting failed, but repo outputs were saved. -> {e}")
+            discussion_status = "failed"
+            print("WARNING: discussion posting failed", type(e).__name__)
 
     state["last_discussion_status"] = discussion_status
 
     # Save state
     save_state(state_path, state)
 
+    bad = sum(bool(c["errors"].get("price_error") or c["errors"].get("fund_error"))
+              for c in company_payloads if c["listing_status"] == "active")
+    print(f"Quote audit: {len(tickers)-len(ended)} active, {estimated} estimated, {bad} incomplete")
+    if bad or discussion_status == "failed":
+        raise SystemExit("Report requires review")
     print(f"DONE. Repo outputs saved. Discussion status: {discussion_status}")
 
 
