@@ -37,6 +37,22 @@ class QuoteTests(unittest.TestCase):
         self.assertIn("fund_error", self.facts(1, None))
         self.assertIn("fund_error", self.facts(1, float("nan")))
 
+    @patch.object(monitor, "parse_globenewswire_page", side_effect=RuntimeError("403"))
+    @patch.object(monitor.yf, "Ticker")
+    def test_press_new_source_skips_old_articles(self, provider, _):
+        provider.return_value.get_news.return_value = [
+            {"content": {"title": day, "pubDate": day + "T12:00:00Z",
+                         "canonicalUrl": {"url": "https://example.org/" + day}}}
+            for day in ("2026-01-01", "2026-01-02")
+        ]
+        items, issues = monitor.fetch_press_items({
+            "ticker": "DEMO", "sources": [{"type": "globenewswire_keyword", "url": "https://example.org"}]
+        }, 8)
+        self.assertEqual(len(items), 2)
+        self.assertEqual(issues, ["globenewswire_keyword 403"])
+        recent = monitor.fresh_press(items, set(), "2026-01-02T10:00:00+00:00")
+        self.assertEqual([item.title for item in recent], ["2026-01-02"])
+
 
 if __name__ == "__main__":
     unittest.main()

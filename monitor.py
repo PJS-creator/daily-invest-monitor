@@ -401,6 +401,38 @@ def parse_generic_html_news(url: str, limit: int = 8) -> List[NewsItem]:
     return items
 
 
+def syndicated_releases(ticker, limit):
+    entries = yf.Ticker(ticker).get_news(count=limit, tab="press releases")
+    items = []
+    for entry in entries:
+        content = entry.get("content") or {}
+        link = (content.get("canonicalUrl") or {}).get("url", "")
+        title = (content.get("title") or "").strip()
+        stamp = content.get("pubDate")
+        if not title or not link.startswith("https://") or not stamp:
+            continue
+        try:
+            issued = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if issued.tzinfo and issued <= datetime.now(timezone.utc):
+            items.append(NewsItem(title=title, url=link, date_text=issued.isoformat(), source="Yahoo Finance PR"))
+    return items
+
+
+def fresh_press(items, seen, last_run):
+    result = []
+    for item in items:
+        if item.url in seen:
+            continue
+        # Do not replay years of syndicated releases when the provider switches.
+        if item.source == "Yahoo Finance PR" and last_run:
+            if datetime.fromisoformat(item.date_text) <= datetime.fromisoformat(last_run):
+                continue
+        result.append(item)
+    return result
+
+
 def fetch_press_items(company: dict, limit: int) -> Tuple[List[NewsItem], List[str]]:
     """company.sources에 정의된 모든 소스에서 item을 모아 dedupe 후 반환."""
     errors: List[str] = []
@@ -426,18 +458,29 @@ def fetch_press_items(company: dict, limit: int) -> Tuple[List[NewsItem], List[s
 
             all_items.extend(items)
         except Exception as e:
-            errors.append(f"{stype} {url} -> {e}")
+            code = re.search(r"\b[45]\d\d\b", str(e))
+            errors.append(f"{stype} {code[0] if code else type(e).__name__}")
+
+    if any(err.startswith("globenewswire_") for err in errors):
+        try:
+            all_items.extend(syndicated_releases(company["ticker"], limit))
+        except Exception as e:
+            errors.append(f"syndicated_press {type(e).__name__}")
 
     # dedupe by URL (preserve order)
     deduped: List[NewsItem] = []
     seen = set()
+    titles = set()
     for it in all_items:
-        if it.url in seen:
+        normalized = " ".join(it.title.casefold().split())
+        if it.url in seen or normalized in titles:
             continue
         deduped.append(it)
         seen.add(it.url)
+        titles.add(normalized)
 
-    return deduped[:limit], errors
+    # Keep RSS coverage even if the alternate provider has a full page.
+    return deduped[:limit * 2], errors
 
 
 # SEC Form 8-K, accession 0001140361-26-035195, items 2.01 and 3.01.
@@ -1138,7 +1181,7 @@ def main() -> None:
         # --- Press releases ---
         press_items, press_errors = fetch_press_items(c, limit=max_news)
         seen_urls = set(state["press_seen"].get(t, []))
-        new_press = [it for it in press_items if it.url not in seen_urls]
+        new_press = fresh_press(press_items, seen_urls, state.get("last_run"))
         total_new_press += len(new_press)
 
         # --- SEC ---
@@ -1322,6 +1365,8 @@ def main() -> None:
 
         # Debug errors
         if press_errors:
+            if any(it.source == "Yahoo Finance PR" for it in press_items):
+                block.append("- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.")
             block.append("\n<details><summary>DEBUG(Press source errors)</summary>")
             for err in press_errors[:5]:
                 block.append(f"- {err}")
@@ -1344,6 +1389,9 @@ def main() -> None:
                 "market_cap": mktcap,
                 "listing_status": "trading_ended" if t in ended else "active",
                 "market_cap_source": fund["source"],
+                "press_observed": len(press_items),
+                "press_syndicated": sum(it.source == "Yahoo Finance PR" for it in press_items),
+                "sec_observed": len(sec_items),
                 "market_cap_input_as_of": fund.get("observed"),
                 "consensus_snapshot_as_of": fund.get("prior_observed"),
                 "enterprise_value": ev_calc if ev_calc is not None else fund.get("enterprise_value"),
