@@ -14,6 +14,8 @@ import feedparser
 import yaml
 import yfinance as yf
 import pandas as pd
+from email.utils import parsedate_to_datetime
+import exchange_calendars as xc
 from bs4 import BeautifulSoup
 from dateutil import tz
 
@@ -139,17 +141,37 @@ def http_get(url: str, timeout: Optional[Tuple[int, int]] = None) -> requests.Re
 
     last_exc = None
     for i in range(3):
+        resp = None
         try:
             resp = SESSION.get(url, headers=HEADERS, timeout=timeout)
 
+            if resp.status_code in (401, 403, 404):
+                raise PermissionError(f"HTTP {resp.status_code}")
             # transient status → retry
             if resp.status_code in (429, 500, 502, 503, 504):
                 raise RuntimeError(f"HTTP {resp.status_code}")
 
+            resp.raise_for_status()
             return resp
+        except PermissionError:
+            raise
         except Exception as e:
             last_exc = e
-            time.sleep(1 + i)  # 1s, 2s, 3s
+            if i == 2:
+                break
+            delay = 2 ** i
+            if resp is not None:
+                raw = resp.headers.get("Retry-After", "")
+                if raw:
+                    try:
+                        wait = float(raw) if raw.isdigit() else (
+                            parsedate_to_datetime(raw) - datetime.now(timezone.utc)).total_seconds()
+                        delay = max(delay, wait)
+                    except (ValueError, TypeError, OverflowError):
+                        break
+            if delay > 4:
+                break
+            time.sleep(delay)
 
     raise last_exc
 
@@ -461,7 +483,7 @@ def fetch_press_items(company: dict, limit: int) -> Tuple[List[NewsItem], List[s
             code = re.search(r"\b[45]\d\d\b", str(e))
             errors.append(f"{stype} {code[0] if code else type(e).__name__}")
 
-    if any(err.startswith("globenewswire_") for err in errors):
+    if not all_items or any(err.startswith("globenewswire_") for err in errors):
         try:
             all_items.extend(syndicated_releases(company["ticker"], limit))
         except Exception as e:
@@ -489,12 +511,34 @@ TRADING_ENDED = {"CRNX": "2026-09-01"}
 FINANCIAL_CACHE = Path("reports/quote_facts.json")
 
 
-def fetch_prices(tickers: List[str]) -> Dict[str, dict]:
+def sessions(now):
+    if now.tzinfo is None:
+        raise ValueError("Expected aware timestamp")
+    schedule = xc.get_calendar("XNYS").schedule
+    instant = pd.Timestamp(now).tz_convert("UTC")
+    if instant > schedule.close.iloc[-1]:
+        raise RuntimeError("Trading calendar out of range")
+    closed = schedule[schedule.close <= instant].index
+    if len(closed) < 2:
+        raise RuntimeError("Incomplete exchange calendar")
+    return tuple(closed[-2:].strftime("%Y-%m-%d"))
+
+
+def checked_bar(row):
+    o, h, l, c, v = (float(row[k]) for k in ("Open", "High", "Low", "Close", "Volume"))
+    if not all(math.isfinite(x) and x > 0 for x in (o, h, l, c, v)) or not (
+            l <= min(o, c) <= max(o, c) <= h):
+        raise ValueError("Invalid OHLCV")
+    return dict(open=o, high=h, low=l, close=c, volume=v)
+
+
+def fetch_prices(tickers: List[str], pair=None) -> Dict[str, dict]:
     """yfinance로 최근 2개 거래일 종가/거래량을 받아서 일간 변동을 계산."""
     result: Dict[str, dict] = {}
 
     if not tickers:
         return result
+    pair = pair or sessions(datetime.now(timezone.utc))
     df = yf.download(
         tickers=" ".join(tickers),
         period="10d",
@@ -513,8 +557,10 @@ def fetch_prices(tickers: List[str]) -> Dict[str, dict]:
     for t in tickers:
         try:
             f = _one_ticker_frame(t).dropna(subset=["Close", "Volume"])
-            if len(f) < 2:
+            f = f[f.index.strftime("%Y-%m-%d").isin(pair)]
+            if tuple(f.index.strftime("%Y-%m-%d")) != pair:
                 raise RuntimeError("Not enough price rows (need >= 2 trading days).")
+            bars = [checked_bar(row) for _, row in f.iterrows()]
             last = f.iloc[-1]
             prev = f.iloc[-2]
             close = float(last["Close"])
@@ -532,6 +578,7 @@ def fetch_prices(tickers: List[str]) -> Dict[str, dict]:
                 "pct": pct,
                 "volume": vol,
                 "last_date": str(f.index[-1].date()),
+                "daily_bars": dict(zip(pair, bars)),
             }
         except Exception as e:
             result[t] = {"error": str(e)}
@@ -644,6 +691,22 @@ def sec_fetch_atom_by_ticker(ticker: str, limit: int = 6) -> List[NewsItem]:
     atom_url = f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}&count=40&output=atom"
     feed = feedparser.parse(atom_url, request_headers={"User-Agent": SEC_UA})
 
+    if getattr(feed, "status", 200) != 200 or not feed.entries:
+        if getattr(feed, "status", 200) in (401, 403, 429):
+            raise RuntimeError("SEC access unavailable")
+        # Same issuer, SEC submissions alternative when Atom is unavailable.
+        r = requests.get(f"https://data.sec.gov/submissions/CIK{cik}.json",
+                         headers={"User-Agent": SEC_UA}, timeout=(5, 10))
+        r.raise_for_status()
+        data = r.json()
+        if int(data["cik"]) != int(cik):
+            raise ValueError("Unexpected issuer")
+        filings = data["filings"]["recent"]
+        return [NewsItem(title=kind + " " + accession,
+                         url=f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession.replace('-', '')}/{accession}-index.htm",
+                         date_text=day, source="SEC submissions")
+                for kind, accession, day in list(zip(filings["form"], filings["accessionNumber"],
+                                                     filings["filingDate"]))[:limit]]
     items: List[NewsItem] = []
     for entry in feed.entries[:limit]:
         title = entry.get("title", "").strip()
@@ -874,12 +937,22 @@ def post_report_to_discussions(state: dict, report_md: str) -> None:
     category = (os.getenv("DISCUSSION_CATEGORY") or "General").strip()
 
     discussion_id = ensure_daily_discussion(state, title=title, category_name=category)
-    comment_url = add_discussion_comment(discussion_id, report_md)
+    def present():
+        query = """query($id:ID!) { node(id:$id) { ... on Discussion {
+          comments(last:12) { nodes { body } } } } }"""
+        data = github_graphql(query, {"id": discussion_id})
+        bodies = data["node"]["comments"]["nodes"]
+        return any(row["body"].replace("\r\n", "\n").strip() == report_md.strip() for row in bodies)
 
-    if comment_url:
-        print(f"Posted comment: {comment_url}")
-    else:
-        print("Posted comment.")
+    if not present():
+        try:
+            add_discussion_comment(discussion_id, report_md)
+        except Exception:
+            if not present():
+                raise RuntimeError("Discussion delivery unconfirmed") from None
+        if not present():
+            raise RuntimeError("Discussion body readback failed")
+    print("Discussion body verified")
 
 
 def choose_overall_judgement(alert_tickers: List[str], total_new_press: int, total_new_sec: int) -> str:
@@ -1024,6 +1097,34 @@ def write_repo_outputs(payload: dict, report_md: str, pulse_md: str, tz_name: st
 # ------------------------
 
 
+def verify_payload(payload, tickers, pair):
+    rows = payload["companies"]
+    if not tickers or len(rows) != len(set(tickers)) or set(tickers) != {r["ticker"] for r in rows}:
+        raise ValueError("Company coverage")
+    failures = 0
+    for row in rows:
+        active = row["listing_status"] == "active"
+        if not active and row["ticker"] not in TRADING_ENDED:
+            raise ValueError("Unknown listing exclusion")
+        if active:
+            bars = row["daily_bars"]
+            if (row["errors"]["price_error"] or row["errors"]["fund_error"] or
+                    row["last_price_date"] != pair[-1] or tuple(bars) != pair or
+                    not valid_positive(row["market_cap"])):
+                failures += 1
+                continue
+            previous, current = (bars[d] for d in pair)
+            if any(checked_bar({k.title(): v for k, v in b.items()}) != b for b in (previous, current)):
+                raise ValueError("Bar readback")
+            if (current["close"] != row["close"] or current["volume"] != row["volume"] or
+                    not math.isclose((current["close"] / previous["close"] - 1) * 100, row["pct"], abs_tol=1e-8)):
+                failures += 1
+        if not row["press_observed"] or row["errors"]["sec_error"] or (active and not row["sec_observed"]):
+            failures += 1
+    if failures:
+        raise ValueError(f"Unconfirmed source groups: {failures}")
+
+
 def main() -> None:
     cfg = load_yaml("config.yaml")
     tz_name = cfg.get("timezone") or "Asia/Seoul"
@@ -1062,9 +1163,18 @@ def main() -> None:
     # 1) price data
     now = datetime.now(timezone.utc)
     ended = {t for t in tickers if t in TRADING_ENDED and now.date().isoformat() >= TRADING_ENDED[t]}
-    price_map = fetch_prices([t for t in tickers if t not in ended])
+    pair = sessions(now)
+    active = [t for t in tickers if t not in ended]
+    try:
+        price_map = fetch_prices(active, pair)
+    except Exception:
+        price_map = {}
+    retry = [t for t in active if not price_map.get(t, {}).get("daily_bars")]
+    if retry:
+        time.sleep(2)
+        price_map.update(fetch_prices(retry, pair))
     facts = json.loads(FINANCIAL_CACHE.read_text(encoding="utf-8")) if FINANCIAL_CACHE.is_file() else {}
-    latest_session = max((v.get("last_date", "") for v in price_map.values()), default="")
+    latest_session = pair[-1]
 
     now_kst = kst_now_str(tz_name)
     today = today_in_tz(tz_name)
@@ -1100,7 +1210,7 @@ def main() -> None:
 
         # --- Fundamentals ---
         if t not in ended and not price_error and (
-            not last_dt or last_dt != latest_session or not 0 <= (now.date() - date.fromisoformat(last_dt)).days <= 5
+            not last_dt or last_dt != latest_session or tuple(p.get("daily_bars", {})) != pair
         ):
             price_error = "Missing or stale session"
             close = pct = vol = None
@@ -1181,7 +1291,12 @@ def main() -> None:
         # --- Press releases ---
         press_items, press_errors = fetch_press_items(c, limit=max_news)
         seen_urls = set(state["press_seen"].get(t, []))
-        new_press = fresh_press(press_items, seen_urls, state.get("last_run"))
+        cursors = state.setdefault("press_through", {})
+        if t not in cursors:
+            cursors[t] = state.get("last_run")
+        new_press = fresh_press(press_items, seen_urls, cursors[t])
+        if press_items and (not press_errors or any(it.source == "Yahoo Finance PR" for it in press_items)):
+            cursors[t] = now.isoformat()
         total_new_press += len(new_press)
 
         # --- SEC ---
@@ -1386,6 +1501,7 @@ def main() -> None:
                 "volume": vol,
                 "volume_x": vol_x,
                 "last_price_date": last_dt,
+                "daily_bars": p.get("daily_bars", {}),
                 "market_cap": mktcap,
                 "listing_status": "trading_ended" if t in ended else "active",
                 "market_cap_source": fund["source"],
@@ -1514,6 +1630,7 @@ def main() -> None:
     payload = {
         "meta": {
             "generated_at_local": now_kst,
+            "expected_sessions": list(pair),
             "generated_at_utc": datetime.now(timezone.utc).isoformat(),
             "timezone": tz_name,
             "repository": os.getenv("GITHUB_REPOSITORY"),
@@ -1529,12 +1646,24 @@ def main() -> None:
         "companies": company_payloads,
     }
 
+    verify_payload(payload, tickers, pair)
+    fallback = sum(bool(c["errors"]["press_errors"]) for c in company_payloads)
+    if fallback:
+        print(f"::warning::PR secondary coverage in use for {fallback} companies")
     pulse_md = render_pulse_report(payload)
 
     written = {}
     if save_repo_outputs:
         atomic_write_text(FINANCIAL_CACHE, json.dumps(facts, indent=2, sort_keys=True, allow_nan=False) + "\n")
         written = write_repo_outputs(payload, report_md, pulse_md, tz_name, storage_cfg)
+        for name, path in written.items():
+            saved = Path(path).read_text(encoding="utf-8")
+            if name.endswith("_json"):
+                verify_payload(json.loads(saved), tickers, pair)
+                if json.loads(saved) != json.loads(json.dumps(payload, allow_nan=False)):
+                    raise RuntimeError("Report JSON differs")
+            if name.endswith(("_md", "_pulse")) and saved != (pulse_md if name.endswith("_pulse") else report_md):
+                raise RuntimeError("Report readback mismatch")
         payload.setdefault("meta", {})["written_files"] = written
         state["last_written_files"] = written
 
@@ -1549,8 +1678,15 @@ def main() -> None:
 
     state["last_discussion_status"] = discussion_status
 
-    # Save state
+    # Commit the news cursors only with a verified publication.
+    if discussion_status == "failed":
+        raise SystemExit("Publication not acknowledged")
+    state["verification"] = {"session": latest_session, "companies": len(tickers),
+                             "prices": len(active), "press_secondary": fallback,
+                             "body_readback": discussion_status == "posted"}
     save_state(state_path, state)
+    if load_state(state_path)["verification"] != state["verification"]:
+        raise RuntimeError("State readback mismatch")
 
     bad = sum(bool(c["errors"].get("price_error") or c["errors"].get("fund_error"))
               for c in company_payloads if c["listing_status"] == "active")

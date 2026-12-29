@@ -10,7 +10,7 @@ on:
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -28,7 +28,25 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Read the current checkpoint after acquiring the workflow lock
+        id: last
+        run: |
+          git fetch origin "$GITHUB_REF_NAME"
+          git merge --ff-only FETCH_HEAD
+          python3 - <<'PY'
+          from datetime import datetime, timezone
+          import os, json, pathlib
+          state = pathlib.Path('data/state.json')
+          data = json.loads(state.read_text()) if state.exists() else {}
+          last = data.get('last_run')
+          recent = last and 0 <= (datetime.now(timezone.utc)-datetime.fromisoformat(last)).total_seconds() < 1200
+          if recent and data.get('verification', {}).get('body_readback'):
+              with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+                  print('skip=yes', file=out)
+          PY
+
       - name: Set up Python
+        if: steps.last.outputs.skip != 'yes'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -36,11 +54,13 @@ jobs:
           cache-dependency-path: requirements.txt
 
       - name: Install dependencies
+        if: steps.last.outputs.skip != 'yes'
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
       - name: Ensure folders exist
+        if: steps.last.outputs.skip != 'yes'
         run: |
           mkdir -p data reports .github/workflows
           if [ ! -f data/state.json ]; then
@@ -55,6 +75,7 @@ jobs:
           fi
 
       - name: Run monitor
+        if: steps.last.outputs.skip != 'yes'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
@@ -62,10 +83,15 @@ jobs:
           DISCUSSION_CATEGORY: "General"
           POST_TO_DISCUSSIONS: "true"
         run: |
-          python monitor.py
+          # Retry only a collection failure before publication / file changes.
+          python monitor.py || {
+            test -z "$(git status --porcelain -- data/state.json reports/)" || exit 1
+            sleep 8
+            python monitor.py
+          }
 
       - name: Commit generated outputs
-        if: always()
+        if: success() && steps.last.outputs.skip != 'yes'
         run: |
           CHANGED="$(git status --porcelain -- data/state.json reports/)"
           if [ -z "$CHANGED" ]; then
@@ -75,16 +101,19 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git diff --check -- data/state.json
           git add data/state.json reports/
-          git commit -m "Update monitor outputs [skip ci]" || exit 0
-          git push
+          git commit -m "Update monitor outputs [skip ci]"
+          git push origin "HEAD:$GITHUB_REF_NAME" || git push origin "HEAD:$GITHUB_REF_NAME"
+          git fetch origin "$GITHUB_REF_NAME"
+          git diff --exit-code --quiet HEAD FETCH_HEAD -- reports/ data/state.json
 
       - name: Upload generated outputs (optional backup)
-        if: always()
+        if: failure() && steps.last.outputs.skip != 'yes'
         uses: actions/upload-artifact@v4
         with:
-          name: monitor-reports-${{ github.run_id }}
+          name: monitor-reports-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 3
           path: |
             reports/
             data/state.json
