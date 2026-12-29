@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-29 20:03:43 KST",
-    "generated_at_utc": "2026-12-29T11:04:25.173424+00:00",
+    "generated_at_local": "2026-12-29 20:09:27 KST",
+    "generated_at_utc": "2026-12-29T11:09:49.368940+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -122,8 +122,8 @@
       "ticker": "QURE",
       "close": 18.729999542236328,
       "pct": -1.8858072680673077,
-      "pt": 56.619484,
-      "pt_upside": 202.29303461712598,
+      "pt": 56.655785,
+      "pt_upside": 202.48684668806672,
       "mktcap": "$1.31B",
       "ev": "$1.14B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -206,7 +206,10 @@
       "market_cap": 76561976,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 43461976.0,
       "net_cash_m": 33.1,
@@ -245,7 +248,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Equillium?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -261,7 +264,10 @@
       "market_cap": 1395296000,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 15,
+      "press_syndicated": 7,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -114704000.0,
       "net_cash_m": 1510.0,
@@ -300,7 +306,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Structure%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -316,7 +322,10 @@
       "market_cap": 211807136,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 14,
+      "press_syndicated": 7,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 51707136.0,
       "net_cash_m": 160.1,
@@ -355,7 +364,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Inhibikase?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -371,7 +380,10 @@
       "market_cap": 517960960,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 409460960.0,
       "net_cash_m": 108.5,
@@ -410,7 +422,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Immix%20Biopharma?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -426,7 +438,10 @@
       "market_cap": 756434368,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 585534368.0,
       "net_cash_m": 170.9,
@@ -465,7 +480,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/MeiraGTx?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -481,7 +496,10 @@
       "market_cap": 9233795072,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 13,
+      "press_syndicated": 7,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7683795072.0,
       "net_cash_m": 1550.0,
@@ -522,7 +540,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Praxis%20Precision%20Medicines?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -538,7 +556,10 @@
       "market_cap": 324973344,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 284773344.0,
       "net_cash_m": 40.2,
@@ -579,7 +600,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Q32%20Bio?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -595,7 +616,10 @@
       "market_cap": 1313700864,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1136700864.0,
       "net_cash_m": 177.0,
@@ -610,14 +634,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.619484,
-        "low": 26.648512,
-        "high": 90.4144,
-        "median": 58.05511,
+        "mean": 56.655785,
+        "low": 26.665596,
+        "high": 90.47237,
+        "median": 58.09233,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 202.29303461712598
+        "upside_pct": 202.48684668806672
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -636,7 +660,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/uniQure?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -652,7 +676,10 @@
       "market_cap": 534816576,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 229416576.0,
       "net_cash_m": 305.4,
@@ -693,7 +720,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/ArriVent?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -709,7 +736,10 @@
       "market_cap": 471325920,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 32325920.0,
       "net_cash_m": 439.0,
@@ -750,7 +780,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Cullinan%20Therapeutics?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -766,7 +796,10 @@
       "market_cap": 1621166336,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "market_cap_input_as_of": "2026-12-29T11:03:42.794949+00:00",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-29T11:09:26.466077+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1362166336.0,
       "net_cash_m": 259.0,
@@ -807,7 +840,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Compass%20Pathways?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
@@ -823,6 +856,9 @@
       "market_cap": null,
       "listing_status": "trading_ended",
       "market_cap_source": "trading_ended",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 0,
       "market_cap_input_as_of": null,
       "consensus_snapshot_as_of": null,
       "enterprise_value": null,
@@ -864,7 +900,7 @@
         "price_error": null,
         "fund_error": null,
         "press_errors": [
-          "globenewswire_keyword https://www.globenewswire.com/en/search/keyword/Crinetics%20Pharmaceuticals?pageSize=10 -> GlobeNewswire fetch failed: 403"
+          "globenewswire_keyword 403"
         ],
         "sec_error": null
       }
