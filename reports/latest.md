@@ -1,4 +1,4 @@
-## Daily Report (2026-12-30 12:37:39 KST)
+## Daily Report (2026-12-30 18:00:54 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -14,7 +14,7 @@
 | MGTX | 7.63 | -1.42% | 27.62 | +262.06% | $745.7M | $574.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
 | PRAX | 324.71 | -1.71% | 671.45 | +106.79% | $9.08B | $7.53B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 10.11 | -6.86% | 39.67 | +292.16% | $302.7M | $262.5M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 18.63 | -0.53% | 56.33 | +202.37% | $1.31B | $1.13B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| QURE | 18.63 | -0.53% | 56.26 | +202.01% | $1.31B | $1.13B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 10.26 | -0.77% | 25.89 | +152.33% | $530.7M | $225.3M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 7.23 | -0.41% | 31.90 | +341.22% | $469.4M | $30.4M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 11.20 | -2.10% | 23.44 | +109.33% | $1.59B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
@@ -301,8 +301,8 @@
 - **Volume**: `1,166,300` (≈ `0.68x` avg)
 - **Market Cap**: $1.31B
 - **EV**: $1.13B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.33` (low `26.51` / high `89.95`; n=11)
-  - Upside to PT (mean): `+202.4%`
+- **Price Target (consensus)**: mean `56.26` (low `26.48` / high `89.85`; n=11)
+  - Upside to PT (mean): `+202.0%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
