@@ -1,0 +1,1090 @@
+{
+  "meta": {
+    "generated_at_local": "2026-12-30 12:37:39 KST",
+    "expected_sessions": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "generated_at_utc": "2026-12-30T03:38:06.908096+00:00",
+    "timezone": "Asia/Seoul",
+    "repository": "PJS-creator/daily-invest-monitor",
+    "ref_name": "main"
+  },
+  "summary": {
+    "total_new_press": 0,
+    "total_new_sec": 0,
+    "alert_tickers": [],
+    "overall_judgement": "감시만"
+  },
+  "dashboard": [
+    {
+      "ticker": "EQ",
+      "close": 0.949999988079071,
+      "pct": 2.150535566956502,
+      "pt": 8.875,
+      "pt_upside": 834.2105380385868,
+      "mktcap": "$78.5M",
+      "ev": "$45.4M",
+      "net_cash": "$33.1M (2025-09-30)",
+      "runway": "15.2m",
+      "next": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "GPCR",
+      "close": 19.290000915527344,
+      "pct": -1.026161405538828,
+      "pt": 102.69231,
+      "pt_upside": 432.3603168797083,
+      "mktcap": "$1.38B",
+      "ev": "-$129.0M",
+      "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
+      "runway": "-",
+      "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "IKT",
+      "close": 1.4500000476837158,
+      "pct": -3.9735061694360363,
+      "pt": 5.55,
+      "pt_upside": 282.7586081025154,
+      "mktcap": "$203.4M",
+      "ev": "$43.3M",
+      "net_cash": "$160.1M (2025-09-30 + Nov-2025 offering (pro forma est.))",
+      "runway": "71.0m",
+      "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "IMMX",
+      "close": 6.050000190734863,
+      "pct": -2.1035540649635864,
+      "pt": 23.58889,
+      "pt_upside": 289.8989959723419,
+      "mktcap": "$507.1M",
+      "ev": "$398.6M",
+      "net_cash": "$108.5M (Sep-2025 + Dec-2025 offering (pro forma))",
+      "runway": "76.0m",
+      "next": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "MGTX",
+      "close": 7.630000114440918,
+      "pct": -1.4211842368227257,
+      "pt": 27.625,
+      "pt_upside": 262.0576616731047,
+      "mktcap": "$745.7M",
+      "ev": "$574.8M",
+      "net_cash": "$170.9M (2025 Q3 (pro forma))",
+      "runway": "21.4m",
+      "next": "2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "PRAX",
+      "close": 324.7099914550781,
+      "pct": -1.707284560082678,
+      "pt": 671.4545,
+      "pt_upside": 106.78590670742949,
+      "mktcap": "$9.08B",
+      "ev": "$7.53B",
+      "net_cash": "$1.55B ((pro forma))",
+      "runway": "31.0m",
+      "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "QTTB",
+      "close": 10.114999771118164,
+      "pct": -6.860035995498592,
+      "pt": 39.66667,
+      "pt_upside": 292.1569045731678,
+      "mktcap": "$302.7M",
+      "ev": "$262.5M",
+      "net_cash": "$40.2M ((pro forma est.))",
+      "runway": "13.2m",
+      "next": "mid-2026: SIGNAL-AA Part B topline (W36, open-label)",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "QURE",
+      "close": 18.6299991607666,
+      "pct": -0.5339048794113621,
+      "pt": 56.330696,
+      "pt_upside": 202.36553160253638,
+      "mktcap": "$1.31B",
+      "ev": "$1.13B",
+      "net_cash": "$177.0M (2025-09-30)",
+      "runway": "15.9m",
+      "next": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "AVBP",
+      "close": 10.260000228881836,
+      "pct": -0.7736936414457607,
+      "pt": 25.88889,
+      "pt_upside": 152.32835694411526,
+      "mktcap": "$530.7M",
+      "ev": "$225.3M",
+      "net_cash": "$305.4M (2025-09-30)",
+      "runway": "21.2m",
+      "next": "early-2026: FURVENT Phase 3 topline",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "CGEM",
+      "close": 7.230000019073486,
+      "pct": -0.4132260173905,
+      "pt": 31.9,
+      "pt_upside": 341.2171495967428,
+      "mktcap": "$469.4M",
+      "ev": "$30.4M",
+      "net_cash": "$439.0M ((net cash as of latest filings))",
+      "runway": "-",
+      "next": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "CMPS",
+      "close": 11.199999809265137,
+      "pct": -2.0979001741372683,
+      "pt": 23.44444,
+      "pt_upside": 109.32536070764681,
+      "mktcap": "$1.59B",
+      "ev": "$1.33B",
+      "net_cash": "$259.0M ((pro forma))",
+      "runway": "19.5m",
+      "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    },
+    {
+      "ticker": "CRNX",
+      "close": null,
+      "pct": null,
+      "pt": null,
+      "pt_upside": null,
+      "mktcap": "-",
+      "ev": "-",
+      "net_cash": "$1.35B (2025-09-30)",
+      "runway": "43.0m",
+      "next": "2026: PALSONIFY quarterly sales / net product revenue updates",
+      "new_pr": 0,
+      "new_sec": 0,
+      "alert": "-"
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "EQ",
+      "name": "Equillium",
+      "close": 0.949999988079071,
+      "pct": 2.150535566956502,
+      "volume": 651700.0,
+      "volume_x": 1.158229794070759,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 0.9200000166893005,
+          "high": 0.9399999976158142,
+          "low": 0.7799999713897705,
+          "close": 0.9300000071525574,
+          "volume": 800400.0
+        },
+        "2026-12-29": {
+          "open": 0.9300000071525574,
+          "high": 0.9800000190734863,
+          "low": 0.8600000143051147,
+          "close": 0.949999988079071,
+          "volume": 651700.0
+        }
+      },
+      "market_cap": 78529536,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 45429536.0,
+      "net_cash_m": 33.1,
+      "runway_months": 15.2,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start",
+      "checklist": [],
+      "price_target": {
+        "mean": 8.875,
+        "low": 4.0,
+        "high": 20.0,
+        "median": 7.0,
+        "analyst_count": 8,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 834.2105380385868
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 33.1,
+        "burn_m_per_month": 2.2,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 15.2,
+        "buyout_per_share": {
+          "bear": 0.52,
+          "base": 1.56,
+          "bull": 4.99
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "GPCR",
+      "name": "Structure Therapeutics",
+      "close": 19.290000915527344,
+      "pct": -1.026161405538828,
+      "volume": 2257600.0,
+      "volume_x": 1.9117832612265186,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 19.65999984741211,
+          "high": 19.799999237060547,
+          "low": 18.770000457763672,
+          "close": 19.489999771118164,
+          "volume": 1887100.0
+        },
+        "2026-12-29": {
+          "open": 19.510000228881836,
+          "high": 19.790000915527344,
+          "low": 18.666000366210938,
+          "close": 19.290000915527344,
+          "volume": 2257600.0
+        }
+      },
+      "market_cap": 1380977920,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 15,
+      "press_syndicated": 7,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": -129022080.0,
+      "net_cash_m": 1510.0,
+      "runway_months": null,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
+      "checklist": [],
+      "price_target": {
+        "mean": 102.69231,
+        "low": 70.0,
+        "high": 140.0,
+        "median": 101.0,
+        "analyst_count": 13,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.33333,
+        "upside_pct": 432.3603168797083
+      },
+      "anchors": {
+        "as_of": "2025-09-30 (pro forma incl. Dec-2025 offering)",
+        "net_cash_m": 1510.0,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": 53.0,
+        "burn_m_per_year": null,
+        "runway_months": null,
+        "buyout_per_share": {
+          "bear": 42.88,
+          "base": 106.51,
+          "bull": 336.75
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "IKT",
+      "name": "Inhibikase Therapeutics",
+      "close": 1.4500000476837158,
+      "pct": -3.9735061694360363,
+      "volume": 562400.0,
+      "volume_x": 0.8883216659506179,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 1.4900000095367432,
+          "high": 1.5299999713897705,
+          "low": 1.4600000381469727,
+          "close": 1.5099999904632568,
+          "volume": 398700.0
+        },
+        "2026-12-29": {
+          "open": 1.5,
+          "high": 1.6100000143051147,
+          "low": 1.440000057220459,
+          "close": 1.4500000476837158,
+          "volume": 562400.0
+        }
+      },
+      "market_cap": 203390976,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 14,
+      "press_syndicated": 7,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 43290976.0,
+      "net_cash_m": 160.1,
+      "runway_months": 71.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
+      "checklist": [],
+      "price_target": {
+        "mean": 5.55,
+        "low": 1.5,
+        "high": 8.0,
+        "median": 5.5,
+        "analyst_count": 10,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 282.7586081025154
+      },
+      "anchors": {
+        "as_of": "2025-09-30 + Nov-2025 offering (pro forma est.)",
+        "net_cash_m": 160.1,
+        "burn_m_per_month": 2.3,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 71.0,
+        "buyout_per_share": {
+          "bear": 1.7,
+          "base": 4.32,
+          "bull": 12.67
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "IMMX",
+      "name": "Immix Biopharma",
+      "close": 6.050000190734863,
+      "pct": -2.1035540649635864,
+      "volume": 1229300.0,
+      "volume_x": 0.8719422970391697,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 6.079999923706055,
+          "high": 6.239999771118164,
+          "low": 6.050000190734863,
+          "close": 6.179999828338623,
+          "volume": 784200.0
+        },
+        "2026-12-29": {
+          "open": 6.119999885559082,
+          "high": 6.2779998779296875,
+          "low": 5.974999904632568,
+          "close": 6.050000190734863,
+          "volume": 1229300.0
+        }
+      },
+      "market_cap": 507065376,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 398565376.0,
+      "net_cash_m": 108.5,
+      "runway_months": 76.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 H1~H2: NEXICART-2 enrollment maturity / data updates",
+      "checklist": [],
+      "price_target": {
+        "mean": 23.58889,
+        "low": 16.3,
+        "high": 30.0,
+        "median": 22.0,
+        "analyst_count": 9,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.5,
+        "upside_pct": 289.8989959723419
+      },
+      "anchors": {
+        "as_of": "Sep-2025 + Dec-2025 offering (pro forma)",
+        "net_cash_m": 108.5,
+        "burn_m_per_month": 1.4,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 76.0,
+        "buyout_per_share": {
+          "bear": 8.82,
+          "base": 32.69,
+          "bull": 67.43
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "MGTX",
+      "name": "MeiraGTx",
+      "close": 7.630000114440918,
+      "pct": -1.4211842368227257,
+      "volume": 641000.0,
+      "volume_x": 0.8083054966034776,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 7.75,
+          "high": 7.960000038146973,
+          "low": 7.625,
+          "close": 7.739999771118164,
+          "volume": 1024100.0
+        },
+        "2026-12-29": {
+          "open": 7.710000038146973,
+          "high": 7.809999942779541,
+          "low": 7.550000190734863,
+          "close": 7.630000114440918,
+          "volume": 641000.0
+        }
+      },
+      "market_cap": 745684032,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 574784032.0,
+      "net_cash_m": 170.9,
+      "runway_months": 21.4,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates",
+      "checklist": [],
+      "price_target": {
+        "mean": 27.625,
+        "low": 16.0,
+        "high": 50.0,
+        "median": 23.5,
+        "analyst_count": 8,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.5,
+        "upside_pct": 262.0576616731047
+      },
+      "anchors": {
+        "as_of": "2025 Q3 (pro forma)",
+        "net_cash_m": 170.9,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": 34.5,
+        "burn_m_per_year": null,
+        "runway_months": 21.4,
+        "buyout_per_share": {
+          "bear": 6.4,
+          "base": 23.31,
+          "bull": 76.34
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "PRAX",
+      "name": "Praxis Precision Medicines",
+      "close": 324.7099914550781,
+      "pct": -1.707284560082678,
+      "volume": 333200.0,
+      "volume_x": 0.5440390819911961,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 335.1199951171875,
+          "high": 339.24700927734375,
+          "low": 328.7439880371094,
+          "close": 330.3500061035156,
+          "volume": 306900.0
+        },
+        "2026-12-29": {
+          "open": 330.45001220703125,
+          "high": 332.57000732421875,
+          "low": 321.7449951171875,
+          "close": 324.7099914550781,
+          "volume": 333200.0
+        }
+      },
+      "market_cap": 9076148224,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 13,
+      "press_syndicated": 7,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 7526148224.0,
+      "net_cash_m": 1550.0,
+      "runway_months": 31.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
+      "checklist": [
+        "vormatrigine / elsunersen 등 주요 마일스톤 업데이트"
+      ],
+      "price_target": {
+        "mean": 671.4545,
+        "low": 178.0,
+        "high": 1201.0,
+        "median": 599.0,
+        "analyst_count": 22,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.36364,
+        "upside_pct": 106.78590670742949
+      },
+      "anchors": {
+        "as_of": "(pro forma)",
+        "net_cash_m": 1550.0,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": 600.0,
+        "runway_months": 31.0,
+        "buyout_per_share": {
+          "bear": 162,
+          "base": 471,
+          "bull": 1485
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "QTTB",
+      "name": "Q32 Bio",
+      "close": 10.114999771118164,
+      "pct": -6.860035995498592,
+      "volume": 470000.0,
+      "volume_x": 0.7608157239566302,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 10.760000228881836,
+          "high": 11.100000381469727,
+          "low": 10.630000114440918,
+          "close": 10.859999656677246,
+          "volume": 221500.0
+        },
+        "2026-12-29": {
+          "open": 10.75,
+          "high": 10.90999984741211,
+          "low": 10.020000457763672,
+          "close": 10.114999771118164,
+          "volume": 470000.0
+        }
+      },
+      "market_cap": 302680064,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 262480064.0,
+      "net_cash_m": 40.2,
+      "runway_months": 13.2,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "mid-2026: SIGNAL-AA Part B topline (W36, open-label)",
+      "checklist": [
+        "SIGNAL-AA Phase 2 업데이트"
+      ],
+      "price_target": {
+        "mean": 39.66667,
+        "low": 29.0,
+        "high": 59.0,
+        "median": 38.0,
+        "analyst_count": 6,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 292.1569045731678
+      },
+      "anchors": {
+        "as_of": "(pro forma est.)",
+        "net_cash_m": 40.2,
+        "burn_m_per_month": 3.0,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 13.2,
+        "buyout_per_share": {
+          "bear": 4.26,
+          "base": 11.96,
+          "bull": 42.84
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "QURE",
+      "name": "uniQure",
+      "close": 18.6299991607666,
+      "pct": -0.5339048794113621,
+      "volume": 1166300.0,
+      "volume_x": 0.6796845815974074,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 18.959999084472656,
+          "high": 19.030000686645508,
+          "low": 18.479999542236328,
+          "close": 18.729999542236328,
+          "volume": 959800.0
+        },
+        "2026-12-29": {
+          "open": 18.639999389648438,
+          "high": 19.0,
+          "low": 18.559999465942383,
+          "close": 18.6299991607666,
+          "volume": 1166300.0
+        }
+      },
+      "market_cap": 1306686976,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 1129686976.0,
+      "net_cash_m": 177.0,
+      "runway_months": 15.9,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 H1: AMT-130 FDA Type A meeting outcome / minutes",
+      "checklist": [
+        "AMT-130 / AMT-191 / AMT-260 업데이트"
+      ],
+      "price_target": {
+        "mean": 56.330696,
+        "low": 26.51259,
+        "high": 89.95324,
+        "median": 57.759003,
+        "analyst_count": 11,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 202.36553160253638
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 177.0,
+        "burn_m_per_month": 11.2,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 15.9,
+        "buyout_per_share": {
+          "bear": 8.2,
+          "base": 36.2,
+          "bull": 122.0
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "AVBP",
+      "name": "ArriVent BioPharma",
+      "close": 10.260000228881836,
+      "pct": -0.7736936414457607,
+      "volume": 1311000.0,
+      "volume_x": 0.833525660955331,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 10.34000015258789,
+          "high": 10.454999923706055,
+          "low": 10.029999732971191,
+          "close": 10.34000015258789,
+          "volume": 1490800.0
+        },
+        "2026-12-29": {
+          "open": 10.34000015258789,
+          "high": 10.664999961853027,
+          "low": 10.100000381469727,
+          "close": 10.260000228881836,
+          "volume": 1311000.0
+        }
+      },
+      "market_cap": 530678720,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 225278720.0,
+      "net_cash_m": 305.4,
+      "runway_months": 21.2,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "early-2026: FURVENT Phase 3 topline",
+      "checklist": [
+        "FURVENT / ALPACCA 관련 업데이트"
+      ],
+      "price_target": {
+        "mean": 25.88889,
+        "low": 22.0,
+        "high": 29.0,
+        "median": 27.0,
+        "analyst_count": 9,
+        "recommendation_key": "none",
+        "recommendation_mean": null,
+        "upside_pct": 152.32835694411526
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 305.4,
+        "burn_m_per_month": 14.4,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 21.2,
+        "buyout_per_share": {
+          "bear": 20.57,
+          "base": 56.74,
+          "bull": 130.82
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "CGEM",
+      "name": "Cullinan Therapeutics",
+      "close": 7.230000019073486,
+      "pct": -0.4132260173905,
+      "volume": 900800.0,
+      "volume_x": 0.8782192272294758,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 7.510000228881836,
+          "high": 7.610000133514404,
+          "low": 7.119999885559082,
+          "close": 7.260000228881836,
+          "volume": 1271500.0
+        },
+        "2026-12-29": {
+          "open": 7.260000228881836,
+          "high": 7.465000152587891,
+          "low": 7.199999809265137,
+          "close": 7.230000019073486,
+          "volume": 900800.0
+        }
+      },
+      "market_cap": 469378272,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 30378272.0,
+      "net_cash_m": 439.0,
+      "runway_months": null,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE)",
+      "checklist": [
+        "CLN-978 / CLN-049 업데이트"
+      ],
+      "price_target": {
+        "mean": 31.9,
+        "low": 18.0,
+        "high": 44.0,
+        "median": 32.0,
+        "analyst_count": 10,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.08333,
+        "upside_pct": 341.2171495967428
+      },
+      "anchors": {
+        "as_of": "(net cash as of latest filings)",
+        "net_cash_m": 439.0,
+        "burn_m_per_month": null,
+        "burn_m_per_quarter": 36.5,
+        "burn_m_per_year": null,
+        "runway_months": null,
+        "buyout_per_share": {
+          "bear": 8.6,
+          "base": 17.9,
+          "bull": 45.9
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "CMPS",
+      "name": "Compass Pathways",
+      "close": 11.199999809265137,
+      "pct": -2.0979001741372683,
+      "volume": 2214600.0,
+      "volume_x": 0.6740415771586771,
+      "last_price_date": "2026-12-29",
+      "daily_bars": {
+        "2026-12-28": {
+          "open": 11.59000015258789,
+          "high": 11.755000114440918,
+          "low": 11.305000305175781,
+          "close": 11.4399995803833,
+          "volume": 2630700.0
+        },
+        "2026-12-29": {
+          "open": 11.319999694824219,
+          "high": 11.569000244140625,
+          "low": 11.15999984741211,
+          "close": 11.199999809265137,
+          "volume": 2214600.0
+        }
+      },
+      "market_cap": 1587155968,
+      "listing_status": "active",
+      "market_cap_source": "yahoo_info",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 8,
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": 1328155968.0,
+      "net_cash_m": 259.0,
+      "runway_months": 19.5,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
+      "checklist": [
+        "Phase 3 관련 데이터/일정 업데이트"
+      ],
+      "price_target": {
+        "mean": 23.44444,
+        "low": 10.0,
+        "high": 65.0,
+        "median": 21.0,
+        "analyst_count": 18,
+        "recommendation_key": "strong_buy",
+        "recommendation_mean": 1.33333,
+        "upside_pct": 109.32536070764681
+      },
+      "anchors": {
+        "as_of": "(pro forma)",
+        "net_cash_m": 259.0,
+        "burn_m_per_month": 13.3,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 19.5,
+        "buyout_per_share": {
+          "bear": 4.51,
+          "base": 16.12,
+          "bull": 60.45
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    },
+    {
+      "ticker": "CRNX",
+      "name": "Crinetics Pharmaceuticals",
+      "close": null,
+      "pct": null,
+      "volume": null,
+      "volume_x": null,
+      "last_price_date": null,
+      "daily_bars": {},
+      "market_cap": null,
+      "listing_status": "trading_ended",
+      "market_cap_source": "trading_ended",
+      "press_observed": 16,
+      "press_syndicated": 8,
+      "sec_observed": 0,
+      "market_cap_input_as_of": null,
+      "consensus_snapshot_as_of": null,
+      "enterprise_value": null,
+      "net_cash_m": 1350.0,
+      "runway_months": 43.0,
+      "alerts": [],
+      "new_pr_count": 0,
+      "new_sec_count": 0,
+      "new_press": [],
+      "new_sec": [],
+      "next_catalyst": "2026: PALSONIFY quarterly sales / net product revenue updates",
+      "checklist": [
+        "분기 실적/처방 지표 및 주요 임상 업데이트"
+      ],
+      "price_target": {
+        "mean": null,
+        "low": null,
+        "high": null,
+        "median": null,
+        "analyst_count": null,
+        "recommendation_key": null,
+        "recommendation_mean": null,
+        "upside_pct": null
+      },
+      "anchors": {
+        "as_of": "2025-09-30",
+        "net_cash_m": 1350.0,
+        "burn_m_per_month": 31.7,
+        "burn_m_per_quarter": null,
+        "burn_m_per_year": null,
+        "runway_months": 43.0,
+        "buyout_per_share": {
+          "bear": 40.6,
+          "base": 78.5,
+          "bull": 139.2
+        }
+      },
+      "errors": {
+        "price_error": null,
+        "fund_error": null,
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
+        "sec_error": null
+      }
+    }
+  ]
+}

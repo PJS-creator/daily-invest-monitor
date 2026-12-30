@@ -1,20 +1,20 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-30 12:00:53 KST",
+    "generated_at_local": "2026-12-30 12:37:39 KST",
     "expected_sessions": [
       "2026-12-28",
       "2026-12-29"
     ],
-    "generated_at_utc": "2026-12-30T03:01:27.150207+00:00",
+    "generated_at_utc": "2026-12-30T03:38:06.908096+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
     "total_new_press": 0,
-    "total_new_sec": 1,
+    "total_new_sec": 0,
     "alert_tickers": [],
-    "overall_judgement": "추가 확인 필요"
+    "overall_judgement": "감시만"
   },
   "dashboard": [
     {
@@ -59,7 +59,7 @@
       "runway": "71.0m",
       "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
       "new_pr": 0,
-      "new_sec": 1,
+      "new_sec": 0,
       "alert": "-"
     },
     {
@@ -126,8 +126,8 @@
       "ticker": "QURE",
       "close": 18.6299991607666,
       "pct": -0.5339048794113621,
-      "pt": 56.35465,
-      "pt_upside": 202.49410917139875,
+      "pt": 56.330696,
+      "pt_upside": 202.36553160253638,
       "mktcap": "$1.31B",
       "ev": "$1.13B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -229,7 +229,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 45429536.0,
       "net_cash_m": 33.1,
@@ -303,7 +303,7 @@
       "press_observed": 15,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -129022080.0,
       "net_cash_m": 1510.0,
@@ -377,23 +377,16 @@
       "press_observed": 14,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 43290976.0,
       "net_cash_m": 160.1,
       "runway_months": 71.0,
       "alerts": [],
       "new_pr_count": 0,
-      "new_sec_count": 1,
+      "new_sec_count": 0,
       "new_press": [],
-      "new_sec": [
-        {
-          "title": "4  - Statement of changes in beneficial ownership of securities",
-          "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526513443/0001193125-26-513443-index.htm",
-          "date_text": "",
-          "source": "SEC"
-        }
-      ],
+      "new_sec": [],
       "next_catalyst": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
       "checklist": [],
       "price_target": {
@@ -458,7 +451,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 398565376.0,
       "net_cash_m": 108.5,
@@ -532,7 +525,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 574784032.0,
       "net_cash_m": 170.9,
@@ -606,7 +599,7 @@
       "press_observed": 13,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7526148224.0,
       "net_cash_m": 1550.0,
@@ -682,7 +675,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 262480064.0,
       "net_cash_m": 40.2,
@@ -758,7 +751,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1129686976.0,
       "net_cash_m": 177.0,
@@ -773,14 +766,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.35465,
-        "low": 26.523865,
-        "high": 89.99149,
-        "median": 57.78356,
+        "mean": 56.330696,
+        "low": 26.51259,
+        "high": 89.95324,
+        "median": 57.759003,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 202.49410917139875
+        "upside_pct": 202.36553160253638
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -834,7 +827,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 225278720.0,
       "net_cash_m": 305.4,
@@ -910,7 +903,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 30378272.0,
       "net_cash_m": 439.0,
@@ -986,7 +979,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:37:37.681980+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1328155968.0,
       "net_cash_m": 259.0,
