@@ -1,4 +1,4 @@
-## Daily Report (2026-12-30 18:00:54 KST)
+## Daily Report (2026-12-31 00:00:58 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** -
 
@@ -7,17 +7,17 @@
 
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
-| EQ | 0.95 | +2.15% | 8.88 | +834.21% | $78.5M | $45.4M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 19.29 | -1.03% | 102.69 | +432.36% | $1.38B | -$129.0M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
-| IKT | 1.45 | -3.97% | 5.55 | +282.76% | $203.4M | $43.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
-| IMMX | 6.05 | -2.10% | 23.59 | +289.90% | $507.1M | $398.6M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
-| MGTX | 7.63 | -1.42% | 27.62 | +262.06% | $745.7M | $574.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 324.71 | -1.71% | 671.45 | +106.79% | $9.08B | $7.53B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
-| QTTB | 10.11 | -6.86% | 39.67 | +292.16% | $302.7M | $262.5M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
-| QURE | 18.63 | -0.53% | 56.26 | +202.01% | $1.31B | $1.13B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 10.26 | -0.77% | 25.89 | +152.33% | $530.7M | $225.3M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
-| CGEM | 7.23 | -0.41% | 31.90 | +341.22% | $469.4M | $30.4M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
-| CMPS | 11.20 | -2.10% | 23.44 | +109.33% | $1.59B | $1.33B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
+| EQ | 0.95 | +2.15% | 8.88 | +834.21% | $76.6M | $43.5M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
+| GPCR | 19.29 | -1.03% | 102.69 | +432.36% | $1.36B | -$146.2M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
+| IKT | 1.45 | -3.97% | 5.55 | +282.76% | $207.6M | $47.5M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
+| IMMX | 6.05 | -2.10% | 23.59 | +289.90% | $504.6M | $396.1M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
+| MGTX | 7.63 | -1.42% | 27.62 | +262.06% | $742.3M | $571.4M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
+| PRAX | 324.71 | -1.71% | 671.45 | +106.79% | $9.17B | $7.62B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
+| QTTB | 10.11 | -6.86% | 39.67 | +292.16% | $296.7M | $256.5M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
+| QURE | 18.63 | -0.53% | 56.30 | +202.21% | $1.29B | $1.11B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 10.26 | -0.77% | 25.89 | +152.33% | $513.9M | $208.5M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
+| CGEM | 7.23 | -0.41% | 31.90 | +341.22% | $464.2M | $25.2M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
+| CMPS | 11.20 | -2.10% | 23.44 | +109.33% | $1.61B | $1.35B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | - | - | - | - | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
 
 ### Details
@@ -28,9 +28,9 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `0.95` (+2.15%)
-- **Volume**: `651,700` (≈ `1.16x` avg)
-- **Market Cap**: $78.5M
-- **EV**: $45.4M (calc; net cash as-of 2025-09-30)
+- **Volume**: `651,700` (≈ `1.25x` avg)
+- **Market Cap**: $76.6M
+- **EV**: $43.5M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
   - Upside to PT (mean): `+834.2%`
 - **Net Cash (anchor)**: $33.1M (as-of 2025-09-30)
@@ -67,8 +67,8 @@
 #### Key Metrics
 - **Close (2026-12-29)**: `19.29` (-1.03%)
 - **Volume**: `2,257,600` (≈ `1.91x` avg)
-- **Market Cap**: $1.38B
-- **EV**: -$129.0M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
+- **Market Cap**: $1.36B
+- **EV**: -$146.2M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `102.69` (low `70.00` / high `140.00`; n=13)
   - Upside to PT (mean): `+432.4%`
 - **Net Cash (anchor)**: $1.51B (as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
@@ -105,8 +105,8 @@
 #### Key Metrics
 - **Close (2026-12-29)**: `1.45` (-3.97%)
 - **Volume**: `562,400` (≈ `0.89x` avg)
-- **Market Cap**: $203.4M
-- **EV**: $43.3M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
+- **Market Cap**: $207.6M
+- **EV**: $47.5M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
   - Upside to PT (mean): `+282.8%`
 - **Net Cash (anchor)**: $160.1M (as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
@@ -142,9 +142,9 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `6.05` (-2.10%)
-- **Volume**: `1,229,300` (≈ `0.87x` avg)
-- **Market Cap**: $507.1M
-- **EV**: $398.6M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
+- **Volume**: `1,229,300` (≈ `0.88x` avg)
+- **Market Cap**: $504.6M
+- **EV**: $396.1M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
   - Upside to PT (mean): `+289.9%`
 - **Net Cash (anchor)**: $108.5M (as-of Sep-2025 + Dec-2025 offering (pro forma))
@@ -181,9 +181,9 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `7.63` (-1.42%)
-- **Volume**: `641,000` (≈ `0.81x` avg)
-- **Market Cap**: $745.7M
-- **EV**: $574.8M (calc; net cash as-of 2025 Q3 (pro forma))
+- **Volume**: `641,000` (≈ `0.82x` avg)
+- **Market Cap**: $742.3M
+- **EV**: $571.4M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.62` (low `16.00` / high `50.00`; n=8)
   - Upside to PT (mean): `+262.1%`
 - **Net Cash (anchor)**: $170.9M (as-of 2025 Q3 (pro forma))
@@ -220,9 +220,9 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `324.71` (-1.71%)
-- **Volume**: `333,200` (≈ `0.54x` avg)
-- **Market Cap**: $9.08B
-- **EV**: $7.53B (calc; net cash as-of (pro forma))
+- **Volume**: `333,200` (≈ `0.55x` avg)
+- **Market Cap**: $9.17B
+- **EV**: $7.62B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `671.45` (low `178.00` / high `1201.00`; n=22)
   - Upside to PT (mean): `+106.8%`
 - **Net Cash (anchor)**: $1.55B (as-of (pro forma))
@@ -259,9 +259,9 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `10.11` (-6.86%)
-- **Volume**: `470,000` (≈ `0.76x` avg)
-- **Market Cap**: $302.7M
-- **EV**: $262.5M (calc; net cash as-of (pro forma est.))
+- **Volume**: `470,000` (≈ `0.87x` avg)
+- **Market Cap**: $296.7M
+- **EV**: $256.5M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
   - Upside to PT (mean): `+292.2%`
 - **Net Cash (anchor)**: $40.2M (as-of (pro forma est.))
@@ -274,7 +274,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+216 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+217 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -298,11 +298,11 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `18.63` (-0.53%)
-- **Volume**: `1,166,300` (≈ `0.68x` avg)
-- **Market Cap**: $1.31B
-- **EV**: $1.13B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.26` (low `26.48` / high `89.85`; n=11)
-  - Upside to PT (mean): `+202.0%`
+- **Volume**: `1,166,300` (≈ `0.72x` avg)
+- **Market Cap**: $1.29B
+- **EV**: $1.11B (calc; net cash as-of 2025-09-30)
+- **Price Target (consensus)**: mean `56.30` (low `26.50` / high `89.91`; n=11)
+  - Upside to PT (mean): `+202.2%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -338,8 +338,8 @@
 #### Key Metrics
 - **Close (2026-12-29)**: `10.26` (-0.77%)
 - **Volume**: `1,311,000` (≈ `0.83x` avg)
-- **Market Cap**: $530.7M
-- **EV**: $225.3M (calc; net cash as-of 2025-09-30)
+- **Market Cap**: $513.9M
+- **EV**: $208.5M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
   - Upside to PT (mean): `+152.3%`
 - **Net Cash (anchor)**: $305.4M (as-of 2025-09-30)
@@ -377,8 +377,8 @@
 #### Key Metrics
 - **Close (2026-12-29)**: `7.23` (-0.41%)
 - **Volume**: `900,800` (≈ `0.88x` avg)
-- **Market Cap**: $469.4M
-- **EV**: $30.4M (calc; net cash as-of (net cash as of latest filings))
+- **Market Cap**: $464.2M
+- **EV**: $25.2M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `31.90` (low `18.00` / high `44.00`; n=10)
   - Upside to PT (mean): `+341.2%`
 - **Net Cash (anchor)**: $439.0M (as-of (net cash as of latest filings))
@@ -414,9 +414,9 @@
 
 #### Key Metrics
 - **Close (2026-12-29)**: `11.20` (-2.10%)
-- **Volume**: `2,214,600` (≈ `0.67x` avg)
-- **Market Cap**: $1.59B
-- **EV**: $1.33B (calc; net cash as-of (pro forma))
+- **Volume**: `2,214,600` (≈ `0.68x` avg)
+- **Market Cap**: $1.61B
+- **EV**: $1.35B (calc; net cash as-of (pro forma))
 - **Price Target (consensus)**: mean `23.44` (low `10.00` / high `65.00`; n=18)
   - Upside to PT (mean): `+109.3%`
 - **Net Cash (anchor)**: $259.0M (as-of (pro forma))
