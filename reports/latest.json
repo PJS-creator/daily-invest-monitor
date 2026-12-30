@@ -1,28 +1,28 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-30 06:01:12 KST",
+    "generated_at_local": "2026-12-30 12:00:53 KST",
     "expected_sessions": [
       "2026-12-28",
       "2026-12-29"
     ],
-    "generated_at_utc": "2026-12-29T21:01:35.461558+00:00",
+    "generated_at_utc": "2026-12-30T03:01:27.150207+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 10,
-    "total_new_sec": 0,
+    "total_new_press": 0,
+    "total_new_sec": 1,
     "alert_tickers": [],
     "overall_judgement": "추가 확인 필요"
   },
   "dashboard": [
     {
       "ticker": "EQ",
-      "close": 0.9538999795913696,
-      "pct": 2.5698894897848934,
+      "close": 0.949999988079071,
+      "pct": 2.150535566956502,
       "pt": 8.875,
-      "pt_upside": 830.3910462186884,
+      "pt_upside": 834.2105380385868,
       "mktcap": "$78.5M",
       "ev": "$45.4M",
       "net_cash": "$33.1M (2025-09-30)",
@@ -43,7 +43,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -59,7 +59,7 @@
       "runway": "71.0m",
       "next": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
       "new_pr": 0,
-      "new_sec": 0,
+      "new_sec": 1,
       "alert": "-"
     },
     {
@@ -103,7 +103,7 @@
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -126,8 +126,8 @@
       "ticker": "QURE",
       "close": 18.6299991607666,
       "pct": -0.5339048794113621,
-      "pt": 56.34866,
-      "pt_upside": 202.46195672765305,
+      "pt": 56.35465,
+      "pt_upside": 202.49410917139875,
       "mktcap": "$1.31B",
       "ev": "$1.13B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -148,7 +148,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 8,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -202,10 +202,10 @@
     {
       "ticker": "EQ",
       "name": "Equillium",
-      "close": 0.9538999795913696,
-      "pct": 2.5698894897848934,
-      "volume": 651067.0,
-      "volume_x": 1.1571047987360241,
+      "close": 0.949999988079071,
+      "pct": 2.150535566956502,
+      "volume": 651700.0,
+      "volume_x": 1.158229794070759,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -216,20 +216,20 @@
           "volume": 800400.0
         },
         "2026-12-29": {
-          "open": 0.9337999820709229,
-          "high": 0.9847999811172485,
+          "open": 0.9300000071525574,
+          "high": 0.9800000190734863,
           "low": 0.8600000143051147,
-          "close": 0.9538999795913696,
-          "volume": 651067.0
+          "close": 0.949999988079071,
+          "volume": 651700.0
         }
       },
       "market_cap": 78529536,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 45429536.0,
       "net_cash_m": 33.1,
@@ -249,7 +249,7 @@
         "analyst_count": 8,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 830.3910462186884
+        "upside_pct": 834.2105380385868
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -267,7 +267,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -276,8 +278,8 @@
       "name": "Structure Therapeutics",
       "close": 19.290000915527344,
       "pct": -1.026161405538828,
-      "volume": 1309046.0,
-      "volume_x": 1.108527742281861,
+      "volume": 2257600.0,
+      "volume_x": 1.9117832612265186,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -289,34 +291,27 @@
         },
         "2026-12-29": {
           "open": 19.510000228881836,
-          "high": 19.719999313354492,
-          "low": 18.665800094604492,
+          "high": 19.790000915527344,
+          "low": 18.666000366210938,
           "close": 19.290000915527344,
-          "volume": 1309046.0
+          "volume": 2257600.0
         }
       },
       "market_cap": 1380977920,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 16,
-      "press_syndicated": 0,
+      "press_observed": 15,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -129022080.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "BullFrog AI Releases Updated Corporate Presentation Highlighting Commercial Progress and 2027 Growth Strategy",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428041/0/en/bullfrog-ai-releases-updated-corporate-presentation-highlighting-commercial-progress-and-2027-growth-strategy.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -346,7 +341,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -355,8 +352,8 @@
       "name": "Inhibikase Therapeutics",
       "close": 1.4500000476837158,
       "pct": -3.9735061694360363,
-      "volume": 533299.0,
-      "volume_x": 0.8423560741994996,
+      "volume": 562400.0,
+      "volume_x": 0.8883216659506179,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -368,28 +365,35 @@
         },
         "2026-12-29": {
           "open": 1.5,
-          "high": 1.5399999618530273,
+          "high": 1.6100000143051147,
           "low": 1.440000057220459,
           "close": 1.4500000476837158,
-          "volume": 533299.0
+          "volume": 562400.0
         }
       },
       "market_cap": 203390976,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 0,
+      "press_observed": 14,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 43290976.0,
       "net_cash_m": 160.1,
       "runway_months": 71.0,
       "alerts": [],
       "new_pr_count": 0,
-      "new_sec_count": 0,
+      "new_sec_count": 1,
       "new_press": [],
-      "new_sec": [],
+      "new_sec": [
+        {
+          "title": "4  - Statement of changes in beneficial ownership of securities",
+          "url": "https://www.sec.gov/Archives/edgar/data/1750149/000119312526513443/0001193125-26-513443-index.htm",
+          "date_text": "",
+          "source": "SEC"
+        }
+      ],
       "next_catalyst": "2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed",
       "checklist": [],
       "price_target": {
@@ -418,7 +422,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -427,8 +433,8 @@
       "name": "Immix Biopharma",
       "close": 6.050000190734863,
       "pct": -2.1035540649635864,
-      "volume": 915899.0,
-      "volume_x": 0.6496470169331151,
+      "volume": 1229300.0,
+      "volume_x": 0.8719422970391697,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -440,19 +446,19 @@
         },
         "2026-12-29": {
           "open": 6.119999885559082,
-          "high": 6.2778000831604,
+          "high": 6.2779998779296875,
           "low": 5.974999904632568,
           "close": 6.050000190734863,
-          "volume": 915899.0
+          "volume": 1229300.0
         }
       },
       "market_cap": 507065376,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 398565376.0,
       "net_cash_m": 108.5,
@@ -490,7 +496,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -499,8 +507,8 @@
       "name": "MeiraGTx",
       "close": 7.630000114440918,
       "pct": -1.4211842368227257,
-      "volume": 638516.0,
-      "volume_x": 0.8051731551782623,
+      "volume": 641000.0,
+      "volume_x": 0.8083054966034776,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -515,16 +523,16 @@
           "high": 7.809999942779541,
           "low": 7.550000190734863,
           "close": 7.630000114440918,
-          "volume": 638516.0
+          "volume": 641000.0
         }
       },
       "market_cap": 745684032,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 574784032.0,
       "net_cash_m": 170.9,
@@ -562,7 +570,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -571,8 +581,8 @@
       "name": "Praxis Precision Medicines",
       "close": 324.7099914550781,
       "pct": -1.707284560082678,
-      "volume": 297280.0,
-      "volume_x": 0.48538997087137686,
+      "volume": 333200.0,
+      "volume_x": 0.5440390819911961,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -584,34 +594,27 @@
         },
         "2026-12-29": {
           "open": 330.45001220703125,
-          "high": 332.46990966796875,
+          "high": 332.57000732421875,
           "low": 321.7449951171875,
           "close": 324.7099914550781,
-          "volume": 297280.0
+          "volume": 333200.0
         }
       },
       "market_cap": 9076148224,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 14,
-      "press_syndicated": 0,
+      "press_observed": 13,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7526148224.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "PRAX INVESTOR ALERT: Investigation of Praxis Precision Medicines, Inc. Announced by Holzer & Holzer, LLC",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428128/0/en/prax-investor-alert-investigation-of-praxis-precision-medicines-inc-announced-by-holzer-holzer-llc.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
@@ -643,7 +646,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -652,8 +657,8 @@
       "name": "Q32 Bio",
       "close": 10.114999771118164,
       "pct": -6.860035995498592,
-      "volume": 368647.0,
-      "volume_x": 0.5967498599775316,
+      "volume": 470000.0,
+      "volume_x": 0.7608157239566302,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -668,16 +673,16 @@
           "high": 10.90999984741211,
           "low": 10.020000457763672,
           "close": 10.114999771118164,
-          "volume": 368647.0
+          "volume": 470000.0
         }
       },
       "market_cap": 302680064,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 262480064.0,
       "net_cash_m": 40.2,
@@ -717,7 +722,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -726,8 +733,8 @@
       "name": "uniQure",
       "close": 18.6299991607666,
       "pct": -0.5339048794113621,
-      "volume": 798719.0,
-      "volume_x": 0.46546942410091713,
+      "volume": 1166300.0,
+      "volume_x": 0.6796845815974074,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -742,16 +749,16 @@
           "high": 19.0,
           "low": 18.559999465942383,
           "close": 18.6299991607666,
-          "volume": 798719.0
+          "volume": 1166300.0
         }
       },
       "market_cap": 1306686976,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 0,
+      "press_observed": 16,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1129686976.0,
       "net_cash_m": 177.0,
@@ -766,14 +773,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.34866,
-        "low": 26.521044,
-        "high": 89.981926,
-        "median": 57.777416,
+        "mean": 56.35465,
+        "low": 26.523865,
+        "high": 89.99149,
+        "median": 57.78356,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 202.46195672765305
+        "upside_pct": 202.49410917139875
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -791,7 +798,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -800,8 +809,8 @@
       "name": "ArriVent BioPharma",
       "close": 10.260000228881836,
       "pct": -0.7736936414457607,
-      "volume": 1098966.0,
-      "volume_x": 0.6987157601200887,
+      "volume": 1311000.0,
+      "volume_x": 0.833525660955331,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -816,73 +825,24 @@
           "high": 10.664999961853027,
           "low": 10.100000381469727,
           "close": 10.260000228881836,
-          "volume": 1098966.0
+          "volume": 1311000.0
         }
       },
       "market_cap": 530678720,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 225278720.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 8,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Senator Hoeven, Theodore Roosevelt Presidential Library Unveil Roosevelt's 1918 Mourning Suit in Medora",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428187/0/en/senator-hoeven-theodore-roosevelt-presidential-library-unveil-roosevelt-s-1918-mourning-suit-in-medora.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "United States Mint Director Paul Hollis to Participate in the 72nd Annual Florida United Numismatists Convention in Orlando",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428150/0/en/united-states-mint-director-paul-hollis-to-participate-in-the-72nd-annual-florida-united-numismatists-convention-in-orlando.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Treemasters Urges Tree Checks Before El Niño Storms Reach Marin",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428135/0/en/treemasters-urges-tree-checks-before-el-ni%c3%b1o-storms-reach-marin.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "CVRX UPCOMING DEADLINE: SueWallSt Alerts CVRx, Inc. Stockholders of Securities Class Action",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428090/0/en/cvrx-upcoming-deadline-suewallst-alerts-cvrx-inc-stockholders-of-securities-class-action.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "From Landscape Plan to Construction: Brown Design Group Explains How Design-Build Projects Come Together",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428072/0/en/from-landscape-plan-to-construction-brown-design-group-explains-how-design-build-projects-come-together.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Illinois' Leading Multi-Location Cannabis Retailer Brings Drive-Through Convenience to Cannabis Consumers Statewide — More Locations Coming Soon",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428038/0/en/illinois-leading-multi-location-cannabis-retailer-brings-drive-through-convenience-to-cannabis-consumers-statewide-more-locations-coming-soon.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Firefly’s Solux Vision System Selected by Lunar Outpost for the Pegasus Lunar Terrain Vehicle",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428001/0/en/firefly-s-solux-vision-system-selected-by-lunar-outpost-for-the-pegasus-lunar-terrain-vehicle.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Who’s the Best Basketball Handicapper? Dr. Bob Akmens and BASports.com — Champions in the NBA for Both the Regular Season and the Postseason",
-          "url": "https://www.globenewswire.com/news-release/2026/12/29/3428002/0/en/who-s-the-best-basketball-handicapper-dr-bob-akmens-and-basports-com-champions-in-the-nba-for-both-the-regular-season-and-the-postseason.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -914,7 +874,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -923,8 +885,8 @@
       "name": "Cullinan Therapeutics",
       "close": 7.230000019073486,
       "pct": -0.4132260173905,
-      "volume": 890713.0,
-      "volume_x": 0.8683850827522736,
+      "volume": 900800.0,
+      "volume_x": 0.8782192272294758,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -936,19 +898,19 @@
         },
         "2026-12-29": {
           "open": 7.260000228881836,
-          "high": 7.447000026702881,
+          "high": 7.465000152587891,
           "low": 7.199999809265137,
           "close": 7.230000019073486,
-          "volume": 890713.0
+          "volume": 900800.0
         }
       },
       "market_cap": 469378272,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 30378272.0,
       "net_cash_m": 439.0,
@@ -988,7 +950,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -997,8 +961,8 @@
       "name": "Compass Pathways",
       "close": 11.199999809265137,
       "pct": -2.0979001741372683,
-      "volume": 2194844.0,
-      "volume_x": 0.6680285881772146,
+      "volume": 2214600.0,
+      "volume_x": 0.6740415771586771,
       "last_price_date": "2026-12-29",
       "daily_bars": {
         "2026-12-28": {
@@ -1010,19 +974,19 @@
         },
         "2026-12-29": {
           "open": 11.319999694824219,
-          "high": 11.569100379943848,
+          "high": 11.569000244140625,
           "low": 11.15999984741211,
           "close": 11.199999809265137,
-          "volume": 2194844.0
+          "volume": 2214600.0
         }
       },
       "market_cap": 1587155968,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-29T21:01:10.242985+00:00",
+      "market_cap_input_as_of": "2026-12-30T03:00:52.198226+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1328155968.0,
       "net_cash_m": 259.0,
@@ -1062,7 +1026,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -1079,7 +1045,7 @@
       "listing_status": "trading_ended",
       "market_cap_source": "trading_ended",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 0,
       "market_cap_input_as_of": null,
       "consensus_snapshot_as_of": null,
@@ -1121,7 +1087,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     }
