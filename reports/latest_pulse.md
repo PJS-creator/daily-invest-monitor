@@ -1,15 +1,14 @@
-# Pulse Input (2027-01-01 03:54:54 KST)
+# Pulse Input (2027-01-01 06:00:53 KST)
 
 - 전체 판단: **행동 고려**
-- 요약: PR 0건 / SEC 0건 / Alert QTTB
+- 요약: PR 0건 / SEC 0건 / Alert EQ
 
 ## Must Watch
-- **QTTB** (Q32 Bio) — PRICE -12.9% | 주가 -12.90%
-  - 다음 촉매: mid-2026: SIGNAL-AA Part B topline (W36, open-label)
-  - 체크포인트: SIGNAL-AA Phase 2 업데이트
+- **EQ** (Equillium) — PRICE +10.9% | 주가 +10.87%
+  - 다음 촉매: mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start
 
 ## Ignore / Noise
-- 큰 변화 없음: EQ, GPCR, IKT, IMMX, MGTX, PRAX, QURE, AVBP, CGEM, CMPS, CRNX
+- 큰 변화 없음: GPCR, IKT, IMMX, MGTX, PRAX, QTTB, QURE, AVBP, CGEM, CMPS, CRNX
 
 ## Source Files
 - reports/latest.md : 전체 리포트
