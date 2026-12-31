@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at_local": "2026-12-31 12:01:02 KST",
+    "generated_at_local": "2026-12-31 12:47:48 KST",
     "expected_sessions": [
       "2026-12-29",
       "2026-12-30"
     ],
-    "generated_at_utc": "2026-12-31T03:01:53.650786+00:00",
+    "generated_at_utc": "2026-12-31T03:48:23.491227+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 0,
+    "total_new_press": 4,
     "total_new_sec": 0,
     "alert_tickers": [
       "QTTB"
@@ -45,7 +45,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -105,7 +105,7 @@
       "net_cash": "$1.55B ((pro forma))",
       "runway": "31.0m",
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
-      "new_pr": 0,
+      "new_pr": 1,
       "new_sec": 0,
       "alert": "-"
     },
@@ -128,8 +128,8 @@
       "ticker": "QURE",
       "close": 18.290000915527344,
       "pct": -1.8250040824224434,
-      "pt": 56.193367,
-      "pt_upside": 207.23545208953215,
+      "pt": 56.1636,
+      "pt_upside": 207.07270196099205,
       "mktcap": "$1.28B",
       "ev": "$1.11B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -150,7 +150,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 0,
+      "new_pr": 2,
       "new_sec": 0,
       "alert": "-"
     },
@@ -229,9 +229,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 42655192.0,
       "net_cash_m": 33.1,
@@ -269,9 +269,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -302,18 +300,25 @@
       "market_cap": 1341603200,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 7,
+      "press_observed": 16,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -168396800.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Veea and NovaGen Longevity Complete Combination to Build an AI-Powered Longevity and Regenerative Medicine Platform",
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428688/0/en/veea-and-novagen-longevity-complete-combination-to-build-an-ai-powered-longevity-and-regenerative-medicine-platform.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -343,9 +348,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -376,10 +379,10 @@
       "market_cap": 210404448,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 14,
-      "press_syndicated": 7,
+      "press_observed": 15,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 50304448.0,
       "net_cash_m": 160.1,
@@ -417,9 +420,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -451,9 +452,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 377193184.0,
       "net_cash_m": 108.5,
@@ -491,9 +492,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -525,9 +524,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 572829472.0,
       "net_cash_m": 170.9,
@@ -565,9 +564,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -599,17 +596,24 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 13,
-      "press_syndicated": 7,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7704060032.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 1,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "Praxis Precision Investor News: If You Have Suffered Losses in Praxis Precision Medicines, Inc. (NASDAQ: PRAX), You Are Encouraged to Contact The Rosen Law Firm About Your Rights",
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428671/673/en/praxis-precision-investor-news-if-you-have-suffered-losses-in-praxis-precision-medicines-inc-nasdaq-prax-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "checklist": [
@@ -641,9 +645,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -675,9 +677,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 223429408.0,
       "net_cash_m": 40.2,
@@ -719,9 +721,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -752,10 +752,10 @@
       "market_cap": 1282839936,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 16,
-      "press_syndicated": 8,
+      "press_observed": 15,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1105839936.0,
       "net_cash_m": 177.0,
@@ -770,14 +770,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 56.193367,
-        "low": 26.447954,
-        "high": 89.73394,
-        "median": 57.618187,
+        "mean": 56.1636,
+        "low": 26.433945,
+        "high": 89.68641,
+        "median": 57.58767,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 207.23545208953215
+        "upside_pct": 207.07270196099205
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -795,9 +795,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -829,17 +827,30 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 213382400.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 0,
+      "new_pr_count": 2,
       "new_sec_count": 0,
-      "new_press": [],
+      "new_press": [
+        {
+          "title": "NIP Group Inc. Issues 2027 Letter to Shareholders",
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428666/0/en/nip-group-inc-issues-2027-letter-to-shareholders.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        },
+        {
+          "title": "Discover the Culinary Traditions of La Paz, Baja California Sur, Through the MaQueCho Festival",
+          "url": "https://www.globenewswire.com/news-release/2026/12/30/3428664/0/en/discover-the-culinary-traditions-of-la-paz-baja-california-sur-through-the-maquecho-festival.html",
+          "date_text": null,
+          "source": "GlobeNewswire"
+        }
+      ],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -871,9 +882,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -905,9 +914,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 27781440.0,
       "net_cash_m": 439.0,
@@ -947,9 +956,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -981,9 +988,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2026-12-31T03:01:01.685893+00:00",
+      "market_cap_input_as_of": "2026-12-31T03:47:48.183549+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1316819136.0,
       "net_cash_m": 259.0,
@@ -1023,9 +1030,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     },
@@ -1042,7 +1047,7 @@
       "listing_status": "trading_ended",
       "market_cap_source": "trading_ended",
       "press_observed": 16,
-      "press_syndicated": 8,
+      "press_syndicated": 0,
       "sec_observed": 0,
       "market_cap_input_as_of": null,
       "consensus_snapshot_as_of": null,
@@ -1084,9 +1089,7 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [
-          "globenewswire_keyword 403"
-        ],
+        "press_errors": [],
         "sec_error": null
       }
     }
