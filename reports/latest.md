@@ -1,6 +1,6 @@
-## Daily Report (2026-12-31 12:47:48 KST)
+## Daily Report (2026-12-31 18:00:53 KST)
 
-**Summary:** 4 new PR / 0 new SEC | **Alerts:** QTTB
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** QTTB
 
 ### Dashboard
 거래 종료로 시세 제외 · CRNX
@@ -8,14 +8,14 @@
 | Ticker | Close | Δ% | PT | Upside to PT | MktCap | EV | Net Cash (anchor) | Runway | Next Catalyst | PR | SEC | Alert |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|---:|---:|---|
 | EQ | 0.92 | -3.16% | 8.88 | +864.67% | $75.8M | $42.7M | $33.1M (2025-09-30) | 15.2m | mid-2026: EQ504 Phase 1 SAD/MAD + PoM (Colon biopsy PD) start | 0 | 0 | - |
-| GPCR | 18.74 | -2.85% | 102.69 | +447.98% | $1.34B | -$168.4M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 1 | 0 | - |
+| GPCR | 18.74 | -2.85% | 102.69 | +447.98% | $1.34B | -$168.4M | $1.51B (2025-09-30 (pro forma incl. Dec-2025 offering)) | - | 2026 Q1: ACCESS II 44-week results (company guidance) | 0 | 0 | - |
 | IKT | 1.50 | +3.45% | 5.55 | +270.00% | $210.4M | $50.3M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 5.80 | -4.21% | 23.59 | +307.06% | $485.7M | $377.2M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 7.61 | -0.26% | 27.62 | +263.01% | $743.7M | $572.8M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 331.08 | +1.96% | 671.45 | +102.81% | $9.25B | $7.70B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 1 | 0 | - |
+| PRAX | 331.08 | +1.96% | 671.45 | +102.81% | $9.25B | $7.70B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 8.81 | -12.90% | 39.67 | +350.25% | $263.6M | $223.4M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | PRICE -12.9% |
-| QURE | 18.29 | -1.83% | 56.16 | +207.07% | $1.28B | $1.11B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 10.03 | -2.24% | 25.89 | +158.11% | $518.8M | $213.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 2 | 0 | - |
+| QURE | 18.29 | -1.83% | 56.13 | +206.91% | $1.28B | $1.11B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
+| AVBP | 10.03 | -2.24% | 25.89 | +158.11% | $518.8M | $213.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
 | CGEM | 7.19 | -0.55% | 31.90 | +343.67% | $466.8M | $27.8M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 11.12 | -0.71% | 23.44 | +110.83% | $1.58B | $1.32B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | - | - | - | - | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
@@ -53,10 +53,15 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
-<summary><strong>GPCR — Structure Therapeutics</strong> — Close 18.74 (-2.85%) | PR 1 / SEC 0 | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
+<summary><strong>GPCR — Structure Therapeutics</strong> — Close 18.74 (-2.85%) | Next: 2026 Q1: ACCESS II 44-week results (company guidance)</summary>
 
 
 #### Key Metrics
@@ -82,10 +87,15 @@
 - (없음)
 
 #### New Press Releases
-- [Veea and NovaGen Longevity Complete Combination to Build an AI-Powered Longevity and Regenerative Medicine Platform](https://www.globenewswire.com/news-release/2026/12/30/3428688/0/en/veea-and-novagen-longevity-complete-combination-to-build-an-ai-powered-longevity-and-regenerative-medicine-platform.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -119,6 +129,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -153,6 +168,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -187,10 +207,15 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 331.08 (+1.96%) | PR 1 / SEC 0 | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 331.08 (+1.96%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
@@ -217,10 +242,15 @@
 - vormatrigine / elsunersen 등 주요 마일스톤 업데이트
 
 #### New Press Releases
-- [Praxis Precision Investor News: If You Have Suffered Losses in Praxis Precision Medicines, Inc. (NASDAQ: PRAX), You Are Encouraged to Contact The Rosen Law Firm About Your Rights](https://www.globenewswire.com/news-release/2026/12/30/3428671/673/en/praxis-precision-investor-news-if-you-have-suffered-losses-in-praxis-precision-medicines-inc-nasdaq-prax-you-are-encouraged-to-contact-the-rosen-law-firm-about-your-rights.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -255,6 +285,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -266,8 +301,8 @@
 - **Volume**: `1,142,100` (≈ `0.71x` avg)
 - **Market Cap**: $1.28B
 - **EV**: $1.11B (calc; net cash as-of 2025-09-30)
-- **Price Target (consensus)**: mean `56.16` (low `26.43` / high `89.69`; n=11)
-  - Upside to PT (mean): `+207.1%`
+- **Price Target (consensus)**: mean `56.13` (low `26.42` / high `89.64`; n=11)
+  - Upside to PT (mean): `+206.9%`
 - **Net Cash (anchor)**: $177.0M (as-of 2025-09-30)
 - **Burn (anchor)**: ~$11.2M / month
 - **Runway (anchor)**: ~15.9 months
@@ -289,10 +324,15 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 10.03 (-2.24%) | PR 2 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 10.03 (-2.24%) | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
@@ -319,11 +359,15 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- [NIP Group Inc. Issues 2027 Letter to Shareholders](https://www.globenewswire.com/news-release/2026/12/30/3428666/0/en/nip-group-inc-issues-2027-letter-to-shareholders.html) — _GlobeNewswire_
-- [Discover the Culinary Traditions of La Paz, Baja California Sur, Through the MaQueCho Festival](https://www.globenewswire.com/news-release/2026/12/30/3428664/0/en/discover-the-culinary-traditions-of-la-paz-baja-california-sur-through-the-maquecho-festival.html) — _GlobeNewswire_
+- (신규 없음)
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -357,6 +401,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -391,6 +440,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -422,5 +476,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
