@@ -1,4 +1,4 @@
-## Daily Report (2027-01-01 18:01:11 KST)
+## Daily Report (2027-01-02 00:00:52 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ
 
@@ -28,7 +28,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `1.02` (+10.87%)
-- **Volume**: `1,038,600` (≈ `2.00x` avg)
+- **Volume**: `1,038,600` (≈ `1.97x` avg)
 - **Market Cap**: $84.0M
 - **EV**: $50.9M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `8.88` (low `4.00` / high `20.00`; n=8)
@@ -53,6 +53,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -61,7 +66,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `18.76` (+0.11%)
-- **Volume**: `1,307,700` (≈ `1.10x` avg)
+- **Volume**: `1,307,700` (≈ `1.12x` avg)
 - **Market Cap**: $1.34B
 - **EV**: -$167.0M (calc; net cash as-of 2025-09-30 (pro forma incl. Dec-2025 offering))
 - **Price Target (consensus)**: mean `102.69` (low `70.00` / high `140.00`; n=13)
@@ -86,6 +91,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -94,7 +104,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `1.52` (+1.33%)
-- **Volume**: `925,500` (≈ `1.46x` avg)
+- **Volume**: `925,500` (≈ `1.45x` avg)
 - **Market Cap**: $213.2M
 - **EV**: $53.1M (calc; net cash as-of 2025-09-30 + Nov-2025 offering (pro forma est.))
 - **Price Target (consensus)**: mean `5.55` (low `1.50` / high `8.00`; n=10)
@@ -119,6 +129,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -127,7 +142,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `5.84` (+0.69%)
-- **Volume**: `1,256,100` (≈ `0.90x` avg)
+- **Volume**: `1,256,100` (≈ `0.91x` avg)
 - **Market Cap**: $489.0M
 - **EV**: $380.5M (calc; net cash as-of Sep-2025 + Dec-2025 offering (pro forma))
 - **Price Target (consensus)**: mean `23.59` (low `16.30` / high `30.00`; n=9)
@@ -153,6 +168,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -161,7 +181,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `7.43` (-2.37%)
-- **Volume**: `1,176,200` (≈ `1.51x` avg)
+- **Volume**: `1,176,200` (≈ `1.50x` avg)
 - **Market Cap**: $726.1M
 - **EV**: $555.2M (calc; net cash as-of 2025 Q3 (pro forma))
 - **Price Target (consensus)**: mean `27.62` (low `16.00` / high `50.00`; n=8)
@@ -187,6 +207,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -221,6 +246,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -229,7 +259,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `8.60` (-2.38%)
-- **Volume**: `460,900` (≈ `0.85x` avg)
+- **Volume**: `460,900` (≈ `0.92x` avg)
 - **Market Cap**: $257.3M
 - **EV**: $217.1M (calc; net cash as-of (pro forma est.))
 - **Price Target (consensus)**: mean `39.67` (low `29.00` / high `59.00`; n=6)
@@ -244,7 +274,7 @@
 | When | D-day | Event | Importance |
 |---|---:|---|---:|
 | mid-2026 | - | SIGNAL-AA Part B topline (W36, open-label) | 9 |
-| 2026-05-28 | D+218 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
+| 2026-05-28 | D+219 | ADX-097 asset sale cash receipt ($3.0M) | 4 |
 | 2026 H2 | - | SIGNAL-AA Part A OLE / durability update (conference season, est.) | 6 |
 
 #### Today’s Checklist
@@ -255,6 +285,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -263,7 +298,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `17.99` (-1.64%)
-- **Volume**: `983,600` (≈ `0.61x` avg)
+- **Volume**: `983,600` (≈ `0.63x` avg)
 - **Market Cap**: $1.26B
 - **EV**: $1.08B (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `55.94` (low `26.33` / high `89.33`; n=11)
@@ -289,6 +324,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -297,7 +337,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `10.03` (+0.00%)
-- **Volume**: `2,749,000` (≈ `1.75x` avg)
+- **Volume**: `2,749,000` (≈ `1.71x` avg)
 - **Market Cap**: $518.8M
 - **EV**: $213.4M (calc; net cash as-of 2025-09-30)
 - **Price Target (consensus)**: mean `25.89` (low `22.00` / high `29.00`; n=9)
@@ -323,6 +363,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -331,7 +376,7 @@
 
 #### Key Metrics
 - **Close (2026-12-31)**: `7.06` (-1.81%)
-- **Volume**: `1,311,100` (≈ `1.27x` avg)
+- **Volume**: `1,311,100` (≈ `1.26x` avg)
 - **Market Cap**: $458.3M
 - **EV**: $19.3M (calc; net cash as-of (net cash as of latest filings))
 - **Price Target (consensus)**: mean `31.90` (low `18.00` / high `44.00`; n=10)
@@ -356,6 +401,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -390,6 +440,11 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>
 <details>
@@ -421,5 +476,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
+- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
+
+<details><summary>DEBUG(Press source errors)</summary>
+- globenewswire_keyword 403
+</details>
 
 </details>

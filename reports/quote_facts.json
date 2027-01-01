@@ -1,7 +1,7 @@
 {
   "AVBP": {
-    "avg_volume": 1573769,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 1608011,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 9,
     "pt_high": 29.0,
     "pt_low": 22.0,
@@ -10,8 +10,8 @@
     "shares_outstanding": 51723074
   },
   "CGEM": {
-    "avg_volume": 1031200,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 1037553,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 10,
     "pt_high": 44.0,
     "pt_low": 18.0,
@@ -21,8 +21,8 @@
     "shares_outstanding": 64920924
   },
   "CMPS": {
-    "avg_volume": 3271341,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 3259231,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 18,
     "pt_high": 65.0,
     "pt_low": 10.0,
@@ -32,8 +32,8 @@
     "shares_outstanding": 141710353
   },
   "EQ": {
-    "avg_volume": 520292,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 528380,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 8,
     "pt_high": 20.0,
     "pt_low": 4.0,
@@ -42,8 +42,8 @@
     "shares_outstanding": 82324700
   },
   "GPCR": {
-    "avg_volume": 1185433,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 1165052,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 13,
     "pt_high": 140.0,
     "pt_low": 70.0,
@@ -53,8 +53,8 @@
     "shares_outstanding": 71590355
   },
   "IKT": {
-    "avg_volume": 632515,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 639671,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 10,
     "pt_high": 8.0,
     "pt_low": 1.5,
@@ -63,8 +63,8 @@
     "shares_outstanding": 140269633
   },
   "IMMX": {
-    "avg_volume": 1393657,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 1387431,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 9,
     "pt_high": 30.0,
     "pt_low": 16.3,
@@ -73,8 +73,8 @@
     "shares_outstanding": 83812456
   },
   "MGTX": {
-    "avg_volume": 779874,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 781623,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 8,
     "pt_high": 50.0,
     "pt_low": 16.0,
@@ -83,8 +83,8 @@
     "shares_outstanding": 97730540
   },
   "PRAX": {
-    "avg_volume": 601850,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 599720,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 22,
     "pt_high": 1201.0,
     "pt_low": 178.0,
@@ -94,8 +94,8 @@
     "shares_outstanding": 27951553
   },
   "QTTB": {
-    "avg_volume": 541374,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 499707,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 6,
     "pt_high": 59.0,
     "pt_low": 29.0,
@@ -104,8 +104,8 @@
     "shares_outstanding": 29923882
   },
   "QURE": {
-    "avg_volume": 1607203,
-    "observed": "2027-01-01T09:01:10.916989+00:00",
+    "avg_volume": 1572303,
+    "observed": "2027-01-01T15:00:52.277196+00:00",
     "pt_analysts": 11,
     "pt_high": 89.32679,
     "pt_low": 26.327953,
