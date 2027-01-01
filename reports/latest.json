@@ -1,11 +1,11 @@
 {
   "meta": {
-    "generated_at_local": "2027-01-02 03:57:18 KST",
+    "generated_at_local": "2027-01-02 06:00:56 KST",
     "expected_sessions": [
       "2026-12-30",
       "2026-12-31"
     ],
-    "generated_at_utc": "2027-01-01T18:58:00.913355+00:00",
+    "generated_at_utc": "2027-01-01T21:01:20.552614+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
@@ -14,8 +14,7 @@
     "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
-      "EQ",
-      "PRAX"
+      "EQ"
     ],
     "overall_judgement": "행동 고려"
   },
@@ -108,7 +107,7 @@
       "next": "2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline",
       "new_pr": 0,
       "new_sec": 0,
-      "alert": "PT 671.45→678.00"
+      "alert": "-"
     },
     {
       "ticker": "QTTB",
@@ -232,7 +231,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 50871200.0,
       "net_cash_m": 33.1,
@@ -308,7 +307,7 @@
       "press_observed": 15,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -166964992.0,
       "net_cash_m": 1510.0,
@@ -382,7 +381,7 @@
       "press_observed": 14,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 53109840.0,
       "net_cash_m": 160.1,
@@ -456,7 +455,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 380545696.0,
       "net_cash_m": 108.5,
@@ -530,7 +529,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 555237920.0,
       "net_cash_m": 170.9,
@@ -604,14 +603,12 @@
       "press_observed": 13,
       "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7525869696.0,
       "net_cash_m": 1550.0,
       "runway_months": 31.0,
-      "alerts": [
-        "PT 671.45→678.00"
-      ],
+      "alerts": [],
       "new_pr_count": 0,
       "new_sec_count": 0,
       "new_press": [],
@@ -682,7 +679,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 217145392.0,
       "net_cash_m": 40.2,
@@ -758,7 +755,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1084798144.0,
       "net_cash_m": 177.0,
@@ -834,7 +831,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 213382400.0,
       "net_cash_m": 305.4,
@@ -910,7 +907,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 19341728.0,
       "net_cash_m": 439.0,
@@ -986,7 +983,7 @@
       "press_observed": 16,
       "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T18:57:15.055923+00:00",
+      "market_cap_input_as_of": "2027-01-01T21:00:53.702120+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1279974336.0,
       "net_cash_m": 259.0,
