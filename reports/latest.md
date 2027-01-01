@@ -1,6 +1,6 @@
-## Daily Report (2027-01-02 00:00:52 KST)
+## Daily Report (2027-01-02 03:57:18 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ
+**Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ, PRAX
 
 ### Dashboard
 거래 종료로 시세 제외 · CRNX
@@ -12,7 +12,7 @@
 | IKT | 1.52 | +1.33% | 5.55 | +265.13% | $213.2M | $53.1M | $160.1M (2025-09-30 + Nov-2025 offering (pro forma est.)) | 71.0m | 2026 H1: IMPROVE-PAH Phase 3 initiation / first patient dosed | 0 | 0 | - |
 | IMMX | 5.84 | +0.69% | 23.59 | +304.27% | $489.0M | $380.5M | $108.5M (Sep-2025 + Dec-2025 offering (pro forma)) | 76.0m | 2026 H1~H2: NEXICART-2 enrollment maturity / data updates | 0 | 0 | - |
 | MGTX | 7.43 | -2.37% | 27.62 | +271.80% | $726.1M | $555.2M | $170.9M (2025 Q3 (pro forma)) | 21.4m | 2026: AAV-AQP1 (AQUAx2) pivotal Phase 2 enrollment/progress updates | 0 | 0 | - |
-| PRAX | 324.70 | -1.93% | 671.45 | +106.79% | $9.08B | $7.53B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
+| PRAX | 324.70 | -1.93% | 678.00 | +108.81% | $9.08B | $7.53B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | PT 671.45→678.00 |
 | QTTB | 8.60 | -2.38% | 39.67 | +361.24% | $257.3M | $217.1M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
 | QURE | 17.99 | -1.64% | 55.94 | +210.94% | $1.26B | $1.08B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
 | AVBP | 10.03 | +0.00% | 25.89 | +158.11% | $518.8M | $213.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
@@ -215,7 +215,7 @@
 
 </details>
 <details>
-<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 324.70 (-1.93%) | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
+<summary><strong>PRAX — Praxis Precision Medicines</strong> — Close 324.70 (-1.93%) | ⚠️ PT 671.45→678.00 | Next: 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline</summary>
 
 
 #### Key Metrics
@@ -223,8 +223,8 @@
 - **Volume**: `247,400` (≈ `0.41x` avg)
 - **Market Cap**: $9.08B
 - **EV**: $7.53B (calc; net cash as-of (pro forma))
-- **Price Target (consensus)**: mean `671.45` (low `178.00` / high `1201.00`; n=22)
-  - Upside to PT (mean): `+106.8%`
+- **Price Target (consensus)**: mean `678.00` (low `178.00` / high `1201.00`; n=21)
+  - Upside to PT (mean): `+108.8%`
 - **Net Cash (anchor)**: $1.55B (as-of (pro forma))
 - **Burn (anchor)**: ~$600M / year
 - **Runway (anchor)**: ~31.0 months
