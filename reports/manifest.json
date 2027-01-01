@@ -1,12 +1,12 @@
 {
-  "generated_at_local": "2027-01-01 12:01:05 KST",
-  "generated_at_utc": "2027-01-01T03:01:19.143902+00:00",
+  "generated_at_local": "2027-01-01 12:54:46 KST",
+  "generated_at_utc": "2027-01-01T03:55:16.287602+00:00",
   "paths": {
     "latest_md": "reports/latest.md",
     "latest_json": "reports/latest.json",
     "latest_pulse": "reports/latest_pulse.md",
-    "archive_md": "reports/archive/2027/01/01/20270101_120119_KST_report.md",
-    "archive_json": "reports/archive/2027/01/01/20270101_120119_KST_report.json",
-    "archive_pulse": "reports/archive/2027/01/01/20270101_120119_KST_pulse.md"
+    "archive_md": "reports/archive/2027/01/01/20270101_125516_KST_report.md",
+    "archive_json": "reports/archive/2027/01/01/20270101_125516_KST_report.json",
+    "archive_pulse": "reports/archive/2027/01/01/20270101_125516_KST_pulse.md"
   }
 }

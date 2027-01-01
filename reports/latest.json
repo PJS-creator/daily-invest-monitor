@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at_local": "2027-01-01 12:01:05 KST",
+    "generated_at_local": "2027-01-01 12:54:46 KST",
     "expected_sessions": [
       "2026-12-30",
       "2026-12-31"
     ],
-    "generated_at_utc": "2027-01-01T03:01:19.143902+00:00",
+    "generated_at_utc": "2027-01-01T03:55:16.287602+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 11,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
       "EQ"
@@ -45,7 +45,7 @@
       "net_cash": "$1.51B (2025-09-30 (pro forma incl. Dec-2025 offering))",
       "runway": "-",
       "next": "2026 Q1: ACCESS II 44-week results (company guidance)",
-      "new_pr": 3,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -128,8 +128,8 @@
       "ticker": "QURE",
       "close": 17.989999771118164,
       "pct": -1.6402467435334689,
-      "pt": 55.873543,
-      "pt_upside": 210.58112123882032,
+      "pt": 55.9384,
+      "pt_upside": 210.94163819727032,
       "mktcap": "$1.26B",
       "ev": "$1.08B",
       "net_cash": "$177.0M (2025-09-30)",
@@ -150,7 +150,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 7,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -180,7 +180,7 @@
       "net_cash": "$259.0M ((pro forma))",
       "runway": "19.5m",
       "next": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
-      "new_pr": 1,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -229,9 +229,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 50871200.0,
       "net_cash_m": 33.1,
@@ -271,7 +271,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -302,37 +304,18 @@
       "market_cap": 1343035008,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 16,
-      "press_syndicated": 0,
+      "press_observed": 15,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -166964992.0,
       "net_cash_m": 1510.0,
       "runway_months": null,
       "alerts": [],
-      "new_pr_count": 3,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Autonomix Medical Granted U.S. Patent Covering Foundational Neural Sensing Technology",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428842/0/en/autonomix-medical-granted-u-s-patent-covering-foundational-neural-sensing-technology.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Junshi Biosciences Enters into License Agreement for JS203 (CD20/CD3 BsAb) with Fosun Wanbang",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428817/0/en/junshi-biosciences-enters-into-license-agreement-for-js203-cd20-cd3-bsab-with-fosun-wanbang.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Nutriband CEO Publishes Letter to Shareholders Reflecting on 2026 Achievements and 2027 Outlook",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428804/0/en/nutriband-ceo-publishes-letter-to-shareholders-reflecting-on-2026-achievements-and-2027-outlook.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "2026 Q1: ACCESS II 44-week results (company guidance)",
       "checklist": [],
@@ -362,7 +345,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -393,10 +378,10 @@
       "market_cap": 213209840,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 0,
+      "press_observed": 14,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 53109840.0,
       "net_cash_m": 160.1,
@@ -434,7 +419,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -466,9 +453,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 380545696.0,
       "net_cash_m": 108.5,
@@ -506,7 +493,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -538,9 +527,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 555237920.0,
       "net_cash_m": 170.9,
@@ -578,7 +567,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -610,9 +601,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 13,
-      "press_syndicated": 0,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7525869696.0,
       "net_cash_m": 1550.0,
@@ -652,7 +643,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -684,9 +677,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 217145392.0,
       "net_cash_m": 40.2,
@@ -726,7 +719,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -757,10 +752,10 @@
       "market_cap": 1261798144,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 0,
+      "press_observed": 16,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1084798144.0,
       "net_cash_m": 177.0,
@@ -775,14 +770,14 @@
         "AMT-130 / AMT-191 / AMT-260 업데이트"
       ],
       "price_target": {
-        "mean": 55.873543,
-        "low": 26.297426,
-        "high": 89.22322,
-        "median": 57.290257,
+        "mean": 55.9384,
+        "low": 26.327953,
+        "high": 89.32679,
+        "median": 57.35676,
         "analyst_count": 11,
         "recommendation_key": "none",
         "recommendation_mean": null,
-        "upside_pct": 210.58112123882032
+        "upside_pct": 210.94163819727032
       },
       "anchors": {
         "as_of": "2025-09-30",
@@ -800,7 +795,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -832,60 +829,17 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 213382400.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 7,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "MedVirtual Highlights the Operational Challenges Facing Independent Medical Practices in 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428918/0/en/medvirtual-highlights-the-operational-challenges-facing-independent-medical-practices-in-2027.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Metalenz Debuts New Perception Platform for Physical AI During CES 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428868/0/en/metalenz-debuts-new-perception-platform-for-physical-ai-during-ces-2027.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "TxFlow L1 unveils 2026 Wrapped following its Perp DEX Platform of the Year win",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428866/0/en/txflow-l1-unveils-2026-wrapped-following-its-perp-dex-platform-of-the-year-win.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Gray & Sons Jewelers Reports Growth in Consumers Choosing Consignment for Luxury Watches and Jewelry",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428860/0/en/gray-sons-jewelers-reports-growth-in-consumers-choosing-consignment-for-luxury-watches-and-jewelry.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Rezolve Ai Expects Exit ARR of Approximately $500 Million as 2026 Revenue Grows More Than Sixfold, Positioning Company for Profitable Growth in 2027",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428861/0/en/rezolve-ai-expects-exit-arr-of-approximately-500-million-as-2026-revenue-grows-more-than-sixfold-positioning-company-for-profitable-growth-in-2027.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Ecommerce Email Marketing Analysis Finds 28 of 100 Stores Do Not Enforce Email Spoofing Protection",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428864/0/en/ecommerce-email-marketing-analysis-finds-28-of-100-stores-do-not-enforce-email-spoofing-protection.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "L'or vert des terroirs méditerranéens : pourquoi cuisiner avec des huiles d’olive AOP ou IGP ?",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428772/0/fr/l-or-vert-des-terroirs-m%c3%a9diterran%c3%a9ens-pourquoi-cuisiner-avec-des-huiles-d-olive-aop-ou-igp.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -917,7 +871,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -949,9 +905,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 19341728.0,
       "net_cash_m": 439.0,
@@ -991,7 +947,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -1023,24 +981,17 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-01T03:01:04.601021+00:00",
+      "market_cap_input_as_of": "2027-01-01T03:54:45.916010+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1279974336.0,
       "net_cash_m": 259.0,
       "runway_months": 19.5,
       "alerts": [],
-      "new_pr_count": 1,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "Psychedelic Therapies to Watch in 2027: Psilocybin, LSD and Esketamine Drive a Market Heading to USD 12.40 Billion by 2035",
-          "url": "https://www.globenewswire.com/news-release/2026/12/31/3428734/0/en/psychedelic-therapies-to-watch-in-2027-psilocybin-lsd-and-esketamine-drive-a-market-heading-to-usd-12-40-billion-by-2035.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing",
       "checklist": [
@@ -1072,7 +1023,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -1089,7 +1042,7 @@
       "listing_status": "trading_ended",
       "market_cap_source": "trading_ended",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 0,
       "market_cap_input_as_of": null,
       "consensus_snapshot_as_of": null,
@@ -1131,7 +1084,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     }
