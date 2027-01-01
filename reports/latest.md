@@ -1,4 +1,4 @@
-## Daily Report (2027-01-01 12:54:46 KST)
+## Daily Report (2027-01-01 18:01:11 KST)
 
 **Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ
 
@@ -53,11 +53,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -91,11 +86,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -129,11 +119,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -168,11 +153,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -207,11 +187,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -246,11 +221,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -285,11 +255,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -324,11 +289,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -363,11 +323,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -401,11 +356,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -440,11 +390,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -476,10 +421,5 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
