@@ -1,17 +1,17 @@
 {
   "meta": {
-    "generated_at_local": "2027-01-02 12:36:41 KST",
+    "generated_at_local": "2027-01-02 18:00:50 KST",
     "expected_sessions": [
       "2026-12-30",
       "2026-12-31"
     ],
-    "generated_at_utc": "2027-01-02T03:36:55.926444+00:00",
+    "generated_at_utc": "2027-01-02T09:01:06.187431+00:00",
     "timezone": "Asia/Seoul",
     "repository": "PJS-creator/daily-invest-monitor",
     "ref_name": "main"
   },
   "summary": {
-    "total_new_press": 2,
+    "total_new_press": 0,
     "total_new_sec": 0,
     "alert_tickers": [
       "EQ"
@@ -150,7 +150,7 @@
       "net_cash": "$305.4M (2025-09-30)",
       "runway": "21.2m",
       "next": "early-2026: FURVENT Phase 3 topline",
-      "new_pr": 2,
+      "new_pr": 0,
       "new_sec": 0,
       "alert": "-"
     },
@@ -229,9 +229,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 50871200.0,
       "net_cash_m": 33.1,
@@ -271,7 +271,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -303,9 +305,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": -166964992.0,
       "net_cash_m": 1510.0,
@@ -343,7 +345,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -374,10 +378,10 @@
       "market_cap": 213209840,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 0,
+      "press_observed": 14,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 53109840.0,
       "net_cash_m": 160.1,
@@ -415,7 +419,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -447,9 +453,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 380545696.0,
       "net_cash_m": 108.5,
@@ -487,7 +493,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -518,10 +526,10 @@
       "market_cap": 726137920,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 16,
-      "press_syndicated": 0,
+      "press_observed": 15,
+      "press_syndicated": 7,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 555237920.0,
       "net_cash_m": 170.9,
@@ -559,7 +567,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -590,10 +600,10 @@
       "market_cap": 9075869696,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 13,
-      "press_syndicated": 0,
+      "press_observed": 12,
+      "press_syndicated": 6,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 7525869696.0,
       "net_cash_m": 1550.0,
@@ -633,7 +643,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -664,10 +676,10 @@
       "market_cap": 257345392,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 16,
+      "press_observed": 8,
       "press_syndicated": 0,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 217145392.0,
       "net_cash_m": 40.2,
@@ -707,7 +719,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -738,10 +752,10 @@
       "market_cap": 1261798144,
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
-      "press_observed": 15,
-      "press_syndicated": 0,
+      "press_observed": 16,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1084798144.0,
       "net_cash_m": 177.0,
@@ -781,7 +795,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -813,30 +829,17 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 213382400.0,
       "net_cash_m": 305.4,
       "runway_months": 21.2,
       "alerts": [],
-      "new_pr_count": 2,
+      "new_pr_count": 0,
       "new_sec_count": 0,
-      "new_press": [
-        {
-          "title": "JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4",
-          "url": "https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        },
-        {
-          "title": "Who’s the AI-Certified Sports Handicapping GOAT? Dr. Bob Akmens and BASports.com Offer a Once-in-a-Lifetime $2,000 Coupon Code for Their 365-Day Annual Deal Picks Package",
-          "url": "https://www.globenewswire.com/news-release/2027/01/01/3429001/0/en/who-s-the-ai-certified-sports-handicapping-goat-dr-bob-akmens-and-basports-com-offer-a-once-in-a-lifetime-2-000-coupon-code-for-their-365-day-annual-deal-picks-package.html",
-          "date_text": null,
-          "source": "GlobeNewswire"
-        }
-      ],
+      "new_press": [],
       "new_sec": [],
       "next_catalyst": "early-2026: FURVENT Phase 3 topline",
       "checklist": [
@@ -868,7 +871,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -900,9 +905,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 19341728.0,
       "net_cash_m": 439.0,
@@ -942,7 +947,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -974,9 +981,9 @@
       "listing_status": "active",
       "market_cap_source": "yahoo_info",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 8,
-      "market_cap_input_as_of": "2027-01-02T03:36:40.613619+00:00",
+      "market_cap_input_as_of": "2027-01-02T09:00:49.868728+00:00",
       "consensus_snapshot_as_of": null,
       "enterprise_value": 1279974336.0,
       "net_cash_m": 259.0,
@@ -1016,7 +1023,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     },
@@ -1033,7 +1042,7 @@
       "listing_status": "trading_ended",
       "market_cap_source": "trading_ended",
       "press_observed": 16,
-      "press_syndicated": 0,
+      "press_syndicated": 8,
       "sec_observed": 0,
       "market_cap_input_as_of": null,
       "consensus_snapshot_as_of": null,
@@ -1075,7 +1084,9 @@
       "errors": {
         "price_error": null,
         "fund_error": null,
-        "press_errors": [],
+        "press_errors": [
+          "globenewswire_keyword 403"
+        ],
         "sec_error": null
       }
     }
