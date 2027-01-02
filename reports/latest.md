@@ -1,6 +1,6 @@
-## Daily Report (2027-01-02 12:00:53 KST)
+## Daily Report (2027-01-02 12:36:41 KST)
 
-**Summary:** 0 new PR / 0 new SEC | **Alerts:** EQ
+**Summary:** 2 new PR / 0 new SEC | **Alerts:** EQ
 
 ### Dashboard
 거래 종료로 시세 제외 · CRNX
@@ -15,7 +15,7 @@
 | PRAX | 324.70 | -1.93% | 678.00 | +108.81% | $9.08B | $7.53B | $1.55B ((pro forma)) | 31.0m | 2026 Q2: Vormatrigine POWER1 (adjunctive FOS) topline | 0 | 0 | - |
 | QTTB | 8.60 | -2.38% | 39.67 | +361.24% | $257.3M | $217.1M | $40.2M ((pro forma est.)) | 13.2m | mid-2026: SIGNAL-AA Part B topline (W36, open-label) | 0 | 0 | - |
 | QURE | 17.99 | -1.64% | 55.90 | +210.71% | $1.26B | $1.08B | $177.0M (2025-09-30) | 15.9m | 2026 H1: AMT-130 FDA Type A meeting outcome / minutes | 0 | 0 | - |
-| AVBP | 10.03 | +0.00% | 25.89 | +158.11% | $518.8M | $213.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 0 | 0 | - |
+| AVBP | 10.03 | +0.00% | 25.89 | +158.11% | $518.8M | $213.4M | $305.4M (2025-09-30) | 21.2m | early-2026: FURVENT Phase 3 topline | 2 | 0 | - |
 | CGEM | 7.06 | -1.81% | 31.90 | +351.84% | $458.3M | $19.3M | $439.0M ((net cash as of latest filings)) | - | 2026 H1: CLN-978 initial safety + B-cell depletion data (RA/SLE) | 0 | 0 | - |
 | CMPS | 10.86 | -2.34% | 23.44 | +115.88% | $1.54B | $1.28B | $259.0M ((pro forma)) | 19.5m | early Q3 2026: COMP005 Part B 26-week data + COMP006 durability / re-dosing | 0 | 0 | - |
 | CRNX | - | - | - | - | - | - | $1.35B (2025-09-30) | 43.0m | 2026: PALSONIFY quarterly sales / net product revenue updates | 0 | 0 | - |
@@ -53,11 +53,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -91,11 +86,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -129,11 +119,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -168,11 +153,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -207,11 +187,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -246,11 +221,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -286,10 +256,6 @@
 #### New SEC Filings (EDGAR)
 - (신규 없음)
 
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
-
 </details>
 <details>
 <summary><strong>QURE — uniQure</strong> — Close 17.99 (-1.64%) | Next: 2026 H1: AMT-130 FDA Type A meeting outcome / minutes</summary>
@@ -323,15 +289,10 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
-<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 10.03 (+0.00%) | Next: early-2026: FURVENT Phase 3 topline</summary>
+<summary><strong>AVBP — ArriVent BioPharma</strong> — Close 10.03 (+0.00%) | PR 2 / SEC 0 | Next: early-2026: FURVENT Phase 3 topline</summary>
 
 
 #### Key Metrics
@@ -358,15 +319,11 @@
 - FURVENT / ALPACCA 관련 업데이트
 
 #### New Press Releases
-- (신규 없음)
+- [JAKKS Pacific Launches All-New Toy Line Inspired by Paramount Pictures’ Sonic the Hedgehog 4](https://www.globenewswire.com/news-release/2027/01/01/3429003/0/en/jakks-pacific-launches-all-new-toy-line-inspired-by-paramount-pictures-sonic-the-hedgehog-4.html) — _GlobeNewswire_
+- [Who’s the AI-Certified Sports Handicapping GOAT? Dr. Bob Akmens and BASports.com Offer a Once-in-a-Lifetime $2,000 Coupon Code for Their 365-Day Annual Deal Picks Package](https://www.globenewswire.com/news-release/2027/01/01/3429001/0/en/who-s-the-ai-certified-sports-handicapping-goat-dr-bob-akmens-and-basports-com-offer-a-once-in-a-lifetime-2-000-coupon-code-for-their-365-day-annual-deal-picks-package.html) — _GlobeNewswire_
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -400,11 +357,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -439,11 +391,6 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
 <details>
@@ -475,10 +422,5 @@
 
 #### New SEC Filings (EDGAR)
 - (신규 없음)
-- 보도자료 검색 대체 경로로 Yahoo Finance 배포 기사를 조회했습니다.
-
-<details><summary>DEBUG(Press source errors)</summary>
-- globenewswire_keyword 403
-</details>
 
 </details>
